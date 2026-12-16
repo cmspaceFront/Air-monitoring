@@ -1,0 +1,86 @@
+.true-range-slider {
+  width: 98%;
+  height: 20px;
+  border-radius: 8px;
+  display: block;
+  position: relative;
+  background: transparent;
+  padding-right: 0px;
+  box-sizing: border-box;
+}
+
+.true-track {
+  height: 20px;
+  border-radius: 8px;
+  background: var(--slider-rail, #e5e5e5);
+  position: absolute;
+  z-index: 0;
+}
+
+.true-track-0,
+.true-track-2 {
+  background: var(--slider-outside, #fff);
+}
+
+.true-track-1 {
+  background: var(--slider-track, #aaa);
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  border-radius: 8px;
+}
+
+.true-thumb {
+  height: 26px;
+  width: 26px;
+  background-color: var(--thumb-bg, #fff);
+  border-radius: 50%;
+  border: 1px solid var(--thumb-border, #ccc);
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.15);
+  cursor: grab;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  outline: none;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.true-thumb:hover {
+  transform: translateY(-50%) scale(1.15);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.28);
+}
+
+.true-thumb:active {
+  cursor: grabbing;
+  transform: translateY(-50%) scale(0.93);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+}
+
+.thumb-line {
+  position: absolute;
+  top: 5px;
+  bottom: 5px;
+  background: #aaa;
+  border-radius: 2px;
+}
+
+.thumb-line.left {
+  left: 7px;
+  width: 2px;
+}
+
+.thumb-line.right {
+  right: 7px;
+  width: 2px;
+}
+
+
+
+
+
+
+
+

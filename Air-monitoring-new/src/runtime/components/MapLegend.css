@@ -1,0 +1,205 @@
+.map-legend-gradient {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  background: rgba(48, 37, 65, 0.9);
+  padding: 14px 16px 32px 16px;
+  border-radius: 8px;
+  z-index: 1010;
+  backdrop-filter: blur(10px);
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  gap: 12px;
+  min-height: 400px;
+  animation: legendFadeIn 0.4s ease-out;
+}
+
+@keyframes legendFadeIn {
+  from {
+    opacity: 0;
+    transform: translateX(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.legend-gradient-bar {
+  width: 32px;
+  height: 360px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+
+.legend-values-positioned {
+  position: relative;
+  width: 95px;
+  height: 360px;
+  flex-shrink: 0;
+}
+
+.legend-value-positioned {
+  position: absolute;
+  left: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+  font-family: 'Courier New', Consolas, monospace;
+  white-space: nowrap;
+  line-height: 1;
+}
+
+.legend-unit {
+  font-size: 11px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.7);
+  margin-left: 2px;
+}
+
+.legend-gas-name {
+  position: absolute;
+  bottom: 6px;
+  left: 14px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #ffffff;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.map-legend-nodata .legend-gradient-bar,
+.map-legend-nodata .legend-values-positioned {
+  opacity: 0.35;
+}
+
+/* Skeleton styles */
+.skeleton-text-small {
+  display: inline-block;
+  width: 70px;
+  height: 13px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 3px;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.skeleton-value {
+  display: flex;
+  align-items: center;
+}
+
+.skeleton-text-animated {
+  display: inline-block;
+  width: 65px;
+  height: 14px;
+  background: linear-gradient(90deg,
+      rgba(255, 255, 255, 0.1) 0%,
+      rgba(255, 255, 255, 0.3) 50%,
+      rgba(255, 255, 255, 0.1) 100%);
+  background-size: 200% 100%;
+  border-radius: 4px;
+  animation: shimmer 1.5s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.legend-gradient-skeleton {
+  background: linear-gradient(to bottom,
+      rgba(255, 0, 0, 0.4) 0%,
+      rgba(255, 128, 0, 0.4) 25%,
+      rgba(255, 255, 0, 0.4) 50%,
+      rgba(0, 255, 255, 0.4) 75%,
+      rgba(0, 0, 255, 0.4) 100%);
+  animation: gradientPulse 2s ease-in-out infinite;
+}
+
+@keyframes gradientPulse {
+
+  0%,
+  100% {
+    opacity: 0.5;
+  }
+
+  50% {
+    opacity: 0.8;
+  }
+}
+
+@keyframes pulse {
+
+  0%,
+  100% {
+    opacity: 0.4;
+  }
+
+  50% {
+    opacity: 0.8;
+  }
+}
+
+/* Responsive for screens less than 1400px */
+@media (max-width: 1400px) {
+  .map-legend-gradient {
+    min-height: 300px;
+    padding: 10px 12px 24px 12px;
+    gap: 8px;
+  }
+
+  .legend-gradient-bar {
+    width: 24px;
+    height: 270px;
+  }
+
+  .legend-values-positioned {
+    height: 270px;
+    width: 75px;
+  }
+
+  .legend-value-positioned {
+    font-size: 11px;
+  }
+
+  .legend-unit {
+    font-size: 9px;
+  }
+
+  .legend-gas-name {
+    font-size: 12px;
+    bottom: 4px;
+    left: 10px;
+  }
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+  .map-legend-gradient {
+    left: 10px;
+    bottom: 10px;
+    min-height: 280px;
+    padding: 12px 14px;
+  }
+
+  .legend-gradient-bar {
+    width: 26px;
+    height: 260px;
+  }
+
+  .legend-values-positioned {
+    height: 260px;
+    width: 70px;
+  }
+
+  .legend-value-positioned {
+    font-size: 11px;
+  }
+}

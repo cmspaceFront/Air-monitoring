@@ -1,4 +1,5 @@
 {
+  "cloudRasterUrl": "https://clouds.matteason.co.uk/images/4096x2048/clouds.jpg",
   "apiBaseUrl": "https://api-airmonitoring.sgm.uzspace.uz",
   "imageServerUrl": "https://sgm.uzspace.uz/image/rest/services/Atmosphere_CH4_plume/ImageServer"
 }

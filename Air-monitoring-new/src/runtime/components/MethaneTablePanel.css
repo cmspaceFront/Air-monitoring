@@ -1,0 +1,291 @@
+/* ============================================================
+   MethaneTablePanel
+   ============================================================ */
+
+.methane-table-content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+
+/* Subheader */
+.methane-table-subheader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+  padding: 10px 16px 8px 16px;
+}
+
+.methane-table-count-badge {
+  font-size: 12px;
+  font-weight: 600;
+  color: #FFA550;
+  background: rgba(255, 165, 80, 0.12);
+  border: 1px solid rgba(255, 165, 80, 0.25);
+  border-radius: 20px;
+  padding: 2px 10px;
+  white-space: nowrap;
+}
+
+.methane-table-hint-text {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.3);
+  font-style: italic;
+}
+
+/* ── Scroll: скрыт по умолчанию, виден при .is-scrolling ── */
+.methane-table-scroll {
+  overflow: auto;
+  flex: 1;
+  min-height: 0;
+  scrollbar-width: none;
+}
+.methane-table-scroll::-webkit-scrollbar { width: 7px; height: 7px; background: transparent; }
+.methane-table-scroll::-webkit-scrollbar-thumb {
+  background: transparent;
+  border-radius: 4px;
+}
+.methane-table-scroll.is-scrolling {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 165, 80, 0.55) transparent;
+}
+.methane-table-scroll.is-scrolling::-webkit-scrollbar-thumb {
+  background: rgba(255, 165, 80, 0.55);
+}
+
+/* ── Table ──
+   table-layout: auto  → браузер считает ширины по содержимому
+   width: 100%         → таблица на всю ширину контейнера
+   Остаток пространства распределяется пропорционально:
+   EMIT-колонка самая широкая → получает максимум лишнего места.
+   ── */
+.methane-table {
+  width: 100%;
+  table-layout: auto;
+  border-collapse: collapse;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.methane-table thead {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+.methane-table th {
+  background: #200e42;
+  color: #FFA550;
+  font-weight: 700;
+  padding: 8px 12px;
+  text-align: center;
+  border-bottom: 1px solid rgba(255, 165, 80, 0.3);
+  font-size: 12px;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+}
+
+.methane-table td {
+  padding: 6px 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  white-space: nowrap;
+  font-size: 12px;
+  text-align: center;
+}
+
+/* EMIT файл — выравнивание по левому краю (длинный текст) */
+.methane-table th:last-child,
+.methane-table td:last-child {
+  text-align: left;
+  padding-right: 20px;
+}
+
+.methane-table-name-cell {
+  font-family: monospace;
+  font-size: 13px;
+  letter-spacing: 0.3px;
+  opacity: 0.85;
+  white-space: nowrap;
+}
+
+/* ── Sortable header ── */
+.methane-table-th-sortable {
+  cursor: pointer;
+  user-select: none;
+}
+.methane-table-th-sortable:hover {
+  background: #2d1560;
+}
+
+.mth-sort-icon {
+  font-size: 10px;
+  opacity: 0.6;
+  margin-left: 2px;
+  display: inline-block;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+.methane-table-th-sortable:hover .mth-sort-icon {
+  opacity: 1;
+}
+.methane-table-th-sortable.sort-asc  .mth-sort-icon { transform: rotate(0deg); }
+.methane-table-th-sortable.sort-desc .mth-sort-icon { transform: rotate(180deg); }
+
+/* ── Row entry animation ── */
+@keyframes mth-row-in {
+  from { opacity: 0; transform: translateX(-6px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+/* ── Row states ── */
+.methane-table-row {
+  cursor: pointer;
+  transition: background 0.1s;
+  animation: mth-row-in 0.18s ease-out both;
+}
+.methane-table-row:nth-child(1)  { animation-delay: 0.02s; }
+.methane-table-row:nth-child(2)  { animation-delay: 0.04s; }
+.methane-table-row:nth-child(3)  { animation-delay: 0.06s; }
+.methane-table-row:nth-child(4)  { animation-delay: 0.08s; }
+.methane-table-row:nth-child(5)  { animation-delay: 0.10s; }
+.methane-table-row:nth-child(6)  { animation-delay: 0.12s; }
+.methane-table-row:nth-child(7)  { animation-delay: 0.14s; }
+.methane-table-row:nth-child(8)  { animation-delay: 0.16s; }
+.methane-table-row:nth-child(9)  { animation-delay: 0.18s; }
+.methane-table-row:nth-child(10) { animation-delay: 0.20s; }
+
+.methane-table-row:hover td   { background: rgba(255, 165, 80, 0.08); }
+.methane-table-row.active td  { background: rgba(255, 165, 80, 0.15); }
+.methane-table-row.zooming td { background: rgba(255, 165, 80, 0.25); color: #FFA550; }
+
+/* ── States ── */
+.methane-table-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 28px 16px;
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 13px;
+}
+
+.methane-table-state--loading {
+  flex-direction: column;
+  gap: 14px;
+}
+
+.methane-table-error { color: rgba(255, 100, 80, 0.85); }
+
+/* ══════════════════════════════════════════════════════════
+   Модалка в table-режиме
+   Ширина: таблица max-content (~900px), модалка = max-content
+   ══════════════════════════════════════════════════════════ */
+.map-chart-modal.map-chart-modal--table {
+  /* width/height are controlled via JS inline style when open */
+  width: min(720px, calc(100vw - 100px));
+  max-width: calc(100vw - 100px);
+  padding: 0 !important;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.map-chart-modal--table.map-chart-modal--table-compact {
+  min-height: 0;
+}
+
+.map-chart-modal--table.map-chart-modal--table-compact .methane-table-scroll {
+  flex: 0 1 auto;
+}
+
+/* ── Toolbar: заголовок + пин + крестик ── */
+.map-chart-modal--table .map-chart-modal-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-shrink: 0;
+  padding: 7px 10px 6px 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), transparent);
+  min-height: 36px;
+}
+
+.map-chart-modal--table .map-chart-modal-toolbar.is-draggable {
+  cursor: grab;
+}
+
+.map-chart-modal--table .map-chart-modal-toolbar.is-draggable:active {
+  cursor: grabbing;
+}
+
+.map-chart-modal--table .map-chart-modal-toolbar-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.92);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+
+.map-chart-modal--table .map-chart-modal-toolbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.map-chart-modal--table .map-chart-modal-pin,
+.map-chart-modal--table .map-chart-modal-close {
+  position: static;
+  top: auto;
+  right: auto;
+  width: 28px;
+  height: 28px;
+  z-index: 1;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  box-shadow: none;
+  transform: none;
+  flex-shrink: 0;
+}
+
+.map-chart-modal--table .map-chart-modal-close {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.map-chart-modal--table .map-chart-modal-pin.active {
+  background: rgba(255, 165, 80, 0.28);
+  border-color: rgba(255, 165, 80, 0.75);
+  color: #FFB86A;
+  transform: rotate(-45deg);
+}
+
+.map-chart-modal--table .map-chart-modal-close:hover,
+.map-chart-modal--table .map-chart-modal-pin:hover {
+  background: rgba(255, 255, 255, 0.22);
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+.map-chart-modal--table .methane-table-content {
+  flex: 1;
+  min-height: 0;
+}
+
+.map-chart-modal--table .methane-table-subheader {
+  padding: 8px 14px 6px;
+}
+
+.map-chart-modal--table .overlay-table-tabs-wrap {
+  padding-right: 0;
+}
+
+.map-chart-modal--table .overlay-table-tabs-fade--right {
+  right: 0;
+}

@@ -1,0 +1,1498 @@
+{
+  "title": {
+    "uz-Cyrl": "Атмосфера мониторинги",
+    "uz-Latn": "Atmosfera monitoringi",
+    "ru": "Мониторинг атмосферы",
+    "en": "Atmospheric Monitoring"
+  },
+  "parameter": {
+    "uz-Cyrl": "Параметр",
+    "uz-Latn": "Parametr",
+    "ru": "Параметр",
+    "en": "Parameter"
+  },
+  "selectGas": {
+    "uz-Cyrl": "Газни танланг",
+    "uz-Latn": "Gazni tanlang",
+    "ru": "Выберите газ",
+    "en": "Select a gas"
+  },
+  "gasStatistics": {
+    "uz-Cyrl": "Газ статистикаси",
+    "uz-Latn": "Gaz statistikasi",
+    "ru": "Статистика газа",
+    "en": "Gas statistics"
+  },
+  "showChart": {
+    "uz-Cyrl": "Графикни кўрсатиш",
+    "uz-Latn": "Grafikni ko'rsatish",
+    "ru": "Показать график",
+    "en": "Show chart"
+  },
+  "region": {
+    "uz-Cyrl": "Вилоят",
+    "uz-Latn": "Viloyat",
+    "ru": "Регион",
+    "en": "Region"
+  },
+  "period": {
+    "uz-Cyrl": "Давр",
+    "uz-Latn": "Davr",
+    "ru": "Период",
+    "en": "Period"
+  },
+  "parameters": {
+    "CO": {
+      "uz-Cyrl": "Углерод оксиди",
+      "uz-Latn": "Uglerod oksidi",
+      "ru": "Угарный газ",
+      "en": "Carbon monoxide",
+      "unit": {
+        "uz-Cyrl": "моль/м²",
+        "uz-Latn": "mol/m²",
+        "ru": "моль/м²",
+        "en": "mol/m²"
+      },
+      "description": {
+        "uz-Cyrl": "Угарный газ CO беsцветный газ без qапаха токсичный образуется при неполном сгорании топлива и биомассы основные источники транспорт отопление промышленность пожары и сжигание растительности CO используют как индикатор процессов горения и переноса загрязненного воздуха на региональные расстояния\n\nНабор данных COPERNICUS S5P OFFL L3 CO содержит спутниковые измерения Sentinel 5P прибор TROPOMI в виде регулярных карт уровня L3 продукт относится к типу OFFL и публикуется с задержкой относительно времени съемки обычно на уровне нескольких дней по сравнению с датой наблюдения\n\nФизическая величина слоя CO column number density это суммарная вертикальная колонка CO в единицах моль на квадратный метр показатель описывает весь столб воздуха над каждой ячейкой карты и не является приземной концентрацией повышенные значения на карте означают что суммарное содержание CO в столбе атмосферы над этой территорией выше фонового уровня устойчивые области повышенных значений и протяженные шлейфы часто соответствуют пожарам крупным городским агломерациям и промышленным районам а также могут отражать перенос загрязненного воздуха ветром от удаленных источников\n\nПространственное разрешение измерений TROPOMI для продукта CO в надире составляет 7 на 7 километров итоговые карты уровня L3 формируются путем приведения орбитальных измерений к регулярной сетке",
+        "uz-Latn": "Uglerod monooksidi CO rangsiz va hidsiz zaharli gaz bo'lib yoqilg'i va biomassa to'liq yonmaganda hosil bo'ladi asosiy manbalar transport isitish sanoat yong'inlar va o'simlik qoldiqlarini yoqish CO yonish jarayonlari va ifloslanishning mintaqaviy masofalarga ko'chishini baholash uchun indikator sifatida ishlatiladi\n\nCOPERNICUS S5P OFFL L3 CO ma'lumotlar to'plami Sentinel 5P TROPOMI o'lchovlarini L3 darajadagi muntazam xaritalar ko'rinishida taqdim etadi mahsulot OFFL turiga kiradi va suratga olish vaqtidan keyin odatda bir necha kun kechikish bilan e'lon qilinadi\n\nQatlamning fizik kattaligi CO_column_number_density bu CO ning umumiy vertikal ustuni bo'lib kvadrat metrga mol birliklarida beriladi ko'rsatkich xarita yacheykasi ustidagi butun havo ustunini tavsiflaydi va yer sathidagi konsentratsiya emas xaritadagi yuqori qiymatlar CO ning atmosfera ustunidagi umumiy miqdori fon darajasidan yuqori ekanini anglatadi barqaror yuqori zonalar va cho'zilgan shleyflar ko'pincha yong'inlar yirik shahar aglomeratsiyalari va sanoat rayonlari bilan bog'liq bo'ladi shuningdek shamol bilan uzoq manbalardan ifloslangan havo ko'chishi natijasini ham aks ettirishi mumkin\n\nTROPOMI o'lchovlarining CO mahsuloti uchun fazoviy piksel o'lchamlari 7 x 7 kilometr\n\nNodata ma'lumot yo'q piksellar hudud ustida yaroqli kuzatuv bo'lmaganda yoki sifat bo'yicha tanlab tashlanganda paydo bo'ladi parvoz vaqtida Yerning yarmi qorong'ilikda qoladi va optik usul bilan kuzatilmaydi shuningdek bulutlar va xiralik past qatlamlarni yopib qo'yganda aerozollar va yer yuzasi sharoitlari murakkab bo'lib tiklashni yomonlashtirganda qa_value sifat ko'rsatkichi bo'yicha piksel chiqarib tashlanganda ayrim orbitalarda parvoz yo'nalishi bo'ylab artefakt chiziqlari uchrashi mumkin bunday artefaktlar filtrlashda niqoblanadi va qo'shimcha ma'lumot yo'q zonalarini keltirib chiqaradi\n\nManbalar\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-carbon-monoxide\nhttps://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2018GL077045\nhttps://acp.copernicus.org/articles/22/14355/2022/",
+        "ru": "Угарный газ CO атмосферный загрязнитель образуется при неполном сгорании топлива и биомассы основные источники транспорт отопление промышленность пожары и сжигание растительности CO используют как индикатор процессов горения и переноса загрязненного воздуха на региональные расстояния\n\nНабор данных COPERNICUS S5P OFFL L3 CO содержит спутниковые измерения Sentinel 5P прибор TROPOMI в виде регулярных карт уровня L3 продукт относится к типу OFFL и публикуется с задержкой относительно времени съемки обычно на уровне нескольких дней по сравнению с датой наблюдения\n\nФизическая величина слоя CO column number density это суммарная вертикальная колонка CO в единицах моль на квадратный метр показатель описывает весь столб воздуха над каждой ячейкой карты и не является приземной концентрацией повышенные значения на карте означают что суммарное содержание CO в столбе атмосферы над этой территорией выше фонового уровня устойчивые области повышенных значений и протяженные шлейфы часто соответствуют пожарам крупным городским агломерациям и промышленным районам а также могут отражать перенос загрязненного воздуха ветром от удаленных источников\n\nПространственное разрешение измерений TROPOMI для продукта CO в надире составляет 7 на 7 километров итоговые карты уровня L3 формируются путем приведения орбитальных измерений к регулярной сетке и отображают результаты этой привязки без увеличения физической детализации исходного пикселя",
+        "en": "Carbon monoxide (CO) is an atmospheric pollutant formed during incomplete combustion of fuel and biomass. Main sources include transport heating industry fires and vegetation burning. CO is used as an indicator of combustion processes and air pollution transport over regional distances.\n\nThe COPERNICUS S5P OFFL L3 CO dataset contains satellite measurements from Sentinel 5P TROPOMI instrument as regular L3 level maps. The product is OFFL type and published with a delay relative to acquisition time usually on the order of several days compared to the observation date.\n\nThe physical quantity of CO column number density is the total vertical column of CO in units of mol/m² This indicator describes the entire atmospheric column above each grid cell and is not a ground-level concentration. Elevated values on the map indicate that the total CO content in the atmospheric column above that territory is above background levels. Sustained elevated areas and extended plumes often correspond to fires large urban agglomerations and industrial areas and can also reflect the transport of polluted air by wind from distant sources.\n\nThe spatial resolution of TROPOMI measurements for the CO product at nadir is 7 by 7 kilometers. The final L3 level maps are formed by bringing orbital measurements to a regular grid and display the results of this projection without increasing the physical detail of the original pixel."
+      },
+      "descriptionS5": {
+        "uz-Cyrl": "Uglerod monooksidi CO рангсиз ва ҳидсиз заҳарли газ бўлиб ёқилғи ва биомасса тўлиқ ёнмаганда ҳосил бўлади асосий манбалар транспорт иситиш саноат ёнғинлар ва ўсимлик қолдиқларини ёқиш CO ёниш жараёнлари ва ифлосланишнинг минтақавий масофаларга кўчишини баҳолаш учун индикатор сифатида ишлатилади\n\nCOPERNICUS S5P OFFL L3 CO маълумотлар тўплами Sentinel 5P TROPOMI ўлчовларини L3 даражадаги мунтазам хариталар кўринишида тақдим этади маҳсулот OFFL турига киради ва суратга олиш вақтидан кейин одатда бир неча кун кечикиш билан эълон қилинади\n\nҚатламнинг физик катталиги CO_column_number_density бу CO нинг умумий вертикал устуни бўлиб квадрат метрга мол бирликларида берилади кўрсаткич харита ячейкаси устидаги бутун ҳаво устунини тавсифлайди ва ер сатҳидаги консентрация эмас харитадаги юқори қийматлар CO нинг атмосфера устунидаги умумий миқдори фон даражасидан юқори эканини англатади барқарор юқори зоналар ва чўзилган шлейфлар кўпинча ёнғинлар йирик шаҳар агломерациялари ва саноат районлари билан боғлиқ бўлади шунингдек шамол билан узоқ манбалардан ифлосланган ҳаво кўчиши натижасини ҳам акс эттириши мумкин\n\nTROPOMI ўлчовларининг CO маҳсулоти учун фазовий пиксел ўлчамлари 7 x 7 километр\n\nNodata маълумот йўқ пикселлар ҳудуд устида яроқли кузатув бўлмаганда ёки сифат бўйича танлаб ташланганда пайдо бўлади парвоз вақтида Ернинг ярми қоронғиликда қолади ва оптик усул билан кузатилмайди шунингдек булутлар ва хиралик паст қатламларни ёпиб қўйганда аэрозоллар ва ер юзаси шароитлари мураккаб бўлиб тиклашни ёмонлаштирганда qa_value сифат кўрсаткичи бўйича пиксел чиқариб ташланганда айрим орбиталларда парвоз йўналиши бўйлаб артефакт чизиқлари учраши мумкин бундай артефактлар фильтрлашда ниқобланади ва қўшимча маълумот йўқ зоналарини келтириб чиқаради\n\nМанбалар\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-carbon-monoxide\nhttps://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2018GL077045\nhttps://acp.copernicus.org/articles/22/14355/2022/",
+        "uz-Latn": "Uglerod monooksidi CO rangsiz va hidsiz zaharli gaz bo'lib yoqilg'i va biomassa to'liq yonmaganda hosil bo'ladi asosiy manbalar transport isitish sanoat yong'inlar va o'simlik qoldiqlarini yoqish CO yonish jarayonlari va ifloslanishning mintaqaviy masofalarga ko'chishini baholash uchun indikator sifatida ishlatiladi\n\nCOPERNICUS S5P OFFL L3 CO ma'lumotlar to'plami Sentinel 5P TROPOMI o'lchovlarini L3 darajadagi muntazam xaritalar ko'rinishida taqdim etadi mahsulot OFFL turiga kiradi va suratga olish vaqtidan keyin odatda bir necha kun kechikish bilan e'lon qilinadi\n\nQatlamning fizik kattaligi CO_column_number_density bu CO ning umumiy vertikal ustuni bo'lib kvadrat metrga mol birliklarida beriladi ko'rsatkich xarita yacheykasi ustidagi butun havo ustunini tavsiflaydi va yer sathidagi konsentratsiya emas xaritadagi yuqori qiymatlar CO ning atmosfera ustunidagi umumiy miqdori fon darajasidan yuqori ekanini anglatadi barqaror yuqori zonalar va cho'zilgan shleyflar ko'pincha yong'inlar yirik shahar aglomeratsiyalari va sanoat rayonlari bilan bog'liq bo'ladi shuningdek shamol bilan uzoq manbalardan ifloslangan havo ko'chishi natijasini ham aks ettirishi mumkin\n\nTROPOMI o'lchovlarining CO mahsuloti uchun fazoviy piksel o'lchamlari 7 x 7 kilometr\n\nNodata ma'lumot yo'q piksellar hudud ustida yaroqli kuzatuv bo'lmaganda yoki sifat bo'yicha tanlab tashlanganda paydo bo'ladi parvoz vaqtida Yerning yarmi qorong'ilikda qoladi va optik usul bilan kuzatilmaydi shuningdek bulutlar va xiralik past qatlamlarni yopib qo'yganda aerozollar va yer yuzasi sharoitlari murakkab bo'lib tiklashni yomonlashtirganda qa_value sifat ko'rsatkichi bo'yicha piksel chiqarib tashlanganda ayrim orbitalarda parvoz yo'nalishi bo'ylab artefakt chiziqlari uchrashi mumkin bunday artefaktlar filtrlashda niqoblanadi va qo'shimcha ma'lumot yo'q zonalarini keltirib chiqaradi\n\nManbalar\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-carbon-monoxide\nhttps://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2018GL077045\nhttps://acp.copernicus.org/articles/22/14355/2022/",
+        "en": "Carbon monoxide CO is a toxic gas with no color or odor. It forms during incomplete combustion of fuel and biomass. Main sources include transport, heating, industry, fires, and vegetation burning. CO is used as an indicator of combustion processes and the transport of pollution over regional distances.\n\nThe dataset COPERNICUS S5P OFFL L3 CO contains satellite measurements from Sentinel-5P, the TROPOMI instrument, presented as regular Level-3 maps. The product belongs to the OFFL type and is published with a delay relative to acquisition time, usually on the order of several days compared to the observation date.\n\nThe physical quantity of the layer CO column number density is the total vertical column of CO in units of moles per square meter. The parameter describes the entire air column above each map cell and is not a near-surface concentration. Elevated values on the map mean that the total CO content in the atmospheric column over that area is higher than the background level. Persistent areas of elevated values and extended plumes often correspond to fires, large urban agglomerations and industrial areas, and may also reflect wind transport of polluted air from remote sources.\n\nThe spatial resolution of TROPOMI measurements for the CO product at nadir is 7 by 7 kilometers. The final Level-3 maps are formed by mapping orbital measurements to a regular grid and show the result of this mapping without increasing the physical detail of the original pixel.\n\nNodata pixels. Pixels without data occur when there is no valid observation over the area or when it is excluded by quality screening. Half of the Earth is in darkness at the time of overpass and is not observed by the optical method. Gaps also occur due to clouds and haze that obscure the lower atmospheric layers, due to aerosols and complex surface conditions that degrade retrieval, and due to exclusion of pixels by the quality indicator qa value. In addition, some orbits may contain stripes of artifacts along the flight direction that may be masked during filtering and lead to additional areas without data.\n\nSource\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-carbon-monoxide\nhttps://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2018GL077045\nhttps://acp.copernicus.org/articles/22/14355/2022/",
+        "ru": "Угарный газ CO бесцветный без запаха токсичный газ образуется при неполном сгорании топлива и биомассы основные источники транспорт отопление промышленность пожары и сжигание растительности CO используют как индикатор процессов горения и переноса загрязнений на региональные расстояния\n\nНабор данных COPERNICUS S5P OFFL L3 CO содержит спутниковые измерения Sentinel 5P прибор TROPOMI в виде регулярных карт уровня L3 продукт относится к типу OFFL и публикуется с задержкой относительно времени съемки обычно на уровне нескольких дней по сравнению с датой наблюдения\n\nФизическая величина слоя CO column number density это суммарная вертикальная колонка CO в единицах моль на квадратный метр показатель описывает весь столб воздуха над каждой ячейкой карты и не является приземной концентрацией повышенные значения на карте означают что суммарное содержание CO в столбе атмосферы над этой территорией выше фонового уровня устойчивые области повышенных значений и протяженные шлейфы часто соответствуют пожарам крупным городским агломерациям и промышленным районам а также могут отражать перенос загрязненного воздуха ветром от удаленных источников\n\nПространственное разрешение измерений TROPOMI для продукта CO в надире составляет 7 на 7 километров итоговые карты уровня L3 формируются путем приведения орбитальных измерений к регулярной сетке и отображают результаты этой привязки без увеличения физической детализации исходного пикселя\n\nNodata пиксели без данных возникают когда над территорией нет валидного наблюдения либо оно исключено отбором качества половина Земли в момент пролета находится в темноте и не наблюдается оптическим методом также пропуски появляются из за облаков и дымки которые закрывают нижние слои атмосферы из за аэрозолей и сложных условий поверхности которые ухудшают восстановление и из за исключения пикселей по показателю качества qa value кроме того в отдельных орбитах возможны полосы артефактов вдоль направления полета которые могут быть замаскированы при фильтрации и приводить к дополнительным областям без данных\n\nИсточник\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-carbon-monoxide\nhttps://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2018GL077045\nhttps://acp.copernicus.org/articles/22/14355/2022/"
+      },
+      "descriptionADS": {
+        "uz-Cyrl": "Uglerod monooksidi CO атмосфера ифлослантирувчиси бўлиб ёқилғи ва биомасса тўлиқ ёнмаганда ҳосил бўлади асосий манбалар транспорт иситиш саноат ёнғинлар ва ўсимлик қолдиқларини ёқиш CO ёниш жараёнлари ва ифлосланган ҳавонинг минтақавий масофаларга кўчишини баҳолаш учун индикатор сифатида ишлатилади\n\nADS тизимидаги CAMS global atmospheric composition forecasts маълумотлар тўплами атмосферанинг таркиби бўйича ҳисобланган майдонларни тақдим этади маълумотлар атмосфера модели ва кимё блоклари асосида шакллантирилади сунъий йўлдош кузатувлари ассимиляцияси қўлланилади натижа таҳлил ва бир неча суткага прогноз сифатида берилади янгиланиш кунига икки марта 00 ва 12 UTC ҳисоблари бўйича амалга оширилади\n\nҚатламнинг физик катталиги total_column_carbon_monoxide бу CO нинг умумий вертикал устуни бўлиб квадрат метрга килограмм бирликларида берилади кўрсаткич харита ячейкаси устидаги бутун ҳаво устунини тавсифлайди ва ер сатҳидаги консентрация эмас харитадаги юқори қийматлар CO нинг атмосфера устунидаги умумий миқдори фон даражасидан юқори эканини англатади барқарор юқори зоналар ва чўзилган шлейфлар кўпинча ёнғинлар йирик саноат районлари ва шаҳар агломерациялари билан боғлиқ бўлади шунингдек шамол билан узоқ манбалардан ифлосланиш кўчиши натижасини ҳам акс эттириши мумкин\n\nФазовий ажратиш қобилияти тахминан 40 километр глобал қамров\n\nМанбалар\nhttps://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts?tab=overview\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-carbon-monoxide\nhttps://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2018GL077045\nhttps://acp.copernicus.org/articles/22/14355/2022/",
+        "uz-Latn": "Uglerod monooksidi CO atmosfera ifloslantiruvchisi bo'lib yoqilg'i va biomassa to'liq yonmaganda hosil bo'ladi asosiy manbalar transport isitish sanoat yong'inlar va o'simlik qoldiqlarini yoqish CO yonish jarayonlari va ifloslangan havoning mintaqaviy masofalarga ko'chishini baholash uchun indikator sifatida ishlatiladi\n\nADS tizimidagi CAMS global atmospheric composition forecasts ma'lumotlar to'plami atmosferaning tarkibi bo'yicha hisoblangan maydonlarni taqdim etadi ma'lumotlar atmosfera modeli va kimyo bloklari asosida shakllantiriladi sun'iy yo'ldosh kuzatuvlari assimilyatsiyasi qo'llaniladi natija tahlil va bir necha sutkaga prognoz sifatida beriladi yangilanish kuniga ikki marta 00 va 12 UTC hisoblari bo'yicha amalga oshiriladi\n\nQatlamning fizik kattaligi total_column_carbon_monoxide bu CO ning umumiy vertikal ustuni bo'lib kvadrat metrga kilogramm birliklarida beriladi ko'rsatkich xarita yacheykasi ustidagi butun havo ustunini tavsiflaydi va yer sathidagi konsentratsiya emas xaritadagi yuqori qiymatlar CO ning atmosfera ustunidagi umumiy miqdori fon darajasidan yuqori ekanini anglatadi barqaror yuqori zonalar va cho'zilgan shleyflar ko'pincha yong'inlar yirik sanoat rayonlari va shahar aglomeratsiyalari bilan bog'liq bo'ladi shuningdek shamol bilan uzoq manbalardan ifloslanish ko'chishi natijasini ham aks ettirishi mumkin\n\nFazoviy ajratish qobiliyati taxminan 40 kilometr global qamrov\n\nManbalar\nhttps://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts?tab=overview\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-carbon-monoxide\nhttps://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2018GL077045\nhttps://acp.copernicus.org/articles/22/14355/2022/",
+        "en": "Carbon monoxide CO is an atmospheric pollutant formed during incomplete combustion of fuel and biomass. Main sources include transport, heating, industry, fires, and vegetation burning. CO is used as an indicator of combustion processes and the transport of polluted air over regional distances.\n\nThe dataset CAMS global atmospheric composition forecasts in the ADS system contains computed atmospheric composition fields that are produced using an atmospheric and chemistry model with assimilation of satellite observations and are then provided as analysis and as a forecast for several days ahead. The data are updated twice daily for the 00 and 12 UTC runs.\n\nThe physical quantity of the layer total column carbon monoxide is the total vertical column of CO in units of kilograms per square meter. The parameter describes the entire air column above each grid cell and is not a near-surface concentration. Elevated values on the map mean that the total CO content in the atmospheric column over that area is higher than the background level. Persistent areas of elevated values and extended plumes often correspond to fires, major industrial regions and urban agglomerations, and may also reflect wind transport of pollution from remote sources.\n\nThe spatial resolution of the data is approximately 40 kilometers with global coverage.\n\nSource\nhttps://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts?tab=overview\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-carbon-monoxide\nhttps://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2018GL077045\nhttps://acp.copernicus.org/articles/22/14355/2022/",
+        "ru": "Угарный газ CO атмосферный загрязнитель образуется при неполном сгорании топлива и биомассы основные источники транспорт отопление промышленность пожары и сжигание растительности CO используют как индикатор процессов горения и переноса загрязненного воздуха на региональные расстояния\n\nНабор данных CAMS global atmospheric composition forecasts в системе ADS содержит расчетные поля состава атмосферы которые формируются на основе модели атмосферы и химии с использованием ассимиляции спутниковых наблюдений и затем используются как анализ и как прогноз на несколько суток вперед данные обновляются два раза в сутки по расчетам на 00 и 12 UTC\n\nФизическая величина слоя total column carbon monoxide это суммарная вертикальная колонка CO в единицах килограмм на квадратный метр показатель описывает весь столб воздуха над каждой ячейкой сетки и не является приземной концентрацией повышенные значения на карте означают что суммарное содержание CO в столбе атмосферы над этой территорией выше фонового уровня устойчивые области повышенных значений и протяженные шлейфы часто соответствуют пожарам крупным промышленным районам и городским агломерациям а также могут отражать перенос загрязнения ветром от удаленных источников\n\nПространственное разрешение данных составляет приблизительно 40 километров глобальное покрытие\n\nИсточник\nhttps://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts?tab=overview\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-carbon-monoxide\nhttps://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2018GL077045\nhttps://acp.copernicus.org/articles/22/14355/2022/"
+      }
+    },
+    "CH4": {
+      "uz-Cyrl": "Метан",
+      "uz-Latn": "Metan",
+      "ru": "Метан",
+      "en": "Methane",
+      "unit": {
+        "uz-Cyrl": "ппм",
+        "uz-Latn": "ppm",
+        "ru": "ппм",
+        "en": "ppm"
+      },
+      "description": {
+        "uz-Cyrl": "Metan CH4 prirodnyy gaz bez tsvet va zapakha formuluetsya v prirodных i tekhnogennyh processах osnovnye istochniki dobycha pererabotka i transportirovka nefti i gaza utechki iz truboprovodov i kompressornyh stanciy poligony othodov bolota i drugie vodno bolotnye ekosistemy selskoe hozyaystvo metan yavlyaetsya znachimym parnikovym gazom poэtomy ego raspredelenie ispol'zuyut dlya poiska zon povyshennyh vybrosov ocenki regional'nogo fona i otslezzhivaniya perenosov vozdushnyh mass\n\nNabor dannyh COPERNICUS S5P OFFL L3 CH4 soderzhit sputnikovye izmereniya Sentinel 5P pribok TROPOMI v vide regulyrnyh kart urovnya L3 produkt otnositsya k tipu OFFL i publikuetsya s zaderzhkoy otnositel'no vremeni syemki obychno na urovne neskol'kih dney po sravneniyu s datoy nablyudeniya\n\nFizicheskaya velichina sloya CH4 column volume mixing ratio dry air eto XCH4 srednyaya po vertikal'noy kolonne atmosfery mol'naya dolya metana v sukhom vozdukhe pokazatel' opisyvaet ves' stolb vozdukha nad kazhdoy yacheykoy karty i ne yavlyaetsya prizemnoy koncentraciey znacheniya interpretiruetsya kak chasti na milliard povyshennye znacheniya na karte означают chto srednee soderzhanie metana v stolbe atmosfery nad etoy territorией vyshe fonovogo urovnya ustoyčivye oblasti povyshennyh znacheniy i protyazhennyh shlleyfy chasto sootvetstvuyut zonam dobychi i pererabotki uglevodorodov poligonam othodov krupnym sel'skohozySy",
+        "uz-Latn": "Metan CH4 rangsiz va hidsiz tabiiy gaz bo'lib u tabiiy va texnogen jarayonlarda hosil bo'ladi asosiy manbalar neft va gazni qazib olish qayta ishlash va tashish quvurlar va kompressor stansiyalaridagi sizib chiqishlar chiqindi poligonlari botqoqliklar va boshqa suv botqoqli ekotizimlar qishloq xo'jaligi metan kuchli issiqxona gazi bo'lgani uchun uning taqsimoti yuqori chiqarilish zonalarini izlash mintaqaviy fonni baholash va havo massalarining ko'chishini kuzatishda qo'llaniladi\n\nCOPERNICUS S5P OFFL L3 CH4 ma'lumotlar to'plami Sentinel 5P sun'iy yo'ldoshi TROPOMI asbobi o'lchovlarini L3 darajadagi muntazam xaritalar ko'rinishida taqdim etadi mahsulot OFFL turiga kiradi va suratga olish vaqtidan keyin odatda bir necha kun kechikish bilan e'lon qilinadi\n\nQatlamning fizik kattaligi CH4_column_volume_mixing_ratio_dry_air bu XCH4 ya'ni atmosferaning vertikal ustuni bo'yicha metanning quruq havodagi o'rtacha mol ulushi ko'rsatkich har bir xarita yacheykasi ustidagi butun havo ustunini tavsiflaydi va yer sathidagi konsentratsiya emas qiymatlar milliard ulushlarda talqin qilinadi xaritadagi yuqori qiymatlar ushbu hudud ustidagi atmosfera ustunida metanning o'rtacha miqdori fon darajasidan yuqori ekanini anglatadi barqaror yuqori zonalar va cho'zilgan shleyflar ko'pincha uglevodorodlarni qazib olish va qayta ishlash hududlari chiqindi poligonlari yirik qishloq xo'jaligi rayonlari bilan bog'liq bo'ladi shuningdek shamol bilan uzoq manbalardan metan ko'chishi natijasini ham aks ettirishi mumkin\n\nTROPOMI o'lchovlarining metan mahsuloti uchun piksel o'lchamlari 7 x 7 kilometr\n\nNodata ma'lumot yo'q piksellar hudud ustida yaroqli kuzatuv bo'lmaganda yoki sifat bo'yicha tanlab tashlanganda paydo bo'ladi parvoz vaqtida Yerning yarmi qorong'ilikda qoladi va optik usul bilan kuzatilmaydi shuningdek bulutlar va xiralik past qatlamlarni yopib qo'yganda yer yuzasi va aerozol sharoitlari murakkab bo'lib metanni tiklashni yomonlashtirganda qa_value sifat ko'rsatkichi bo'yicha piksel chiqarib tashlanganda ayrim orbitalarda parvoz yo'nalishi bo'ylab noto'g'ri qiymatlar chiziqlari uchrashi mumkin bunday artefaktlar filtrlashda niqoblanadi va qo'shimcha ma'lumot yo'q zonalarini keltirib chiqaradi\n\nManbalar\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/tropomi-level-2-methane\nhttps://acp.copernicus.org/articles/24/10441/2024/\nhttps://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2018GL077045",
+        "ru": "Метан CH4 природный газ без цвета и запаха формируется в природных и техногенных процессах основные источники добыча переработка и транспортировка нефти и газа утечки из трубопроводов и компрессорных станций полигоны отходов болота и другие водно болотные экосистемы сельское хозяйство метан является значимым парниковым газом поэтому его распределение используют для поиска зон повышенных выбросов оценки регионального фона и отслеживания переносов воздушных масс\n\nНабор данных COPERNICUS S5P OFFL L3 CH4 содержит спутниковые измерения Sentinel 5P прибор TROPOMI в виде регулярных карт уровня L3 продукт относится к типу OFFL и публикуется с задержкой относительно времени съемки обычно на уровне нескольких дней по сравнению с датой наблюдения\n\nФизическая величина слоя CH4 column volume mixing ratio dry air это XCH4 средняя по вертикальной колонке атмосферы мольная доля метана в сухом воздухе показатель описывает весь столб воздуха над каждой ячейкой карты и не является приземной концентрацией значения интерпретируются как части на миллиард повышенные значения на карте означают что среднее содержание метана в столбе атмосферы над этой территорией выше фонового уровня устойчивые области повышенных значений и протяженные шлейфы часто соответствуют зонам добычи и переработки углеводородов полигонам отходов крупным сельскохозяйственным районам а также могут отражать перенос метана ветром от удаленных источников\n\nПространственное разрешение измерений TROPOMI для продукта метана в надире составляет 7 на 7 километров",
+        "en": "Methane CH4 is a natural gas with no color and odor formed in natural and anthropogenic processes. Main sources include oil and gas production processing and transportation pipeline leaks landfills wetlands and agriculture. Methane is a significant greenhouse gas so its distribution is used to identify zones of elevated emissions assess regional background and track air mass transport.\n\nThe COPERNICUS S5P OFFL L3 CH4 dataset contains satellite measurements from Sentinel 5P TROPOMI instrument as regular L3 level maps. The product is OFFL type and published with a delay relative to acquisition time usually on the order of several days compared to the observation date.\n\nThe physical quantity of CH4 column volume mixing ratio dry air is the XCH4 average over the vertical atmospheric column expressed as the mole fraction of methane in dry air. This indicator describes the entire air column above each grid cell and is not a surface concentration. Values are interpreted as parts per billion. Elevated values on the map indicate that the average methane content in the atmospheric column above that territory is above background levels. Sustained elevated areas and extended plumes often correspond to zones of hydrocarbon extraction and processing landfills large agricultural areas and can also reflect methane transport by wind from distant sources."
+      },
+      "descriptionS5": {
+        "uz-Cyrl": "Метан CH4 рангсиз ва ҳидсиз табиий газ бўлиб у табиий ва техноген жараёнларда ҳосил бўлади асосий манбалар нефть ва газни қазиб олиш қайта ишлаш ва ташиш қувурлар ва компрессор станцияларидаги сизиб чиқишлар чиқинди полигонлари ботқоқликлар ва бошқа сув ботқоқли экотизимлар қишлоқ хўжалиги метан кучли иссиқхона гажи бўлгани учун унинг тақсимоти юқори чиқарилиш зоналарини излаш минтақавий фонни баҳолаш ва ҳаво массаларининг кўчишини кузатишда қўлланилади\n\nCOPERNICUS S5P OFFL L3 CH4 маълумотлар тўплами Sentinel 5P сунъий йўлдоши TROPOMI асбоби ўлчовларини L3 даражадаги мунтазам хариталар кўринишида тақдим этади маҳсулот OFFL турига киради ва суратга олиш вақтидан кейин одатда бир неча кун кечикиш билан эълон қилинади\n\nҚатламнинг физик катталиги CH4_column_volume_mixing_ratio_dry_air бу XCH4 яъни атмосферанинг вертикал устуни бўйича метаннинг қуруқ ҳаводаги ўртача мол улуши кўрсаткич ҳар бир харита ячейкаси устидаги бутун ҳаво устунини тавсифлайди ва ер сатҳидаги консентрация эмас қийматлар миллиард улушларда талқин қилинади харитадаги юқори қийматлар ушбу ҳудуд устидаги атмосфера устунида метаннинг ўртача миқдори фон даражасидан юқори эканини англатади барқарор юқори зоналар ва чўзилган шлейфлар кўпинча углеводородларни қазиб олиш ва қайта ишлаш ҳудудлари чиқинди полигонлари йирик қишлоқ хўжалиги районлари билан боғлиқ бўлади шунингдек шамол билан узоқ манбалардан метан кўчиши натижасини ҳам акс эттириши мумкин\n\nTROPOMI ўлчовларининг метан маҳсулоти учун пиксел ўлчамлари 7 x 7 километр\n\nNodata маълумот йўқ пикселлар ҳудуд устида яроқли кузатув бўлмаганда ёки сифат бўйича танлаб ташланганда пайдо бўлади парвоз вақтида Ернинг ярми қоронғиликда қолади ва оптик усул билан кузатилмайди шунингдек булутлар ва хиралик паст қатламларни ёпиб қўйганда ер юзаси ва аэрозол шароитлари мураккаб бўлиб метанни тиклашни ёмонлаштирганда qa_value сифат кўрсаткичи бўйича пиксел чиқариб ташланганда айрим орбиталларда парвоз йўналиши бўйлаб нотўғри қийматлар чизиқлари учраши мумкин бундай артефактлар фильтрлашда ниқобланади ва қўшимча маълумот йўқ зоналарини келтириб чиқаради\n\nМанбалар\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/tropomi-level-2-methane\nhttps://acp.copernicus.org/articles/24/10441/2024/\nhttps://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2018GL077045",
+        "uz-Latn": "Metan CH4 rangsiz va hidsiz tabiiy gaz bo'lib u tabiiy va texnogen jarayonlarda hosil bo'ladi asosiy manbalar neft va gazni qazib olish qayta ishlash va tashish quvurlar va kompressor stansiyalaridagi sizib chiqishlar chiqindi poligonlari botqoqliklar va boshqa suv botqoqli ekotizimlar qishloq xo'jaligi metan kuchli issiqxona gazi bo'lgani uchun uning taqsimoti yuqori chiqarilish zonalarini izlash mintaqaviy fonni baholash va havo massalarining ko'chishini kuzatishda qo'llaniladi\n\nCOPERNICUS S5P OFFL L3 CH4 ma'lumotlar to'plami Sentinel 5P sun'iy yo'ldoshi TROPOMI asbobi o'lchovlarini L3 darajadagi muntazam xaritalar ko'rinishida taqdim etadi mahsulot OFFL turiga kiradi va suratga olish vaqtidan keyin odatda bir necha kun kechikish bilan e'lon qilinadi\n\nQatlamning fizik kattaligi CH4_column_volume_mixing_ratio_dry_air bu XCH4 ya'ni atmosferaning vertikal ustuni bo'yicha metanning quruq havodagi o'rtacha mol ulushi ko'rsatkich har bir xarita yacheykasi ustidagi butun havo ustunini tavsiflaydi va yer sathidagi konsentratsiya emas qiymatlar milliard ulushlarda talqin qilinadi xaritadagi yuqori qiymatlar ushbu hudud ustidagi atmosfera ustunida metanning o'rtacha miqdori fon darajasidan yuqori ekanini anglatadi barqaror yuqori zonalar va cho'zilgan shleyflar ko'pincha uglevodorodlarni qazib olish va qayta ishlash hududlari chiqindi poligonlari yirik qishloq xo'jaligi rayonlari bilan bog'liq bo'ladi shuningdek shamol bilan uzoq manbalardan metan ko'chishi natijasini ham aks ettirishi mumkin\n\nTROPOMI o'lchovlarining metan mahsuloti uchun piksel o'lchamlari 7 x 7 kilometr\n\nNodata ma'lumot yo'q piksellar hudud ustida yaroqli kuzatuv bo'lmaganda yoki sifat bo'yicha tanlab tashlanganda paydo bo'ladi parvoz vaqtida Yerning yarmi qorong'ilikda qoladi va optik usul bilan kuzatilmaydi shuningdek bulutlar va xiralik past qatlamlarni yopib qo'yganda yer yuzasi va aerozol sharoitlari murakkab bo'lib metanni tiklashni yomonlashtirganda qa_value sifat ko'rsatkichi bo'yicha piksel chiqarib tashlanganda ayrim orbitalarda parvoz yo'nalishi bo'ylab noto'g'ri qiymatlar chiziqlari uchrashi mumkin bunday artefaktlar filtrlashda niqoblanadi va qo'shimcha ma'lumot yo'q zonalarini keltirib chiqaradi\n\nManbalar\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/tropomi-level-2-methane\nhttps://acp.copernicus.org/articles/24/10441/2024/\nhttps://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2018GL077045",
+        "en": "Methane CH4 is a natural gas with no color or odor. It forms through natural and anthropogenic processes. Main sources include oil and gas extraction, processing and transport; leaks from pipelines and compressor stations; waste landfills; wetlands and other waterlogged ecosystems; and agriculture. Methane is a significant greenhouse gas, therefore its distribution is used to identify areas of increased emissions, assess regional background levels, and track the transport of air masses.\n\nThe dataset COPERNICUS S5P OFFL L3 CH4 contains satellite measurements from Sentinel-5P, the TROPOMI instrument, presented as regular Level-3 maps. The product belongs to the OFFL type and is published with a delay relative to acquisition time, usually on the order of several days compared to the observation date.\n\nThe physical quantity of the layer CH4 column volume mixing ratio dry air is XCH4, the column-averaged dry-air mole fraction of methane. The parameter describes the entire air column above each map cell and is not a near-surface concentration. Values are interpreted as parts per billion. Elevated values on the map mean that the average methane content in the atmospheric column over that area is higher than the background level. Persistent areas of elevated values and extended plumes often correspond to hydrocarbon extraction and processing areas, waste landfills, and large agricultural regions, and may also reflect wind transport of methane from remote sources.\n\nThe spatial resolution of TROPOMI measurements for the methane product at nadir is 7 by 7 kilometers.\n\nNodata pixels. Pixels without data occur when there is no valid observation over the area or when it is excluded by quality screening. Half of the Earth is in darkness at the time of overpass and is not observed by the optical method. Gaps also occur due to clouds and haze that obscure the lower atmospheric layers, due to complex surface conditions and aerosols that degrade methane retrieval, and due to exclusion of pixels by the quality indicator qa value. In addition, some orbits contain stripes of erroneous values along the flight direction that may be masked during filtering and lead to additional areas without data.\n\nSource\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/tropomi-level-2-methane\nhttps://acp.copernicus.org/articles/24/10441/2024/\nhttps://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2018GL077045",
+        "ru": "Метан CH4 природный газ без цвета и запаха формируется в природных и техногенных процессах основные источники добыча переработка и транспортировка нефти и газа утечки из трубопроводов и компрессорных станций полигоны отходов болота и другие водно болотные экосистемы сельское хозяйство метан является значимым парниковым газом поэтому его распределение используют для поиска зон повышенных выбросов оценки регионального фона и отслеживания переносов воздушных масс\n\nНабор данных COPERNICUS S5P OFFL L3 CH4 содержит спутниковые измерения Sentinel 5P прибор TROPOMI в виде регулярных карт уровня L3 продукт относится к типу OFFL и публикуется с задержкой относительно времени съемки обычно на уровне нескольких дней по сравнению с датой наблюдения\n\nФизическая величина слоя CH4 column volume mixing ratio dry air это XCH4 средняя по вертикальной колонке атмосферы мольная доля метана в сухом воздухе показатель описывает весь столб воздуха над каждой ячейкой карты и не является приземной концентрацией значения интерпретируются как части на миллиард повышенные значения на карте означают что среднее содержание метана в столбе атмосферы над этой территорией выше фонового уровня устойчивые области повышенных значений и протяженные шлейфы часто соответствуют зонам добычи и переработки углеводородов полигонам отходов крупным сельскохозяйственным районам а также могут отражать перенос метана ветром от удаленных источников\n\nПространственное разрешение измерений TROPOMI для продукта метана в надире составляет 7 на 7 километров\n\nNodata пиксели без данных возникают когда над территорией нет валидного наблюдения либо оно исключено отбором качества половина Земли в момент пролета находится в темноте и не наблюдается оптическим методом также пропуски появляются из за облаков и дымки которые закрывают нижние слои атмосферы из за сложных условий поверхности и аэрозолей которые ухудшают восстановление метана и из за исключения пикселей по показателю качества qa value кроме того в отдельных орбитах встречаются полосы ошибочных значений вдоль направления полета которые могут быть замаскированы при фильтрации и приводить к дополнительным областям без данных\n\nИсточник\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/tropomi-level-2-methane\nhttps://acp.copernicus.org/articles/24/10441/2024/\nhttps://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2018GL077045"
+      }
+    },
+    "NO2": {
+      "uz-Cyrl": "Азот диоксиди",
+      "uz-Latn": "Azot dioksidi",
+      "ru": "Диоксид азота",
+      "en": "Nitrogen dioxide",
+      "unit": {
+        "uz-Cyrl": "моль/м²",
+        "uz-Latn": "mol/m²",
+        "ru": "моль/м²",
+        "en": "mol/m²"
+      },
+      "description": {
+        "uz-Cyrl": "Azot dioksidi NO2 atmosfer ifloslantiruvchi bog'langan yoqilg'i yoq'ilishi jarayonlari bilan asosiy manbalari transport isitish sanoat va yong'inlar NO2 fotoximik reaktsiyalarida ishtirok etadi va ifloslantiruvchining fazoviy taqsimoti o'lchanadi\n\nCOPERNICUS S5P OFFL L3 NO2 ma'lumotlar to'plami Sentinel 5P sun'iy yo'ldoshi TROPOMI asbobining o'lchovlarini o'z ichiga oladi L3 darajasidagi muntazam xaritalar shaklida Mahsulot OFFL turga kiradi va odatda suratga olish vaqtiga nisbatan bir necha kun kechiktirilganida nashr etiladi\n\nNO2 column number density sloyining fizik miqdori bu NO2 ning umumiy vertikal kolonnasi mol/m² birligida Ko'rsatkich atmosfera stolbining butun ustunini tavsiflaydi va yer qobiq konsentratsiyasi emas Xaritadagi yuqori qiymatlar atmosfera stolbida NO2 ning umumiy tarkibining shu hududdagi tasvir darajasidan yuqoriroqligini bildiradi\n\nTROPOMI o'lchovlarining fazoviy rezolyutsiyasi ko'pchilik mahsulotlar uchun zenit burchagida 3.5x7 kilometr tashkil etadi",
+        "uz-Latn": "Azot dioksidi NO2 yoqilg'i va biomassa yonishi bilan bog'liq atmosfera ifloslantiruvchisi asosiy manbalar transport issiqlik energetikasi sanoat va yong'inlar NO2 fotokimyoviy reaksiyalarda ishtirok etadi va shahar hamda sanoat chiqindilarining fazoviy taqsimoti va havo massalari bilan ko'chishini baholashda qo'llaniladi\n\nCOPERNICUS S5P OFFL L3 NO2 ma'lumotlar to'plami Sentinel 5P TROPOMI o'lchovlarini L3 darajadagi muntazam xaritalar ko'rinishida taqdim etadi mahsulot OFFL turiga kiradi va suratga olish vaqtidan keyin odatda bir necha kun kechikish bilan e'lon qilinadi\n\nQatlamning fizik kattaligi NO2_column_number_density bu NO2 ning umumiy vertikal ustuni bo'lib kvadrat metrga mol birliklarida beriladi ko'rsatkich xarita yacheykasi ustidagi butun havo ustunini tavsiflaydi va yer sathidagi konsentratsiya emas xaritadagi yuqori qiymatlar NO2 ning atmosfera ustunidagi umumiy miqdori fon darajasidan yuqori ekanini anglatadi barqaror yuqori zonalar ko'pincha shaharlar transport koridorlari issiqlik elektr stansiyalari va sanoat rayonlariga to'g'ri keladi cho'zilgan shleyflar shamol bilan ifloslanish ko'chishini aks ettirishi mumkin\n\nTROPOMI o'lchovlarining ko'pchilik mahsulotlari jumladan NO2 uchun piksel o'lchamlari 7 x 7 kilometr\n\nNodata ma'lumot yo'q piksellar hudud ustida yaroqli kuzatuv bo'lmaganda yoki sifat bo'yicha tanlab tashlanganda paydo bo'ladi parvoz vaqtida Yerning yarmi qorong'ilikda qoladi va optik usul bilan kuzatilmaydi shuningdek bulutlar va xiralik mavjud bo'lganda qa_value sifat ko'rsatkichi bo'yicha piksel chiqarib tashlanganda NO2 ning troposfer ustuni uchun ko'pincha boshqa mahsulotlarga nisbatan qat'iyroq sifat chegarasi qo'llaniladi toza hududlarda va signal past bo'lganda ustun qiymati manfiy chiqishi mumkin bu tiklash shovqini bilan bog'liq bo'lib ochiq artefaktlardan tashqari alohida o'chirishni talab qilmaydi\n\nManbalar\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-nitrogen-dioxide\nhttps://gmd.copernicus.org/articles/16/509/2023/\nhttps://sentinels.copernicus.eu/web/success-stories/-/sentinel-5p-data-map-nitrogen-dioxide-in-finland",
+        "ru": "Диоксид азота NO2 атмосферный загрязнитель связанный с процессами сжигания топлива основные источники транспорт теплоэнергетика промышленность и пожары NO2 участвует в фотохимических реакциях и используется для оценки пространственного распределения выбросов и переноса загрязненного воздуха\n\nНабор данных CAMS global atmospheric composition forecasts в системе ADS содержит расчетные поля состава атмосферы которые формируются на основе модели атмосферы и химии с использованием ассимиляции спутниковых наблюдений и затем используются как анализ и как прогноз на несколько суток вперед данные обновляются два раза в сутки по расчетам на 00 и 12 UTC\n\nФизическая величина слоя total column nitrogen dioxide это суммарная вертикальная колонка NO2 в единицах килограмм на квадратный метр показатель описывает весь столб воздуха над каждой ячейкой сетки и не является приземной концентрацией повышенные значения означают что суммарное содержание NO2 в столбе атмосферы выше фонового уровня\n\nПространственное разрешение данных составляет приблизительно 40 километров глобальное покрытие",
+        "en": "Nitrogen dioxide (NO2) is an atmospheric pollutant linked to fuel combustion processes. Main sources include transport heat and power plants industry and fires. NO2 participates in photochemical reactions and is used to assess spatial distribution of emissions and air pollution transport.\n\nThe CAMS global atmospheric composition forecasts dataset in the ADS system contains calculated atmospheric composition fields that are formed on the basis of an atmospheric and chemical model using assimilation of satellite observations and are then used as analysis and forecast for several days ahead. Data is updated twice daily based on calculations at 00 and 12 UTC.\n\nThe physical quantity of total column nitrogen dioxide is the total vertical column of NO2 in units of kg/m². This indicator describes the entire atmospheric column above each grid cell and is not a ground-level concentration. Elevated values indicate that the total NO2 content in the atmospheric column above that territory is above background levels.\n\nThe spatial resolution of the data is approximately 40 kilometers with global coverage."
+      },
+      "descriptionS5": {
+        "uz-Cyrl": "Азот диоксиди NO2 ёқилғи ва биомасса ёниши билан боғлиқ атмосфера ифлослантирувчиси асосий манбалар транспорт иссиқлик энергетикаси саноат ва ёнғинлар NO2 фотокимёвий реакцияларда иштирок этади ва шаҳар ҳамда саноат чиқиндиларининг фазовий тақсимоти ва ҳаво массалари билан кўчишини баҳолашда қўлланилади\n\nCOPERNICUS S5P OFFL L3 NO2 маълумотлар тўплами Sentinel 5P TROPOMI ўлчовларини L3 даражадаги мунтазам хариталар кўринишида тақдим этади маҳсулот OFFL турига киради ва суратга олиш вақтидан кейин одатда бир неча кун кечикиш билан эълон қилинади\n\nҚатламнинг физик катталиги NO2_column_number_density бу NO2 нинг умумий вертикал устуни бўлиб квадрат метрга мол бирликларида берилади кўрсаткич харита ячейкаси устидаги бутун ҳаво устунини тавсифлайди ва ер сатҳидаги консентрация эмас харитадаги юқори қийматлар NO2 нинг атмосфера устунидаги умумий миқдори фон даражасидан юқори эканини англатади барқарор юқори зоналар кўпинча шаҳарлар транспорт коридорлари иссиқлик электр станциялари ва саноат районларига тўғри келади чўзилган шлейфлар шамол билан ифлосланиш кўчишини акс эттириши мумкин\n\nTROPOMI ўлчовларининг кўпчилик маҳсулотлари жумладан NO2 учун пиксел ўлчамлари 7 x 7 километр\n\nNodata маълумот йўқ пикселлар ҳудуд устида яроқли кузатув бўлмаганда ёки сифат бўйича танлаб ташланганда пайдо бўлади парвоз вақтида Ернинг ярми қоронғиликда қолади ва оптик усул билан кузатилмайди шунингдек булутлар ва хиралик мавжуд бўлганда qa_value сифат кўрсаткичи бўйича пиксел чиқариб ташланганда NO2 нинг тропосфер устуни учун кўпинча бошқа маҳсулотларга нисбатан қатъийроқ сифат чегараси қўлланилади тоза ҳудудларда ва сигнал паст бўлганда устун қиймати манфий чиқиши мумкин бу тиклаш шовқини билан боғлиқ бўлиб очиқ артефактлардан ташқари алоҳида ўчиришни талаб қилмайди\n\nМанбалар\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-nitrogen-dioxide\nhttps://gmd.copernicus.org/articles/16/509/2023/\nhttps://sentinels.copernicus.eu/web/success-stories/-/sentinel-5p-data-map-nitrogen-dioxide-in-finland",
+        "uz-Latn": "Azot dioksidi NO2 yoqilg'i va biomassa yonishi bilan bog'liq atmosfera ifloslantiruvchisi asosiy manbalar transport issiqlik energetikasi sanoat va yong'inlar NO2 fotokimyoviy reaksiyalarda ishtirok etadi va shahar hamda sanoat chiqindilarining fazoviy taqsimoti va havo massalari bilan ko'chishini baholashda qo'llaniladi\n\nCOPERNICUS S5P OFFL L3 NO2 ma'lumotlar to'plami Sentinel 5P TROPOMI o'lchovlarini L3 darajadagi muntazam xaritalar ko'rinishida taqdim etadi mahsulot OFFL turiga kiradi va suratga olish vaqtidan keyin odatda bir necha kun kechikish bilan e'lon qilinadi\n\nQatlamning fizik kattaligi NO2_column_number_density bu NO2 ning umumiy vertikal ustuni bo'lib kvadrat metrga mol birliklarida beriladi ko'rsatkich xarita yacheykasi ustidagi butun havo ustunini tavsiflaydi va yer sathidagi konsentratsiya emas xaritadagi yuqori qiymatlar NO2 ning atmosfera ustunidagi umumiy miqdori fon darajasidan yuqori ekanini anglatadi barqaror yuqori zonalar ko'pincha shaharlar transport koridorlari issiqlik elektr stansiyalari va sanoat rayonlariga to'g'ri keladi cho'zilgan shleyflar shamol bilan ifloslanish ko'chishini aks ettirishi mumkin\n\nTROPOMI o'lchovlarining ko'pchilik mahsulotlari jumladan NO2 uchun piksel o'lchamlari 7 x 7 kilometr\n\nNodata ma'lumot yo'q piksellar hudud ustida yaroqli kuzatuv bo'lmaganda yoki sifat bo'yicha tanlab tashlanganda paydo bo'ladi parvoz vaqtida Yerning yarmi qorong'ilikda qoladi va optik usul bilan kuzatilmaydi shuningdek bulutlar va xiralik mavjud bo'lganda qa_value sifat ko'rsatkichi bo'yicha piksel chiqarib tashlanganda NO2 ning troposfer ustuni uchun ko'pincha boshqa mahsulotlarga nisbatan qat'iyroq sifat chegarasi qo'llaniladi toza hududlarda va signal past bo'lganda ustun qiymati manfiy chiqishi mumkin bu tiklash shovqini bilan bog'liq bo'lib ochiq artefaktlardan tashqari alohida o'chirishni talab qilmaydi\n\nManbalar\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-nitrogen-dioxide\nhttps://gmd.copernicus.org/articles/16/509/2023/\nhttps://sentinels.copernicus.eu/web/success-stories/-/sentinel-5p-data-map-nitrogen-dioxide-in-finland",
+        "en": "Nitrogen dioxide NO2 is an atmospheric pollutant associated with fuel combustion and biomass burning. Main sources include transport, heat and power generation, industry, and fires. NO2 participates in photochemical reactions and is used to assess the spatial distribution of urban and industrial emissions and their transport by air masses.\n\nThe dataset COPERNICUS S5P OFFL L3 NO2 contains satellite measurements from Sentinel-5P, the TROPOMI instrument, presented as regular Level-3 maps. The product belongs to the OFFL type and is published with a delay relative to acquisition time, usually on the order of several days compared to the observation date.\n\nThe physical quantity of the layer NO2 column number density is the total vertical column of NO2 in units of moles per square meter. The parameter describes the entire air column above each map cell and is not a near-surface concentration. Elevated values on the map mean that the total NO2 content in the atmospheric column over that area is higher than the background level. Persistent areas of elevated values often correspond to cities, transport corridors, power plants, and industrial areas. Extended plumes may reflect wind transport of pollution.\n\nThe spatial resolution of TROPOMI measurements for most products, including NO2, at nadir is 7 by 7 kilometers. The final Level-3 maps are formed by mapping orbital measurements to a regular grid and show the result of this mapping without increasing the physical detail of the original pixel.\n\nNodata pixels. Pixels without data occur when there is no valid observation over the area or when it is excluded by quality screening. Half of the Earth is in darkness at the time of overpass and is not observed by the optical method. Gaps also occur due to clouds and haze and due to exclusion of pixels by the quality indicator qa value. For the tropospheric NO2 column, a stricter quality threshold is applied than for many other products. In clean regions and at low signal, negative column values are possible due to retrieval noise and do not require removal except for obvious outliers.\n\nSource\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-nitrogen-dioxide\nhttps://gmd.copernicus.org/articles/16/509/2023/\nhttps://sentinels.copernicus.eu/web/success-stories/-/sentinel-5p-data-map-nitrogen-dioxide-in-finland",
+        "ru": "Диоксид азота NO2 атмосферный загрязнитель связанный с процессами сжигания топлива и биомассы основные источники транспорт теплоэнергетика промышленность и пожары NO2 участвует в фотохимических реакциях и используется для оценки пространственного распределения городских и промышленных выбросов и их переноса воздушными массами\n\nНабор данных COPERNICUS S5P OFFL L3 NO2 содержит спутниковые измерения Sentinel 5P прибор TROPOMI в виде регулярных карт уровня L3 продукт относится к типу OFFL и публикуется с задержкой относительно времени съемки обычно на уровне нескольких дней по сравнению с датой наблюдения\n\nФизическая величина слоя NO2 column number density это суммарная вертикальная колонка NO2 в единицах моль на квадратный метр показатель описывает весь столб воздуха над каждой ячейкой карты и не является приземной концентрацией повышенные значения на карте означают что суммарное содержание NO2 в столбе атмосферы над этой территорией выше фонового уровня устойчивые области повышенных значений часто соответствуют городам транспортным коридорам ТЭЦ и промышленным районам протяженные шлейфы могут отражать перенос загрязнения ветром\n\nПространственное разрешение измерений TROPOMI для большинства продуктов включая NO2 в надире составляет 7 на 7 километра итоговые карты уровня L3 формируются путем приведения орбитальных измерений к регулярной сетке и отображают результаты этой привязки без увеличения физической детализации исходного пикселя\n\nNodata пиксели без данных возникают когда над территорией нет валидного наблюдения либо оно исключено отбором качества половина Земли в момент пролета находится в темноте и не наблюдается оптическим методом также пропуски появляются из за облаков и дымки и из за исключения пикселей по показателю качества qa value для тропосферной колонки NO2 применяется более строгий порог качества чем для многих других продуктов в чистых регионах и при низком сигнале возможны отрицательные значения колонки что связано с шумом восстановления и не требует удаления кроме явных выбросов\n\nИсточник\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-nitrogen-dioxide\nhttps://gmd.copernicus.org/articles/16/509/2023/\nhttps://sentinels.copernicus.eu/web/success-stories/-/sentinel-5p-data-map-nitrogen-dioxide-in-finland"
+      },
+      "descriptionADS": {
+        "uz-Cyrl": "Азот диоксиди NO2 ёқилғи ёниши билан боғлиқ атмосфера ифлослантирувчиси асосий манбалар транспорт иссиқлик энергетикаси саноат ва ёнғинлар NO2 фотокимёвий реакцияларда иштирок этади ва чиқиндиларнинг тақсимоти ҳамда ифлосланган ҳавонинг кўчишини баҳолашда қўлланилади\n\nADS тизимидаги CAMS global atmospheric composition forecasts маълумотлар тўплами атмосферанинг таркиби бўйича ҳисобланган майдонларни тақдим этади маълумотлар атмосфера модели ва кимё блоклари асосида шакллантирилади сунъий йўлдош кузатувлари ассимиляцияси қўлланилади натижа таҳлил ва бир неча суткага прогноз сифатида берилади янгиланиш кунига икки марта 00 ва 12 UTC ҳисоблари бўйича амалга оширилади\n\nҚатламнинг физик катталиги total_column_nitrogen_dioxide бу NO2 нинг умумий вертикал устуни бўлиб квадрат метрга килограмм бирликларида берилади кўрсаткич харита ячейкаси устидаги бутун ҳаво устунини тавсифлайди ва ер сатҳидаги консентрация эмас харитадаги юқори қийматлар NO2 нинг атмосфера устунидаги умумий миқдори фон даражасидан юқори эканини англатади барқарор юқори зоналар кўпинча шаҳарлар саноат районлари ва йирик транспорт коридорларига мос келади чўзилган шлейфлар шамол билан ифлосланиш кўчишини акс эттириши мумкин\n\nФазовий ажратиш қобилияти тахминан 40 километр глобал қамров\n\nМанбалар\nhttps://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts?tab=overview\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-nitrogen-dioxide\nhttps://gmd.copernicus.org/articles/16/509/2023/\nhttps://sentinels.copernicus.eu/web/success-stories/-/sentinel-5p-data-map-nitrogen-dioxide-in-finland",
+        "uz-Latn": "Azot dioksidi NO2 yoqilg'i yonishi bilan bog'liq atmosfera ifloslantiruvchisi asosiy manbalar transport issiqlik energetikasi sanoat va yong'inlar NO2 fotokimyoviy reaksiyalarda ishtirok etadi va chiqindilarning taqsimoti hamda ifloslangan havoning ko'chishini baholashda qo'llaniladi\n\nADS tizimidagi CAMS global atmospheric composition forecasts ma'lumotlar to'plami atmosferaning tarkibi bo'yicha hisoblangan maydonlarni taqdim etadi ma'lumotlar atmosfera modeli va kimyo bloklari asosida shakllantiriladi sun'iy yo'ldosh kuzatuvlari assimilyatsiyasi qo'llaniladi natija tahlil va bir necha sutkaga prognoz sifatida beriladi yangilanish kuniga ikki marta 00 va 12 UTC hisoblari bo'yicha amalga oshiriladi\n\nQatlamning fizik kattaligi total_column_nitrogen_dioxide bu NO2 ning umumiy vertikal ustuni bo'lib kvadrat metrga kilogramm birliklarida beriladi ko'rsatkich xarita yacheykasi ustidagi butun havo ustunini tavsiflaydi va yer sathidagi konsentratsiya emas xaritadagi yuqori qiymatlar NO2 ning atmosfera ustunidagi umumiy miqdori fon darajasidan yuqori ekanini anglatadi barqaror yuqori zonalar ko'pincha shaharlar sanoat rayonlari va yirik transport koridorlariga mos keladi cho'zilgan shleyflar shamol bilan ifloslanish ko'chishini aks ettirishi mumkin\n\nFazoviy ajratish qobiliyati taxminan 40 kilometr global qamrov\n\nManbalar\nhttps://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts?tab=overview\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-nitrogen-dioxide\nhttps://gmd.copernicus.org/articles/16/509/2023/\nhttps://sentinels.copernicus.eu/web/success-stories/-/sentinel-5p-data-map-nitrogen-dioxide-in-finland",
+        "en": "Nitrogen dioxide NO2 is an atmospheric pollutant associated with fuel combustion. Main sources include transport, heat and power generation, industry, and fires. NO2 participates in photochemical reactions and is used to assess the spatial distribution of emissions and the transport of polluted air.\n\nThe dataset CAMS global atmospheric composition forecasts in the ADS system contains computed atmospheric composition fields that are produced using an atmospheric and chemistry model with assimilation of satellite observations and are then provided as analysis and as a forecast for several days ahead. The data are updated twice daily for the 00 and 12 UTC runs.\n\nThe physical quantity of the layer total column nitrogen dioxide is the total vertical column of NO2 in units of kilograms per square meter. The parameter describes the entire air column above each grid cell and is not a near-surface concentration. Elevated values on the map mean that the total NO2 content in the atmospheric column over that area is higher than the background level. Persistent areas of elevated values often correspond to cities, industrial areas, and major transport corridors. Extended plumes may reflect wind transport of pollution.\n\nThe spatial resolution of the data is approximately 40 kilometers with global coverage.\n\nSource\nhttps://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts?tab=overview\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-nitrogen-dioxide\nhttps://gmd.copernicus.org/articles/16/509/2023/\nhttps://sentinels.copernicus.eu/web/success-stories/-/sentinel-5p-data-map-nitrogen-dioxide-in-finland",
+        "ru": "Диоксид азота NO2 атмосферный загрязнитель связанный с процессами сжигания топлива основные источники транспорт теплоэнергетика промышленность и пожары NO2 участвует в фотохимических реакциях и используется для оценки пространственного распределения выбросов и переноса загрязненного воздуха\n\nНабор данных CAMS global atmospheric composition forecasts в системе ADS содержит расчетные поля состава атмосферы которые формируются на основе модели атмосферы и химии с использованием ассимиляции спутниковых наблюдений и затем используются как анализ и как прогноз на несколько суток вперед данные обновляются два раза в сутки по расчетам на 00 и 12 UTC\n\nФизическая величина слоя total column nitrogen dioxide это суммарная вертикальная колонка NO2 в единицах килограмм на квадратный метр показатель описывает весь столб воздуха над каждой ячейкой сетки и не является приземной концентрацией повышенные значения на карте означают что суммарное содержание NO2 в столбе атмосферы над этой территорией выше фонового уровня устойчивые области повышенных значений часто соответствуют городам промышленным районам и крупным транспортным коридорам протяженные шлейфы могут отражать перенос загрязнения ветром\n\nПространственное разрешение данных составляет приблизительно 40 километров глобальное покрытие\n\nИсточник\nhttps://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts?tab=overview\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-nitrogen-dioxide\nhttps://gmd.copernicus.org/articles/16/509/2023/\nhttps://sentinels.copernicus.eu/web/success-stories/-/sentinel-5p-data-map-nitrogen-dioxide-in-finland"
+      }
+    },
+    "SO2": {
+      "uz-Cyrl": "Олтингугурт диоксиди",
+      "uz-Latn": "Oltingugurt dioksidi",
+      "ru": "Диоксид серы",
+      "en": "Sulfur dioxide",
+      "unit": {
+        "uz-Cyrl": "моль/м²",
+        "uz-Latn": "mol/m²",
+        "ru": "моль/м²",
+        "en": "mol/m²"
+      },
+      "description": {
+        "uz-Cyrl": "Oltingu gurt dioksidi SO2 gazoobrasnый загрязнитель образуется при сжигании сернистого топлива в энергетике и промышленности при переработке сырья и в металлургии также выделяется при вулканической активности SO2 используют для мониторинга промышленных выбросов и обнаружения шлейфов при крупных выбросах и вулканических событиях\n\nCAMS global atmospheric composition forecasts ma'lumotlar to'plami ADS tizimida atmosferan tuzilishining hisob maydonlarini o'z ichiga oladi\n\nTotal column sulphur dioxide fizik miqdori bu SO2 ning umumiy vertikal kolonnasi kg/m² birligida",
+        "uz-Latn": "Oltingugurt dioksidi SO2 gazsimon ifloslantiruvchi bo'lib energetika va sanoatda oltingugurtli yoqilg'ini yoqishda xomashyoni qayta ishlashda va metallurgiyada hosil bo'ladi shuningdek vulqon faolligida ajraladi SO2 sanoat chiqindilarini monitoring qilish va yirik chiqarilish hamda vulqon hodisalarida shleyflarni aniqlash uchun ishlatiladi\n\nCOPERNICUS S5P OFFL L3 SO2 ma'lumotlar to'plami Sentinel 5P TROPOMI o'lchovlarini L3 darajadagi muntazam xaritalar ko'rinishida taqdim etadi mahsulot OFFL turiga kiradi va suratga olish vaqtidan keyin odatda bir necha kun kechikish bilan e'lon qilinadi\n\nQatlamning fizik kattaligi SO2_column_number_density bu SO2 ning umumiy vertikal ustuni bo'lib kvadrat metrga mol birliklarida beriladi ko'rsatkich xarita yacheykasi ustidagi butun havo ustunini tavsiflaydi va yer sathidagi konsentratsiya emas xaritadagi yuqori qiymatlar SO2 ning atmosfera ustunidagi umumiy miqdori fon darajasidan yuqori ekanini anglatadi barqaror yuqori zonalar va cho'zilgan shleyflar ko'pincha vulqonlar yirik sanoat manbalari va shamol bilan ko'chish jarayonlariga mos keladi\n\nTROPOMI o'lchovlarining ko'pchilik mahsulotlari jumladan SO2 uchun fazoviy piksel o'lchamlari 7 x 7 kilometr\n\nNodata ma'lumot yo'q piksellar hudud ustida yaroqli kuzatuv bo'lmaganda yoki sifat bo'yicha tanlab tashlanganda paydo bo'ladi parvoz vaqtida Yerning yarmi qorong'ilikda qoladi va optik usul bilan kuzatilmaydi shuningdek bulutlar va xiralik mavjud bo'lganda qa_value sifat ko'rsatkichi bo'yicha piksel chiqarib tashlanganda qo'shimcha ravishda spektral signal barqaror tiklash uchun yetarli bo'lmaganda yoki parvoz yo'nalishi bo'ylab artefaktlar filtrlashda niqoblanib ma'lumot yo'q zonalarini keltirib chiqarganda\n\nManbalar\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-sulphur-dioxide\nhttps://www.nature.com/articles/s41598-019-39279-y\nhttps://acp.copernicus.org/articles/20/5591/2020/",
+        "ru": "Диоксид серы SO2 газообразный загрязнитель образуется при сжигании сернистого топлива в энергетике и промышленности при переработке сырья и в металлургии также выделяется при вулканической активности SO2 используют для мониторинга промышленных выбросов и выявления крупных шлейфов при событиях высокого выброса\n\nНабор данных CAMS global atmospheric composition forecasts в системе ADS содержит расчетные поля состава атмосферы которые формируются на основе модели атмосферы и химии с использованием ассимиляции спутниковых наблюдений и затем используются как анализ и как прогноз на несколько суток вперед данные обновляются два раза в сутки по расчетам на 00 и 12 UTC\n\nФизическая величина слоя total column sulphur dioxide это суммарная вертикальная колонка SO2 в единицах килограмм на квадратный метр показатель описывает весь столб воздуха над каждой ячейкой сетки и не является приземной концентрацией повышенные значения означают что суммарное содержание SO2 в столбе атмосферы выше фонового уровня\n\nПространственное разрешение данных составляет приблизительно 40 километров глобальное покрытие",
+        "en": "Sulfur dioxide (SO2) is a gaseous pollutant formed during the combustion of sulfur-containing fuel in energy and industry during raw material processing and in metallurgy. It is also released during volcanic activity. SO2 is used to monitor industrial emissions and detect large-scale plumes during high-emission events.\n\nThe CAMS global atmospheric composition forecasts dataset in the ADS system contains calculated atmospheric composition fields formed on the basis of an atmospheric and chemical model using assimilation of satellite observations and then used as analysis and forecast for several days ahead. Data is updated twice daily based on calculations at 00 and 12 UTC.\n\nThe physical quantity of total column sulphur dioxide is the total vertical column of SO2 in units of kg/m². This indicator describes the entire atmospheric column above each grid cell and is not a ground-level concentration. Elevated values indicate that the total SO2 content in the atmospheric column is above background level.\n\nThe spatial resolution of the data is approximately 40 kilometers with global coverage."
+      },
+      "descriptionS5": {
+        "uz-Cyrl": "Oltingugurt dioksidi SO2 газсимон ифлослантирувчи бўлиб энергетика ва саноатда олтингугуртли ёқилғини ёқишда хомашёни қайта ишлашда ва металлургияда ҳосил бўлади шунингдек вулқон фаоллигида ажралади SO2 саноат чиқиндиларини мониторинг қилиш ва йирик чиқарилиш ҳамда вулқон ҳодисаларида шлейфларни аниқлаш учун ишлатилади\n\nCOPERNICUS S5P OFFL L3 SO2 маълумотлар тўплами Sentinel 5P TROPOMI ўлчовларини L3 даражадаги мунтазам хариталар кўринишида тақдим этади маҳсулот OFFL турига киради ва суратга олиш вақтидан кейин одатда бир неча кун кечикиш билан эълон қилинади\n\nҚатламнинг физик катталиги SO2_column_number_density бу SO2 нинг умумий вертикал устуни бўлиб квадрат метрга мол бирликларида берилади кўрсаткич харита ячейкаси устидаги бутун ҳаво устунини тавсифлайди ва ер сатҳидаги консентрация эмас харитадаги юқори қийматлар SO2 нинг атмосфера устунидаги умумий миқдори фон даражасидан юқори эканини англатади барқарор юқори зоналар ва чўзилган шлейфлар кўпинча вулқонлар йирик саноат манбалари ва шамол билан кўчиш жараёнларига мос келади\n\nTROPOMI ўлчовларининг кўпчилик маҳсулотлари жумладан SO2 учун фазовий пиксел ўлчамлари 7 x 7 километр\n\nNodata маълумот йўқ пикселлар ҳудуд устида яроқли кузатув бўлмаганда ёки сифат бўйича танлаб ташланганда пайдо бўлади парвоз вақтида Ернинг ярми қоронғиликда қолади ва оптик усул билан кузатилмайди шунингдек булутлар ва хиралик мавжуд бўлганда qa_value сифат кўрсаткичи бўйича пиксел чиқариб ташланганда қўшимча равишда спектрал сигнал барқарор тиклаш учун етарли бўлмаганда ёки парвоз йўналиши бўйлаб артефактлар фильтрлашда ниқобланиб маълумот йўқ зоналарини келтириб чиқарганда\n\nМанбалар\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-sulphur-dioxide\nhttps://www.nature.com/articles/s41598-019-39279-y\nhttps://acp.copernicus.org/articles/20/5591/2020/",
+        "uz-Latn": "Oltingugurt dioksidi SO2 gazsimon ifloslantiruvchi bo'lib energetika va sanoatda oltingugurtli yoqilg'ini yoqishda xomashyoni qayta ishlashda va metallurgiyada hosil bo'ladi shuningdek vulqon faolligida ajraladi SO2 sanoat chiqindilarini monitoring qilish va yirik chiqarilish hamda vulqon hodisalarida shleyflarni aniqlash uchun ishlatiladi\n\nCOPERNICUS S5P OFFL L3 SO2 ma'lumotlar to'plami Sentinel 5P TROPOMI o'lchovlarini L3 darajadagi muntazam xaritalar ko'rinishida taqdim etadi mahsulot OFFL turiga kiradi va suratga olish vaqtidan keyin odatda bir necha kun kechikish bilan e'lon qilinadi\n\nQatlamning fizik kattaligi SO2_column_number_density bu SO2 ning umumiy vertikal ustuni bo'lib kvadrat metrga mol birliklarida beriladi ko'rsatkich xarita yacheykasi ustidagi butun havo ustunini tavsiflaydi va yer sathidagi konsentratsiya emas xaritadagi yuqori qiymatlar SO2 ning atmosfera ustunidagi umumiy miqdori fon darajasidan yuqori ekanini anglatadi barqaror yuqori zonalar va cho'zilgan shleyflar ko'pincha vulqonlar yirik sanoat manbalari va shamol bilan ko'chish jarayonlariga mos keladi\n\nTROPOMI o'lchovlarining ko'pchilik mahsulotlari jumladan SO2 uchun fazoviy piksel o'lchamlari 7 x 7 kilometr\n\nNodata ma'lumot yo'q piksellar hudud ustida yaroqli kuzatuv bo'lmaganda yoki sifat bo'yicha tanlab tashlanganda paydo bo'ladi parvoz vaqtida Yerning yarmi qorong'ilikda qoladi va optik usul bilan kuzatilmaydi shuningdek bulutlar va xiralik mavjud bo'lganda qa_value sifat ko'rsatkichi bo'yicha piksel chiqarib tashlanganda qo'shimcha ravishda spektral signal barqaror tiklash uchun yetarli bo'lmaganda yoki parvoz yo'nalishi bo'ylab artefaktlar filtrlashda niqoblanib ma'lumot yo'q zonalarini keltirib chiqarganda\n\nManbalar\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-sulphur-dioxide\nhttps://www.nature.com/articles/s41598-019-39279-y\nhttps://acp.copernicus.org/articles/20/5591/2020/",
+        "en": "Sulfur dioxide SO2 is a gaseous pollutant formed during combustion of sulfur-containing fuel in energy and industry, during raw material processing and in metallurgy, and is also emitted by volcanic activity. SO2 is used to monitor industrial emissions and detect plumes during major emissions and volcanic events.\n\nThe dataset COPERNICUS S5P OFFL L3 SO2 contains satellite measurements from Sentinel-5P, the TROPOMI instrument, presented as regular Level-3 maps. The product belongs to the OFFL type and is published with a delay relative to acquisition time, usually on the order of several days compared to the observation date.\n\nThe physical quantity of the layer SO2 column number density is the total vertical column of SO2 in units of moles per square meter. The parameter describes the entire air column above each map cell and is not a near-surface concentration. Elevated values on the map mean that the total SO2 content in the atmospheric column over that area is higher than the background level. Persistent areas of elevated values and extended plumes often correspond to volcanoes, major industrial sources, and transport of air masses under wind.\n\nThe spatial resolution of TROPOMI measurements for most products, including SO2, at nadir is 7 by 7 kilometers. The final Level-3 maps are formed by mapping orbital measurements to a regular grid and show the result of this mapping without increasing the physical detail of the original pixel.\n\nNodata pixels. Pixels without data occur when there is no valid observation over the area or when it is excluded by quality screening. Half of the Earth is in darkness at the time of overpass and is not observed by the optical method. Gaps also occur due to clouds and haze and due to exclusion of pixels by the quality indicator qa value. Additional gaps may occur when the SO2 spectral signal is insufficient for a stable retrieval, or when artifacts along the flight direction are masked during filtering and lead to areas without data.\n\nSource\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-sulphur-dioxide\nhttps://www.nature.com/articles/s41598-019-39279-y\nhttps://acp.copernicus.org/articles/20/5591/2020/",
+        "ru": "Диоксид серы SO2 газообразный загрязнитель образуется при сжигании сернистого топлива в энергетике и промышленности при переработке сырья и в металлургии также выделяется при вулканической активности SO2 используют для мониторинга промышленных выбросов и обнаружения шлейфов при крупных выбросах и вулканических событиях\n\nНабор данных COPERNICUS S5P OFFL L3 SO2 содержит спутниковые измерения Sentinel 5P прибор TROPOMI в виде регулярных карт уровня L3 продукт относится к типу OFFL и публикуется с задержкой относительно времени съемки обычно на уровне нескольких дней по сравнению с датой наблюдения\n\nФизическая величина слоя SO2 column number density это суммарная вертикальная колонка SO2 в единицах моль на квадратный метр показатель описывает весь столб воздуха над каждой ячейкой карты и не является приземной концентрацией повышенные значения на карте означают что суммарное содержание SO2 в столбе атмосферы над этой территорией выше фонового уровня устойчивые области повышенных значений и протяженные шлейфы часто соответствуют вулканам крупным промышленным источникам и переносам воздушных масс при ветровом переносе\n\nПространственное разрешение измерений TROPOMI для большинства продуктов включая SO2 в надире составляет 7 на 7 километра итоговые карты уровня L3 формируются путем приведения орбитальных измерений к регулярной сетке и отображают результаты этой привязки без увеличения физической детализации исходного пикселя\n\nNodata пиксели без данных возникают когда над территорией нет валидного наблюдения либо оно исключено отбором качества половина Земли в момент пролета находится в темноте и не наблюдается оптическим методом также пропуски появляются из за облаков и дымки и из за исключения пикселей по показателю качества qa value дополнительно пропуски могут возникать при условиях когда спектральный сигнал SO2 недостаточен для устойчивого восстановления или когда артефакты вдоль направления полета маскируются фильтрацией и приводят к областям без данных\n\nИсточник\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-sulphur-dioxide\nhttps://www.nature.com/articles/s41598-019-39279-y\nhttps://acp.copernicus.org/articles/20/5591/2020/"
+      },
+      "descriptionADS": {
+        "uz-Cyrl": "Oltingugurt dioksidi SO2 газсимон ифлослантирувчи бўлиб энергетика ва саноатда олтингугуртли ёқилғини ёқишда хомашёни қайта ишлашда ва металлургияда ҳосил бўлади шунингдек вулқон фаоллигида ажралади SO2 саноат чиқиндиларини мониторинг қилиш ва йирик шлейфларни аниқлаш учун ишлатилади\n\nADS тизимидаги CAMS global atmospheric composition forecasts маълумотлар тўплами атмосферанинг таркиби бўйича ҳисобланган майдонларни тақдим этади маълумотлар атмосфера модели ва кимё блоклари асосида шакллантирилади сунъий йўлдош кузатувлари ассимиляцияси қўлланилади натижа таҳлил ва бир неча суткага прогноз сифатида берилади янгиланиш кунига икки марта 00 ва 12 UTC ҳисоблари бўйича амалга оширилади\n\nҚатламнинг физик катталиги total_column_sulphur_dioxide бу SO2 нинг умумий вертикал устуни бўлиб квадрат метрга килограмм бирликларида берилади кўрсаткич харита ячейкаси устидаги бутун ҳаво устунини тавсифлайди ва ер сатҳидаги консентрация эмас харитадаги юқори қийматлар SO2 нинг атмосфера устунидаги умумий миқдори фон даражасидан юқори эканини англатади барқарор юқори зоналар ва чўзилган шлейфлар кўпинча йирик саноат манбалари ва вулқон чиқарилишларига мос келади шунингдек ҳаво массалари билан кўчишни ҳам акс эттириши мумкин\n\nФазовий ажратиш қобилияти тахминан 40 километр глобал қамров\n\nМанбалар\nhttps://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts?tab=overview\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-sulphur-dioxide\nhttps://www.nature.com/articles/s41598-019-39279-y\nhttps://acp.copernicus.org/articles/20/5591/2020/",
+        "uz-Latn": "Oltingugurt dioksidi SO2 gazsimon ifloslantiruvchi bo'lib energetika va sanoatda oltingugurtli yoqilg'ini yoqishda xomashyoni qayta ishlashda va metallurgiyada hosil bo'ladi shuningdek vulqon faolligida ajraladi SO2 sanoat chiqindilarini monitoring qilish va yirik shleyflarni aniqlash uchun ishlatiladi\n\nADS tizimidagi CAMS global atmospheric composition forecasts ma'lumotlar to'plami atmosferaning tarkibi bo'yicha hisoblangan maydonlarni taqdim etadi ma'lumotlar atmosfera modeli va kimyo bloklari asosida shakllantiriladi sun'iy yo'ldosh kuzatuvlari assimilyatsiyasi qo'llaniladi natija tahlil va bir necha sutkaga prognoz sifatida beriladi yangilanish kuniga ikki marta 00 va 12 UTC hisoblari bo'yicha amalga oshiriladi\n\nQatlamning fizik kattaligi total_column_sulphur_dioxide bu SO2 ning umumiy vertikal ustuni bo'lib kvadrat metrga kilogramm birliklarida beriladi ko'rsatkich xarita yacheykasi ustidagi butun havo ustunini tavsiflaydi va yer sathidagi konsentratsiya emas xaritadagi yuqori qiymatlar SO2 ning atmosfera ustunidagi umumiy miqdori fon darajasidan yuqori ekanini anglatadi barqaror yuqori zonalar va cho'zilgan shleyflar ko'pincha yirik sanoat manbalari va vulqon chiqarilishlariga mos keladi shuningdek havo massalari bilan ko'chishni ham aks ettirishi mumkin\n\nFazoviy ajratish qobiliyati taxminan 40 kilometr global qamrov\n\nManbalar\nhttps://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts?tab=overview\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-sulphur-dioxide\nhttps://www.nature.com/articles/s41598-019-39279-y\nhttps://acp.copernicus.org/articles/20/5591/2020/",
+        "en": "Sulfur dioxide SO2 is a gaseous pollutant formed during combustion of sulfur-containing fuel in energy and industry, during raw material processing and in metallurgy, and is also emitted by volcanic activity. SO2 is used to monitor industrial emissions and identify large plumes during high-emission events.\n\nThe dataset CAMS global atmospheric composition forecasts in the ADS system contains computed atmospheric composition fields that are produced using an atmospheric and chemistry model with assimilation of satellite observations and are then provided as analysis and as a forecast for several days ahead. The data are updated twice daily for the 00 and 12 UTC runs.\n\nThe physical quantity of the layer total column sulphur dioxide is the total vertical column of SO2 in units of kilograms per square meter. The parameter describes the entire air column above each grid cell and is not a near-surface concentration. Elevated values on the map mean that the total SO2 content in the atmospheric column over that area is higher than the background level. Persistent areas of elevated values and extended plumes often correspond to major industrial sources and volcanic emissions and may also reflect transport of air masses.\n\nThe spatial resolution of the data is approximately 40 kilometers with global coverage.\n\nSource\nhttps://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts?tab=overview\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-sulphur-dioxide\nhttps://www.nature.com/articles/s41598-019-39279-y\nhttps://acp.copernicus.org/articles/20/5591/2020/",
+        "ru": "Диоксид серы SO2 газообразный загрязнитель образуется при сжигании сернистого топлива в энергетике и промышленности при переработке сырья и в металлургии также выделяется при вулканической активности SO2 используют для мониторинга промышленных выбросов и выявления крупных шлейфов при событиях высокого выброса\n\nНабор данных CAMS global atmospheric composition forecasts в системе ADS содержит расчетные поля состава атмосферы которые формируются на основе модели атмосферы и химии с использованием ассимиляции спутниковых наблюдений и затем используются как анализ и как прогноз на несколько суток вперед данные обновляются два раза в сутки по расчетам на 00 и 12 UTC\n\nФизическая величина слоя total column sulphur dioxide это суммарная вертикальная колонка SO2 в единицах килограмм на квадратный метр показатель описывает весь столб воздуха над каждой ячейкой сетки и не является приземной концентрацией повышенные значения на карте означают что суммарное содержание SO2 в столбе атмосферы над этой территорией выше фонового уровня устойчивые области повышенных значений и протяженные шлейфы часто соответствуют крупным промышленным источникам и вулканическим выбросам а также могут отражать перенос воздушных масс\n\nПространственное разрешение данных составляет приблизительно 40 километров глобальное покрытие\n\nИсточник\nhttps://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts?tab=overview\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-sulphur-dioxide\nhttps://www.nature.com/articles/s41598-019-39279-y\nhttps://acp.copernicus.org/articles/20/5591/2020/"
+      }
+    },
+    "HCHO": {
+      "uz-Cyrl": "Формальдегид",
+      "uz-Latn": "Formaldegid",
+      "ru": "Формальдегид",
+      "en": "Formaldehyde",
+      "unit": {
+        "uz-Cyrl": "моль/м²",
+        "uz-Latn": "mol/m²",
+        "ru": "моль/м²",
+        "en": "mol/m²"
+      },
+      "description": {
+        "uz-Cyrl": "Formaldegid HCHO gaz svyazan s khimiey letuchikhSoedineniy organicheskikh i protsessami okisleniya v atmosfere istochniki vklyuchayut fotokhimicheskoe obrazovanie iz predshestvennikov pozhary i szhiganie biomassy a takzhe antropogennye vybrosy predshestvennikov raspredelenie HCHO ispol'zuyut kak indikator oblastey aktivnoy fotokhimii i zon vliyaniya goreniya\n\nCAMS global atmospheric composition forecasts ma'lumotlar to'plami ADS tizimida\n\nFizik miqdori tropospheric HCHO column number density\n\nProstranstvennoe razreshenie dannyh sostavlyaet priblizitel'no 40 kilometrov globalnoe pokrytie",
+        "uz-Latn": "Formaldegid HCHO uchuvchi organik birikmalar kimyosi va atmosferadagi oksidlanish jarayonlari bilan bog'liq gaz manbalar fotoskimyoviy hosil bo'lish yong'inlar va biomassa yonishi shuningdek oldindan moddalarning antropogen chiqindilari HCHO taqsimoti faol fotokimyo hududlari va yonish ta'siri zonalarining indikatori sifatida qo'llaniladi\n\nCOPERNICUS S5P OFFL L3 HCHO ma'lumotlar to'plami Sentinel 5P TROPOMI o'lchovlarini L3 darajadagi muntazam xaritalar ko'rinishida taqdim etadi mahsulot OFFL turiga kiradi va suratga olish vaqtidan keyin odatda bir necha kun kechikish bilan e'lon qilinadi\n\nQatlamning fizik kattaligi tropospheric_HCHO_column_number_density bu HCHO ning troposferadagi vertikal ustuni bo'lib kvadrat metrga mol birliklarida beriladi ko'rsatkich har bir xarita yacheykasi ustidagi troposferada HCHO miqdorini tavsiflaydi va yer sathidagi konsentratsiya emas xaritadagi yuqori qiymatlar HCHO ning troposferadagi umumiy miqdori fon darajasidan yuqori ekanini anglatadi barqaror yuqori zonalar va cho'zilgan shleyflar ko'pincha yong'inlar shahar va sanoat hududlari hamda uchuvchi organik birikmalar oldindan moddalari yuqori bo'lgan rayonlarga mos keladi\n\nTROPOMI o'lchovlarining ko'pchilik mahsulotlari jumladan HCHO uchun piksel o'lchamlari 7 x 7 kilometr\n\nNodata ma'lumot yo'q piksellar hudud ustida yaroqli kuzatuv bo'lmaganda yoki sifat bo'yicha tanlab tashlanganda paydo bo'ladi parvoz vaqtida Yerning yarmi qorong'ilikda qoladi va optik usul bilan kuzatilmaydi shuningdek bulutlar va xiralik past qatlamlarni yopib qo'yganda yer yuzasi va aerozol sharoitlari murakkab bo'lib tiklashni yomonlashtirganda qa_value sifat ko'rsatkichi bo'yicha piksel chiqarib tashlanganda ayrim orbitalarda parvoz yo'nalishi bo'ylab artefaktlar filtrlashda niqoblanib qo'shimcha ma'lumot yo'q zonalarini keltirib chiqarishi mumkin\n\nManbalar\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-formaldehyde\nhttps://amt.copernicus.org/articles/13/3751/2020/\nhttps://www.sciencedirect.com/science/article/abs/pii/S026974912402270X",
+        "ru": "Формальдегид HCHO газ связанный с химией летучих органических соединений и процессами окисления в атмосфере источники включают фотохимическое образование из предшественников пожары и сжигание биомассы а также антропогенные выбросы предшественников распределение HCHO используют как индикатор областей активной фотохимии и зон влияния горения\n\nНабор данных CAMS global atmospheric composition forecasts в системе ADS содержит расчетные поля состава атмосферы которые формируются на основе модели атмосферы и химии с использованием ассимиляции спутниковых наблюдений и затем используются как анализ и как прогноз на несколько суток вперед данные обновляются два раза в сутки по расчетам на 00 и 12 UTC\n\nФизическая величина слоя total column formaldehyde это суммарная вертикальная колонка HCHO в единицах килограмм на квадратный метр показатель описывает весь столб воздуха над каждой ячейкой сетки и не является приземной концентрацией повышенные значения означают что суммарное содержание HCHO в столбе атмосферы выше фонового уровня\n\nПространственное разрешение данных составляет приблизительно 40 километров глобальное покрытие",
+        "en": "Formaldehyde (HCHO) is a gas linked to volatile organic compound chemistry and oxidation processes in the atmosphere. Sources include photochemical formation from precursors fires and biomass burning as well as anthropogenic precursor emissions. HCHO distribution is used as an indicator of areas with active photochemistry and zones of combustion influence.\n\nThe CAMS global atmospheric composition forecasts dataset in the ADS system contains calculated atmospheric composition fields that are formed on the basis of an atmospheric and chemical model using assimilation of satellite observations and are then used as analysis and forecast for several days ahead. Data is updated twice daily based on calculations at 00 and 12 UTC.\n\nThe physical quantity of total column formaldehyde is the total vertical column of HCHO in units of kg/m². This indicator describes the entire atmospheric column above each grid cell and is not a ground-level concentration. Elevated values indicate that the total HCHO content in the atmospheric column is above background level.\n\nThe spatial resolution of the data is approximately 40 kilometers with global coverage."
+      },
+      "descriptionS5": {
+        "uz-Cyrl": "Формалдегид HCHO учувчи органик бирикмалар кимёси ва атмосферадаги оксидланиш жараёнлари билан боғлиқ газ манбалар фотокимёвий ҳосил бўлиш ёнғинлар ва биомасса ёниши шунингдек олдиндан моддаларнинг антропоген чиқиндилари HCHO тақсимоти фаол фотокимё ҳудудлари ва ёниш таъсири зоналарининг индикатори сифатида қўлланилади\n\nCOPERNICUS S5P OFFL L3 HCHO маълумотлар тўплами Sentinel 5P TROPOMI ўлчовларини L3 даражадаги мунтазам хариталар кўринишида тақдим этади маҳсулот OFFL турига киради ва суратга олиш вақтидан кейин одатда бир неча кун кечикиш билан эълон қилинади\n\nҚатламнинг физик катталиги tropospheric_HCHO_column_number_density бу HCHO нинг тропосферадаги вертикал устуни бўлиб квадрат метрга мол бирликларида берилади кўрсаткич ҳар бир харита ячейкаси устидаги тропосферада HCHO миқдорини тавсифлайди ва ер сатҳидаги консентрация эмас харитадаги юқори қийматлар HCHO нинг тропосферадаги умумий миқдори фон даражасидан юқори эканини англатади барқарор юқори зоналар ва чўзилган шлейфлар кўпинча ёнғинлар шаҳар ва саноат ҳудудлари ҳамда учувчи органик бирикмалар олдиндан моддалари юқори бўлган районларга мос келади\n\nTROPOMI ўлчовларининг кўпчилик маҳсулотлари жумладан HCHO учун пиксел ўлчамлари 7 x 7 километр\n\nNodata маълумот йўқ пикселлар ҳудуд устида яроқли кузатув бўлмаганда ёки сифат бўйича танлаб ташланганда пайдо бўлади парвоз вақтида Ернинг ярми қоронғиликда қолади ва оптик усул билан кузатилмайди шунингдек булутлар ва хиралик паст қатламларни ёпиб қўйганда ер юзаси ва аэрозол шароитлари мураккаб бўлиб тиклашни ёмонлаштирганда qa_value сифат кўрсаткичи бўйича пиксел чиқариб ташланганда айрим орбиталларда парвоз йўналиши бўйлаб артефактлар фильтрлашда ниқобланиб қўшимча маълумот йўқ зоналарини келтириб чиқариши мумкин\n\nМанбалар\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-formaldehyde\nhttps://amt.copernicus.org/articles/13/3751/2020/\nhttps://www.sciencedirect.com/science/article/abs/pii/S026974912402270X",
+        "uz-Latn": "Formaldegid HCHO uchuvchi organik birikmalar kimyosi va atmosferadagi oksidlanish jarayonlari bilan bog'liq gaz manbalar fotoskimyoviy hosil bo'lish yong'inlar va biomassa yonishi shuningdek oldindan moddalarning antropogen chiqindilari HCHO taqsimoti faol fotokimyo hududlari va yonish ta'siri zonalarining indikatori sifatida qo'llaniladi\n\nCOPERNICUS S5P OFFL L3 HCHO ma'lumotlar to'plami Sentinel 5P TROPOMI o'lchovlarini L3 darajadagi muntazam xaritalar ko'rinishida taqdim etadi mahsulot OFFL turiga kiradi va suratga olish vaqtidan keyin odatda bir necha kun kechikish bilan e'lon qilinadi\n\nQatlamning fizik kattaligi tropospheric_HCHO_column_number_density bu HCHO ning troposferadagi vertikal ustuni bo'lib kvadrat metrga mol birliklarida beriladi ko'rsatkich har bir xarita yacheykasi ustidagi troposferada HCHO miqdorini tavsiflaydi va yer sathidagi konsentratsiya emas xaritadagi yuqori qiymatlar HCHO ning troposferadagi umumiy miqdori fon darajasidan yuqori ekanini anglatadi barqaror yuqori zonalar va cho'zilgan shleyflar ko'pincha yong'inlar shahar va sanoat hududlari hamda uchuvchi organik birikmalar oldindan moddalari yuqori bo'lgan rayonlarga mos keladi\n\nTROPOMI o'lchovlarining ko'pchilik mahsulotlari jumladan HCHO uchun piksel o'lchamlari 7 x 7 kilometr\n\nNodata ma'lumot yo'q piksellar hudud ustida yaroqli kuzatuv bo'lmaganda yoki sifat bo'yicha tanlab tashlanganda paydo bo'ladi parvoz vaqtida Yerning yarmi qorong'ilikda qoladi va optik usul bilan kuzatilmaydi shuningdek bulutlar va xiralik past qatlamlarni yopib qo'yganda yer yuzasi va aerozol sharoitlari murakkab bo'lib tiklashni yomonlashtirganda qa_value sifat ko'rsatkichi bo'yicha piksel chiqarib tashlanganda ayrim orbitalarda parvoz yo'nalishi bo'ylab artefaktlar filtrlashda niqoblanib qo'shimcha ma'lumot yo'q zonalarini keltirib chiqarishi mumkin\n\nManbalar\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-formaldehyde\nhttps://amt.copernicus.org/articles/13/3751/2020/\nhttps://www.sciencedirect.com/science/article/abs/pii/S026974912402270X",
+        "en": "Formaldehyde HCHO is a gas associated with the chemistry of volatile organic compounds and oxidation processes in the atmosphere. Sources include photochemical production from precursors, fires and biomass burning, and anthropogenic emissions of precursors. HCHO distribution is used as an indicator of areas with active photochemistry and zones influenced by burning.\n\nThe dataset COPERNICUS S5P OFFL L3 HCHO contains satellite measurements from Sentinel-5P, the TROPOMI instrument, presented as regular Level-3 maps. The product belongs to the OFFL type and is published with a delay relative to acquisition time, usually on the order of several days compared to the observation date.\n\nThe physical quantity of the layer tropospheric HCHO column number density is the tropospheric vertical column of HCHO in units of moles per square meter. The parameter describes the amount of HCHO in the troposphere above each map cell and is not a near-surface concentration. Elevated values on the map mean that the total HCHO content in the troposphere over that area is higher than the background level. Persistent areas of elevated values and extended plumes often correspond to fires, urban and industrial areas, and regions with high activity of VOC precursors and their photochemical transformation.\n\nThe spatial resolution of TROPOMI measurements for most products, including HCHO, at nadir is 7 by 7 kilometers. The final Level-3 maps are formed by mapping orbital measurements to a regular grid and show the result of this mapping without increasing the physical detail of the original pixel.\n\nNodata pixels. Pixels without data occur when there is no valid observation over the area or when it is excluded by quality screening. Half of the Earth is in darkness at the time of overpass and is not observed by the optical method. Gaps also occur due to clouds and haze that obscure the lower atmospheric layers, due to complex surface conditions and aerosols that degrade retrieval, and due to exclusion of pixels by the quality indicator qa value. In addition, some orbits may contain artifacts along the flight direction that may be masked during filtering and lead to additional areas without data.\n\nSource\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-formaldehyde\nhttps://amt.copernicus.org/articles/13/3751/2020/\nhttps://www.sciencedirect.com/science/article/abs/pii/S026974912402270X",
+        "ru": "Формальдегид HCHO газ связанный с химией летучих органических соединений и процессами окисления в атмосфере источники включают фотохимическое образование из предшественников пожары и сжигание биомассы а также антропогенные выбросы предшественников распределение HCHO используют как индикатор областей активной фотохимии и зон влияния горения\n\nНабор данных COPERNICUS S5P OFFL L3 HCHO содержит спутниковые измерения Sentinel 5P прибор TROPOMI в виде регулярных карт уровня L3 продукт относится к типу OFFL и публикуется с задержкой относительно времени съемки обычно на уровне нескольких дней по сравнению с датой наблюдения\n\nФизическая величина слоя tropospheric HCHO column number density это тропосферная вертикальная колонка HCHO в единицах моль на квадратный метр показатель описывает количество HCHO в тропосфере над каждой ячейкой карты и не является приземной концентрацией повышенные значения на карте означают что суммарное содержание HCHO в тропосфере над этой территорией выше фонового уровня устойчивые области повышенных значений и протяженные шлейфы часто соответствуют пожарам городским и промышленным районам а также регионам с высокой активностью предшественников летучих органических соединений и их фотохимическим превращением\n\nПространственное разрешение измерений TROPOMI для большинства продуктов включая HCHO в надире составляет 7 на 7 километра итоговые карты уровня L3 формируются путем приведения орбитальных измерений к регулярной сетке и отображают результаты этой привязки без увеличения физической детализации исходного пикселя\n\nNodata пиксели без данных возникают когда над территорией нет валидного наблюдения либо оно исключено отбором качества половина Земли в момент пролета находится в темноте и не наблюдается оптическим методом также пропуски появляются из за облаков и дымки которые закрывают нижние слои атмосферы из за сложных условий поверхности и аэрозолей которые ухудшают восстановление и из за исключения пикселей по показателю качества qa value кроме того в отдельных орбитах возможны артефакты вдоль направления полета которые могут быть замаскированы при фильтрации и приводить к дополнительным областям без данных\n\nИсточник\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-formaldehyde\nhttps://amt.copernicus.org/articles/13/3751/2020/\nhttps://www.sciencedirect.com/science/article/abs/pii/S026974912402270X"
+      },
+      "descriptionADS": {
+        "uz-Cyrl": "Формалдегид HCHO учувчи органик бирикмалар кимёси ва атмосферадаги оксидланиш жараёнлари билан боғлиқ газ манбалар фотоскимёвий ҳосил бўлиш ёнғинлар ва биомасса ёниши шунингдек олдиндан моддаларнинг антропоген чиқиндилари HCHO тақсимоти фаол фотокимё ҳудудлари ва ёниш таъсири зоналарининг индикатори сифатида қўлланилади\n\nADS тизимидаги CAMS global atmospheric composition forecasts маълумотлар тўплами атмосферанинг таркиби бўйича ҳисобланган майдонларни тақдим этади маълумотлар атмосфера модели ва кимё блоклари асосида шакллантирилади сунъий йўлдош кузатувлари ассимиляцияси қўлланилади натижа таҳлил ва бир неча суткага прогноз сифатида берилади янгиланиш кунига икки марта 00 ва 12 UTC ҳисоблари бўйича амалга оширилади\n\nҚатламнинг физик катталиги total_column_formaldehyde бу HCHO нинг умумий вертикал устуни бўлиб квадрат метрга килограмм бирликларида берилади кўрсаткич харита ячейкаси устидаги бутун ҳаво устунини тавсифлайди ва ер сатҳидаги консентрация эмас харитадаги юқори қийматлар HCHO нинг атмосфера устунидаги умумий миқдори фон даражасидан юқори эканини англатади барқарор юқори зоналар ва чўзилган шлейфлар кўпинча ёнғинлар шаҳар ва саноат ҳудудлари ҳамда учувчи органик бирикмалар олдиндан моддалари юқори бўлган районларга мос келади\n\nФазовий ажратиш қобилияти тахминан 40 километр глобал қамров\n\nМанбалар\nhttps://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts?tab=overview\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-formaldehyde\nhttps://amt.copernicus.org/articles/13/3751/2020/\nhttps://www.sciencedirect.com/science/article/abs/pii/S026974912402270X",
+        "uz-Latn": "Formaldegid HCHO uchuvchi organik birikmalar kimyosi va atmosferadagi oksidlanish jarayonlari bilan bog'liq gaz manbalar fotoskimyoviy hosil bo'lish yong'inlar va biomassa yonishi shuningdek oldindan moddalarning antropogen chiqindilari HCHO taqsimoti faol fotokimyo hududlari va yonish ta'siri zonalarining indikatori sifatida qo'llaniladi\n\nADS tizimidagi CAMS global atmospheric composition forecasts ma'lumotlar to'plami atmosferaning tarkibi bo'yicha hisoblangan maydonlarni taqdim etadi ma'lumotlar atmosfera modeli va kimyo bloklari asosida shakllantiriladi sun'iy yo'ldosh kuzatuvlari assimilyatsiyasi qo'llaniladi natija tahlil va bir necha sutkaga prognoz sifatida beriladi yangilanish kuniga ikki marta 00 va 12 UTC hisoblari bo'yicha amalga oshiriladi\n\nQatlamning fizik kattaligi total_column_formaldehyde bu HCHO ning umumiy vertikal ustuni bo'lib kvadrat metrga kilogramm birliklarida beriladi ko'rsatkich xarita yacheykasi ustidagi butun havo ustunini tavsiflaydi va yer sathidagi konsentratsiya emas xaritadagi yuqori qiymatlar HCHO ning atmosfera ustunidagi umumiy miqdori fon darajasidan yuqori ekanini anglatadi barqaror yuqori zonalar va cho'zilgan shleyflar ko'pincha yong'inlar shahar va sanoat hududlari hamda uchuvchi organik birikmalar oldindan moddalari yuqori bo'lgan rayonlarga mos keladi\n\nFazoviy ajratish qobiliyati taxminan 40 kilometr global qamrov\n\nManbalar\nhttps://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts?tab=overview\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-formaldehyde\nhttps://amt.copernicus.org/articles/13/3751/2020/\nhttps://www.sciencedirect.com/science/article/abs/pii/S026974912402270X",
+        "en": "Formaldehyde HCHO is a gas associated with the chemistry of volatile organic compounds and oxidation processes in the atmosphere. Sources include photochemical formation from precursors, fires and biomass burning, and anthropogenic precursor emissions. HCHO distribution is used as an indicator of areas with active photochemistry and zones influenced by burning.\n\nThe dataset CAMS global atmospheric composition forecasts in the ADS system contains computed atmospheric composition fields that are produced using an atmospheric and chemistry model with assimilation of satellite observations and are then provided as analysis and as a forecast for several days ahead. The data are updated twice daily for the 00 and 12 UTC runs.\n\nThe physical quantity of the layer total column formaldehyde is the total vertical column of HCHO in units of kilograms per square meter. The parameter describes the entire air column above each grid cell and is not a near-surface concentration. Elevated values on the map mean that the total HCHO content in the atmospheric column over that area is higher than the background level. Persistent areas of elevated values and extended plumes often correspond to fires, urban and industrial areas, and regions with high activity of VOC precursors and their photochemical transformation.\n\nThe spatial resolution of the data is approximately 40 kilometers with global coverage.\n\nSource\nhttps://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts?tab=overview\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-formaldehyde\nhttps://amt.copernicus.org/articles/13/3751/2020/\nhttps://www.sciencedirect.com/science/article/abs/pii/S026974912402270X",
+        "ru": "Формальдегид HCHO газ связанный с химией летучих органических соединений и процессами окисления в атмосфере источники включают фотохимическое образование из предшественников пожары и сжигание биомассы а также антропогенные выбросы предшественников распределение HCHO используют как индикатор областей активной фотохимии и зон влияния горения\n\nНабор данных CAMS global atmospheric composition forecasts в системе ADS содержит расчетные поля состава атмосферы которые формируются на основе модели атмосферы и химии с использованием ассимиляции спутниковых наблюдений и затем используются как анализ и как прогноз на несколько суток вперед данные обновляются два раза в сутки по расчетам на 00 и 12 UTC\n\nФизическая величина слоя total column formaldehyde это суммарная вертикальная колонка HCHO в единицах килограмм на квадратный метр показатель описывает весь столб воздуха над каждой ячейкой сетки и не является приземной концентрацией повышенные значения на карте означают что суммарное содержание HCHO в столбе атмосферы над этой территорией выше фонового уровня устойчивые области повышенных значений и протяженные шлейфы часто соответствуют пожарам городским и промышленным районам а также регионам с высокой активностью предшественников летучих органических соединений и их фотохимическим превращением\n\nПространственное разрешение данных составляет приблизительно 40 километров глобальное покрытие\n\nИсточник\nhttps://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts?tab=overview\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-formaldehyde\nhttps://amt.copernicus.org/articles/13/3751/2020/\nhttps://www.sciencedirect.com/science/article/abs/pii/S026974912402270X"
+      }
+    },
+    "O3": {
+      "uz-Cyrl": "Озон",
+      "uz-Latn": "Ozon",
+      "ru": "Озон",
+      "en": "Ozone",
+      "unit": {
+        "uz-Cyrl": "моль/м²",
+        "uz-Latn": "mol/m²",
+        "ru": "моль/м²",
+        "en": "mol/m²"
+      },
+      "description": {
+        "uz-Cyrl": "Озон (O₃) маълумотлари Sentinel-5P сунъий йўлдошидан NetCDF (.nc) форматда олинади. Бу газ атмосфера устуни бўйлаб озоннинг умумий миқдорини кўрсатади.\n\nОзон стратосферада муҳофаза қабатини ташкил қилади, аммо тропосферада хавфли ифлослантирувчи ҳисобланади ва смог шаклланишига ёрдам беради.\n\nO₃нинг ўртача қиймати барча тоза пиксел ўртачаси асосида аниқланади.",
+        "uz-Latn": "Ozon O3 atmosferada balandlik bo'yicha turlicha rolga ega stratosferada u ultrabinafshani to'suvchi ozon qatlamini hosil qiladi troposferada esa fotokimyoviy smogning tarkibiy qismi bo'lib sog'liq va o'simliklarga ta'sir qiladi ozon taqsimoti umumiy ozon yuklamasini va yirik atmosfer jarayonlarini baholashda ishlatiladi\n\nCOPERNICUS S5P OFFL L3 O3 ma'lumotlar to'plami Sentinel 5P TROPOMI o'lchovlarini L3 darajadagi muntazam xaritalar ko'rinishida taqdim etadi mahsulot OFFL turiga kiradi va suratga olish vaqtidan keyin odatda bir necha kun kechikish bilan e'lon qilinadi\n\nQatlamning fizik kattaligi O3_column_number_density bu O3 ning umumiy vertikal ustuni bo'lib kvadrat metrga mol birliklarida beriladi ko'rsatkich xarita yacheykasi ustidagi butun havo ustunini tavsiflaydi va yer sathidagi konsentratsiya emas xaritadagi yuqori qiymatlar ozonning atmosfera ustunidagi umumiy miqdori fon darajasidan yuqori ekanini anglatadi umumiy ustunni talqin qilishda ozonning katta qismi odatda stratosferaga to'g'ri kelishi hisobga olinadi shuning uchun qatlam umumiy ozon yuklamasi va yirik masshtabli o'zgarishlarni tahlil qilish uchun mo'ljallangan\n\nTROPOMI o'lchovlarining ko'pchilik mahsulotlari jumladan O3 uchun fazoviy piksel o'lchamlari 7 x 7 kilometr\n\nNodata ma'lumot yo'q piksellar hudud ustida yaroqli kuzatuv bo'lmaganda yoki sifat bo'yicha tanlab tashlanganda paydo bo'ladi parvoz vaqtida Yerning yarmi qorong'ilikda qoladi va optik usul bilan kuzatilmaydi shuningdek bulutlar va xiralik mavjud bo'lganda qa_value sifat ko'rsatkichi bo'yicha piksel chiqarib tashlanganda ayrim orbitalarda parvoz yo'nalishi bo'ylab artefaktlar filtrlashda niqoblanib ma'lumot yo'q zonalarini keltirib chiqarishi mumkin\n\nManbalar\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-ozone\nhttps://amt.copernicus.org/articles/12/5263/2019/\nhttps://mpc-vdaf.tropomi.eu/total-ozone?showall=1",
+        "ru": "Озон (O₃) — данные Sentinel-5P в формате NetCDF (.nc), показывающие общее содержание озона в атмосферном столбе.\n\nОзон играет двойную роль: в стратосфере он защищает Землю от ультрафиолета, а в тропосфере является вредным загрязнителем, образующим смог.\n\nСреднее значение O₃ рассчитывается как среднее по всем чистым пикселям.",
+        "en": "Ozone (O₃) data are obtained from the Sentinel-5P satellite in NetCDF (.nc) format. This parameter represents the total amount of ozone in the atmospheric column.\n\nOzone plays a dual role: it forms a protective layer in the stratosphere, but in the troposphere it is a harmful pollutant that contributes to smog formation.\n\nThe average O₃ value is calculated as the mean across all 'clean' pixels."
+      },
+      "descriptionS5": {
+        "uz-Cyrl": "Озон O3 атмосферада баландлик бўйича турлича ролга эга стратосферада у ультрабинафшани тўсувчи озон қатламини ҳосил қилади тропосферада эса фотокимёвий смогнинг таркибий қисми бўлиб соғлиқ ва ўсимликларга таъсир қилади озон тақсимоти умумий озон юкламасини ва йирик атмосфера жараёнларини баҳолашда ишлатилади\n\nCOPERNICUS S5P OFFL L3 O3 маълумотлар тўплами Sentinel 5P TROPOMI ўлчовларини L3 даражадаги мунтазам хариталар кўринишида тақдим этади маҳсулот OFFL турига киради ва суратга олиш вақтидан кейин одатда бир неча кун кечикиш билан эълон қилинади\n\nҚатламнинг физик катталиги O3_column_number_density бу O3 нинг умумий вертикал устуни бўлиб квадрат метрга мол бирликларида берилади кўрсаткич харита ячейкаси устидаги бутун ҳаво устунини тавсифлайди ва ер сатҳидаги консентрация эмас харитадаги юқори қийматлар озоннинг атмосфера устунидаги умумий миқдори фон даражасидан юқори эканини англатади умумий устунни талқин қилишда озоннинг катта қисми одатда стратосферага тўғри келиши ҳисобга олинади шунинг учун қатлам умумий озон юкламаси ва йирик масштабли ўзгаришларни таҳлил қилиш учун мўлжалланган\n\nTROPOMI ўлчовларининг кўпчилик маҳсулотлари жумладан O3 учун фазовий пиксел ўлчамлари 7 x 7 километр\n\nNodata маълумот йўқ пикселлар ҳудуд устида яроқли кузатув бўлмаганда ёки сифат бўйича танлаб ташланганда пайдо бўлади парвоз вақтида Ернинг ярми қоронғиликда қолади ва оптик усул билан кузатилмайди шунингдек булутлар ва хиралик мавжуд бўлганда qa_value сифат кўрсаткичи бўйича пиксел чиқариб ташланганда айрим орбиталларда парвоз йўналиши бўйлаб артефактлар фильтрлашда ниқобланиб маълумот йўқ зоналарини келтириб чиқариши мумкин\n\nМанбалар\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-ozone\nhttps://amt.copernicus.org/articles/12/5263/2019/\nhttps://mpc-vdaf.tropomi.eu/total-ozone?showall=1",
+        "uz-Latn": "Ozon O3 atmosferada balandlik bo'yicha turlicha rolga ega stratosferada u ultrabinafshani to'suvchi ozon qatlamini hosil qiladi troposferada esa fotokimyoviy smogning tarkibiy qismi bo'lib sog'liq va o'simliklarga ta'sir qiladi ozon taqsimoti umumiy ozon yuklamasini va yirik atmosfer jarayonlarini baholashda ishlatiladi\n\nCOPERNICUS S5P OFFL L3 O3 ma'lumotlar to'plami Sentinel 5P TROPOMI o'lchovlarini L3 darajadagi muntazam xaritalar ko'rinishida taqdim etadi mahsulot OFFL turiga kiradi va suratga olish vaqtidan keyin odatda bir necha kun kechikish bilan e'lon qilinadi\n\nQatlamning fizik kattaligi O3_column_number_density bu O3 ning umumiy vertikal ustuni bo'lib kvadrat metrga mol birliklarida beriladi ko'rsatkich xarita yacheykasi ustidagi butun havo ustunini tavsiflaydi va yer sathidagi konsentratsiya emas xaritadagi yuqori qiymatlar ozonning atmosfera ustunidagi umumiy miqdori fon darajasidan yuqori ekanini anglatadi umumiy ustunni talqin qilishda ozonning katta qismi odatda stratosferaga to'g'ri kelishi hisobga olinadi shuning uchun qatlam umumiy ozon yuklamasi va yirik masshtabli o'zgarishlarni tahlil qilish uchun mo'ljallangan\n\nTROPOMI o'lchovlarining ko'pchilik mahsulotlari jumladan O3 uchun fazoviy piksel o'lchamlari 7 x 7 kilometr\n\nNodata ma'lumot yo'q piksellar hudud ustida yaroqli kuzatuv bo'lmaganda yoki sifat bo'yicha tanlab tashlanganda paydo bo'ladi parvoz vaqtida Yerning yarmi qorong'ilikda qoladi va optik usul bilan kuzatilmaydi shuningdek bulutlar va xiralik mavjud bo'lganda qa_value sifat ko'rsatkichi bo'yicha piksel chiqarib tashlanganda ayrim orbitalarda parvoz yo'nalishi bo'ylab artefaktlar filtrlashda niqoblanib ma'lumot yo'q zonalarini keltirib chiqarishi mumkin\n\nManbalar\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-ozone\nhttps://amt.copernicus.org/articles/12/5263/2019/\nhttps://mpc-vdaf.tropomi.eu/total-ozone?showall=1",
+        "en": "Ozone O3 is an atmospheric gas with different roles depending on altitude. In the stratosphere it forms the ozone layer that shields ultraviolet radiation. In the troposphere it is a component of photochemical smog and affects health and vegetation. Ozone distribution is used to assess total ozone burden and large-scale atmospheric processes.\n\nThe dataset COPERNICUS S5P OFFL L3 O3 contains satellite measurements from Sentinel-5P, the TROPOMI instrument, presented as regular Level-3 maps. The product belongs to the OFFL type and is published with a delay relative to acquisition time, usually on the order of several days compared to the observation date.\n\nThe physical quantity of the layer O3 column number density is the total vertical column of O3 in units of moles per square meter. The parameter describes the entire air column above each map cell and is not a near-surface concentration. Elevated values on the map mean that the total ozone content in the atmospheric column over that area is higher than the background level. Interpretation should account for the fact that a significant fraction of the total column usually belongs to the stratosphere, therefore the layer is used to analyze total ozone burden and large-scale changes rather than to directly assess near-surface ozone.\n\nThe spatial resolution of TROPOMI measurements for most products, including O3, at nadir is 7 by 7 kilometers. The final Level-3 maps are formed by mapping orbital measurements to a regular grid and show the result of this mapping without increasing the physical detail of the original pixel.\n\nNodata pixels. Pixels without data occur when there is no valid observation over the area or when it is excluded by quality screening. Half of the Earth is in darkness at the time of overpass and is not observed by the optical method. Gaps also occur due to clouds and haze and due to exclusion of pixels by the quality indicator qa value. In addition, some orbits may contain artifacts along the flight direction that are masked during filtering and lead to areas without data.\n\nSource\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-ozone\nhttps://amt.copernicus.org/articles/12/5263/2019/\nhttps://mpc-vdaf.tropomi.eu/total-ozone?showall=1",
+        "ru": "Озон O3 газ в атмосфере с разной ролью по высоте в стратосфере формирует озоновый слой который экранирует ультрафиолет в тропосфере является компонентом фотохимического смога и влияет на здоровье и растительность распределение озона используют для оценки общей озоновой нагрузки и крупных атмосферных процессов\n\nНабор данных COPERNICUS S5P OFFL L3 O3 содержит спутниковые измерения Sentinel 5P прибор TROPOMI в виде регулярных карт уровня L3 продукт относится к типу OFFL и публикуется с задержкой относительно времени съемки обычно на уровне нескольких дней по сравнению с датой наблюдения\n\nФизическая величина слоя O3 column number density это суммарная вертикальная колонка O3 в единицах моль на квадратный метр показатель описывает весь столб воздуха над каждой ячейкой карты и не является приземной концентрацией повышенные значения на карте означают что суммарное содержание озона в столбе атмосферы над этой территорией выше фонового уровня при интерпретации следует учитывать что значительная доля общей колонки обычно относится к стратосфере поэтому слой используется для анализа общей озоновой нагрузки и крупномасштабных изменений а не для прямой оценки приземного озона\n\nПространственное разрешение измерений TROPOMI для большинства продуктов включая O3 в надире составляет 7 на 7 километра итоговые карты уровня L3 формируются путем приведения орбитальных измерений к регулярной сетке и отображают результаты этой привязки без увеличения физической детализации исходного пикселя\n\nNodata пиксели без данных возникают когда над территорией нет валидного наблюдения либо оно исключено отбором качества половина Земли в момент пролета находится в темноте и не наблюдается оптическим методом также пропуски появляются из за облаков и дымки и из за исключения пикселей по показателю качества qa value кроме того в отдельных орбитах возможны артефакты вдоль направления полета которые маскируются фильтрацией и приводят к областям без данных\n\nИсточник\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-ozone\nhttps://amt.copernicus.org/articles/12/5263/2019/\nhttps://mpc-vdaf.tropomi.eu/total-ozone?showall=1"
+      },
+      "descriptionADS": {
+        "uz-Cyrl": "Озон O3 атмосферада баландлик бўйича турлича ролга эга стратосферада у ультрабинафшани тўсувчи озон қатламини ҳосил қилади тропосферада эса фотокимёвий смогнинг таркибий қисми бўлиб соғлиқ ва ўсимликларга таъсир қилади озон тақсимоти умумий озон юкламасини ва йирик атмосфера жараёнларини баҳолашда ишлатилади\n\nADS тизимидаги CAMS global atmospheric composition forecasts маълумотлар тўплами атмосферанинг таркиби бўйича ҳисобланган майдонларни тақдим этади маълумотлар атмосфера модели ва кимё блоклари асосида шакллантирилади сунъий йўлдош кузатувлари ассимиляцияси қўлланилади натижа таҳлил ва бир неча суткага прогноз сифатида берилади янгиланиш кунига икки марта 00 ва 12 UTC ҳисоблари бўйича амалга оширилади\n\nҚатламнинг физик катталиги total_column_ozone бу O3 нинг умумий вертикал устуни бўлиб квадрат метрга килограмм бирликларида берилади кўрсаткич харита ячейкаси устидаги бутун ҳаво устунини тавсифлайди ва ер сатҳидаги консентрация эмас харитадаги юқори қийматлар озоннинг атмосфера устунидаги умумий миқдори фон даражасидан юқори эканини англатади умумий устунни талқин қилишда озоннинг катта қисми одатда стратосферага тўғри келиши ҳисобга олинади шунинг учун қатлам умумий озон юкламаси ва йирик масштабли ўзгаришларни таҳлил қилиш учун мўлжалланган\n\nФазовий ажратиш қобилияти тахминан 40 километр глобал қамров\n\nМанбалар\nhttps://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts?tab=overview\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-ozone\nhttps://amt.copernicus.org/articles/12/5263/2019/\nhttps://mpc-vdaf.tropomi.eu/total-ozone?showall=1",
+        "uz-Latn": "Ozon O3 atmosferada balandlik bo'yicha turlicha rolga ega stratosferada u ultrabinafshani to'suvchi ozon qatlamini hosil qiladi troposferada esa fotokimyoviy smogning tarkibiy qismi bo'lib sog'liq va o'simliklarga ta'sir qiladi ozon taqsimoti umumiy ozon yuklamasini va yirik atmosfer jarayonlarini baholashda ishlatiladi\n\nADS tizimidagi CAMS global atmospheric composition forecasts ma'lumotlar to'plami atmosferaning tarkibi bo'yicha hisoblangan maydonlarni taqdim etadi ma'lumotlar atmosfera modeli va kimyo bloklari asosida shakllantiriladi sun'iy yo'ldosh kuzatuvlari assimilyatsiyasi qo'llaniladi natija tahlil va bir necha sutkaga prognoz sifatida beriladi yangilanish kuniga ikki marta 00 va 12 UTC hisoblari bo'yicha amalga oshiriladi\n\nQatlamning fizik kattaligi total_column_ozone bu O3 ning umumiy vertikal ustuni bo'lib kvadrat metrga kilogramm birliklarida beriladi ko'rsatkich xarita yacheykasi ustidagi butun havo ustunini tavsiflaydi va yer sathidagi konsentratsiya emas xaritadagi yuqori qiymatlar ozonning atmosfera ustunidagi umumiy miqdori fon darajasidan yuqori ekanini anglatadi umumiy ustunni talqin qilishda ozonning katta qismi odatda stratosferaga to'g'ri kelishi hisobga olinadi shuning uchun qatlam umumiy ozon yuklamasi va yirik masshtabli o'zgarishlarni tahlil qilish uchun mo'ljallangan\n\nFazoviy ajratish qobiliyati taxminan 40 kilometr global qamrov\n\nManbalar\nhttps://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts?tab=overview\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-ozone\nhttps://amt.copernicus.org/articles/12/5263/2019/\nhttps://mpc-vdaf.tropomi.eu/total-ozone?showall=1",
+        "en": "Ozone O3 is an atmospheric gas with different roles depending on altitude. In the stratosphere it forms the ozone layer that shields ultraviolet radiation. In the troposphere it is a component of photochemical smog and affects health and vegetation. Ozone distribution is used to assess total ozone burden and large-scale atmospheric processes.\n\nThe dataset CAMS global atmospheric composition forecasts in the ADS system contains computed atmospheric composition fields that are produced using an atmospheric and chemistry model with assimilation of satellite observations and are then provided as analysis and as a forecast for several days ahead. The data are updated twice daily for the 00 and 12 UTC runs.\n\nThe physical quantity of the layer total column ozone is the total vertical column of O3 in units of kilograms per square meter. The parameter describes the entire air column above each grid cell and is not a near-surface concentration. Elevated values on the map mean that the total ozone content in the atmospheric column over that area is higher than the background level. Interpretation of the total column accounts for the fact that a significant fraction usually belongs to the stratosphere, therefore the layer is used to analyze total ozone burden and large-scale changes.\n\nThe spatial resolution of the data is approximately 40 kilometers with global coverage.\n\nSource\nhttps://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts?tab=overview\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-ozone\nhttps://amt.copernicus.org/articles/12/5263/2019/\nhttps://mpc-vdaf.tropomi.eu/total-ozone?showall=1",
+        "ru": "Озон O3 газ в атмосфере с разной ролью по высоте в стратосфере формирует озоновый слой который экранирует ультрафиолет в тропосфере является компонентом фотохимического смога и влияет на здоровье и растительность распределение озона используют для оценки общей озоновой нагрузки и крупных атмосферных процессов\n\nНабор данных CAMS global atmospheric composition forecasts в системе ADS содержит расчетные поля состава атмосферы которые формируются на основе модели атмосферы и химии с использованием ассимиляции спутниковых наблюдений и затем используются как анализ и как прогноз на несколько суток вперед данные обновляются два раза в сутки по расчетам на 00 и 12 UTC\n\nФизическая величина слоя total column ozone это суммарная вертикальная колонка O3 в единицах килограмм на квадратный метр показатель описывает весь столб воздуха над каждой ячейкой сетки и не является приземной концентрацией повышенные значения на карте означают что суммарное содержание озона в столбе атмосферы над этой территорией выше фонового уровня при интерпретации общей колонки учитывают что значительная доля обычно относится к стратосфере поэтому слой используют для анализа общей озоновой нагрузки и крупномасштабных изменений\n\nПространственное разрешение данных составляет приблизительно 40 километров глобальное покрытие\n\nИсточник\nhttps://ads.atmosphere.copernicus.eu/datasets/cams-global-atmospheric-composition-forecasts?tab=overview\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-ozone\nhttps://amt.copernicus.org/articles/12/5263/2019/\nhttps://mpc-vdaf.tropomi.eu/total-ozone?showall=1"
+      }
+    },
+    "AERAI": {
+      "uz-Cyrl": "Чанг, тутун, кул, аэрозол индекси",
+      "uz-Latn": "Chang, tutun, kul, aerozol indeksi",
+      "ru": "Пыль, дым, пепел, индекс аэрозолей",
+      "en": "Dust, smoke, ash, aerosol index",
+      "unit": {
+        "uz-Cyrl": "индекс",
+        "uz-Latn": "indeks",
+        "ru": "индекс",
+        "en": "index"
+      },
+      "description": {
+        "uz-Cyrl": "Absorbing Aerosol Index (AERAI) маълумотлари Sentinel-5P сунъий йўлдошидан NetCDF (.nc) форматда олинади. Индекс атмосферада ультрабинафша нурланишни ўзлаштирадиган аэрозоллар миқдорини кўрсатади.\n\nAERAI чанг бўронлари, ёнғин дуди, саноат чиқиндилари ва вулқаник кул каби хавфли аэрозолларни аниқлашда қўлланилади.\n\nAERAIнинг ўртача қиймати танланган ҳудуддаги барча тоза пикселлар ўртачаси асосида ҳисобланади.",
+        "uz-Latn": "Yutuvchi aerozollar indeksi AERAI atmosferada ultrabinafsha nurni yutuvchi aerozollar mavjudligini ko'rsatadi bunday aerozollar yong'in tutuni chang bo'ronlari va vulqon kullari uchun xos ko'rsatkich aerozol hodisalarini aniqlash va shleyflarning ko'chishini kuzatish uchun ishlatiladi\n\nCOPERNICUS S5P OFFL L3 AER_AI ma'lumotlar to'plami Sentinel 5P TROPOMI o'lchovlarini L3 darajadagi muntazam xaritalar ko'rinishida taqdim etadi mahsulot OFFL turiga kiradi va suratga olish vaqtidan keyin odatda bir necha kun kechikish bilan e'lon qilinadi\n\nQatlamning fizik kattaligi absorbing_aerosol_index bu ultrabinafsha spektral signal asosida hisoblangan o'lchovsiz indeks musbat va yuqori qiymatlar hudud ustida yutuvchi aerozollar yanada kuchliroq ekanini anglatadi ko'rsatkich massa konsentratsiyasi emas va tutun chang hamda ularning havo massalari bilan ko'chishini indikator sifatida qo'llaniladi\n\nTROPOMI o'lchovlarining ko'pchilik mahsulotlari jumladan AERAI uchun nadirda fazoviy piksel o'lchamlari 7 x 7 kilometr\n\nNodata ma'lumot yo'q piksellar hudud ustida yaroqli kuzatuv bo'lmaganda yoki sifat bo'yicha tanlab tashlanganda paydo bo'ladi parvoz vaqtida Yerning yarmi qorong'ilikda qoladi va optik usul bilan kuzatilmaydi shuningdek suratga olish sharoitlari yomon bo'lganda qa_value sifat ko'rsatkichi bo'yicha piksel chiqarib tashlanganda ayrim orbitalarda parvoz yo'nalishi bo'ylab artefaktlar filtrlashda niqoblanib ma'lumot yo'q zonalarini keltirib chiqarishi mumkin\n\nManbalar\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-ultraviolet-aerosol-index\nhttps://amt.copernicus.org/articles/13/6407/2020/\nhttps://acp.copernicus.org/articles/25/14551/2025/acp-25-14551-2025-assets.html",
+        "ru": "Absorbing Aerosol Index (AERAI) — данные спутника Sentinel-5P в формате NetCDF (.nc), показывающие количество поглощающих аэрозолей в атмосфере.\n\nAERAI фиксирует частицы, которые поглощают ультрафиолетовое излучение: пыль пустынь, дым пожаров, промышленный дым и вулканический пепел.\n\nСреднее значение AERAI вычисляется по всем «чистым» пикселям внутри выбранного региона.",
+        "en": "Absorbing Aerosol Index (AERAI) data are obtained from the Sentinel-5P satellite in NetCDF (.nc) format. This index reflects the amount of aerosols in the atmosphere that absorb ultraviolet radiation.\n\nAERAI is used to detect hazardous aerosols such as dust storms, wildfire smoke, industrial emissions, and volcanic ash.\n\nThe average AERAI value is calculated as the mean across all 'clean' pixels within the selected region."
+      },
+      "descriptionS5": {
+        "uz-Cyrl": "Ютувчи аэрозоллар индекси AERAI атмосферада ультрабинафша нурни ютувчи аэрозоллар мавжудлигини кўрсатади бундай аэрозоллар ёнғин тутуни чанг бўронлари ва вулқон куллари учун хос кўрсаткич аэрозол ҳодисаларини аниқлаш ва шлейфларнинг кўчишини кузатиш учун ишлатилади\n\nCOPERNICUS S5P OFFL L3 AER_AI маълумотлар тўплами Sentinel 5P TROPOMI ўлчовларини L3 даражадаги мунтазам хариталар кўринишида тақдим этади маҳсулот OFFL турига киради ва суратга олиш вақтидан кейин одатда бир неча кун кечикиш билан эълон қилинади\n\nҚатламнинг физик катталиги absorbing_aerosol_index бу ультрабинафша спектрал сигнал асосида ҳисобланган ўлчовсиз индекс мусбат ва юқори қийматлар ҳудуд устида ютувчи аэрозоллар янада кучлироқ эканини англатади кўрсаткич масса консентрацияси эмас ва тутун чанг ҳамда уларнинг ҳаво массалари билан кўчишини индикатор сифатида қўлланилади\n\nTROPOMI ўлчовларининг кўпчилик маҳсулотлари жумладан AERAI учун надирда фазовий пиксел ўлчамлари 7 x 7 километр\n\nNodata маълумот йўқ пикселлар ҳудуд устида яроқли кузатув бўлмаганда ёки сифат бўйича танлаб ташланганда пайдо бўлади парвоз вақтида Ернинг ярми қоронғиликда қолади ва оптик усул билан кузатилмайди шунингдек суратга олиш шароитлари ёмон бўлганда qa_value сифат кўрсаткичи бўйича пиксел чиқариб ташланганда айрим орбиталларда парвоз йўналиши бўйлаб артефактлар фильтрлашда ниқобланиб маълумот йўқ зоналарини келтириб чиқариши мумкин\n\nМанбалар\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-ultraviolet-aerosol-index\nhttps://amt.copernicus.org/articles/13/6407/2020/\nhttps://acp.copernicus.org/articles/25/14551/2025/acp-25-14551-2025-assets.html",
+        "uz-Latn": "Yutuvchi aerozollar indeksi AERAI atmosferada ultrabinafsha nurni yutuvchi aerozollar mavjudligini ko'rsatadi bunday aerozollar yong'in tutuni chang bo'ronlari va vulqon kullari uchun xos ko'rsatkich aerozol hodisalarini aniqlash va shleyflarning ko'chishini kuzatish uchun ishlatiladi\n\nCOPERNICUS S5P OFFL L3 AER_AI ma'lumotlar to'plami Sentinel 5P TROPOMI o'lchovlarini L3 darajadagi muntazam xaritalar ko'rinishida taqdim etadi mahsulot OFFL turiga kiradi va suratga olish vaqtidan keyin odatda bir necha kun kechikish bilan e'lon qilinadi\n\nQatlamning fizik kattaligi absorbing_aerosol_index bu ultrabinafsha spektral signal asosida hisoblangan o'lchovsiz indeks musbat va yuqori qiymatlar hudud ustida yutuvchi aerozollar yanada kuchliroq ekanini anglatadi ko'rsatkich massa konsentratsiyasi emas va tutun chang hamda ularning havo massalari bilan ko'chishini indikator sifatida qo'llaniladi\n\nTROPOMI o'lchovlarining ko'pchilik mahsulotlari jumladan AERAI uchun nadirda fazoviy piksel o'lchamlari 7 x 7 kilometr\n\nNodata ma'lumot yo'q piksellar hudud ustida yaroqli kuzatuv bo'lmaganda yoki sifat bo'yicha tanlab tashlanganda paydo bo'ladi parvoz vaqtida Yerning yarmi qorong'ilikda qoladi va optik usul bilan kuzatilmaydi shuningdek suratga olish sharoitlari yomon bo'lganda qa_value sifat ko'rsatkichi bo'yicha piksel chiqarib tashlanganda ayrim orbitalarda parvoz yo'nalishi bo'ylab artefaktlar filtrlashda niqoblanib ma'lumot yo'q zonalarini keltirib chiqarishi mumkin\n\nManbalar\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-ultraviolet-aerosol-index\nhttps://amt.copernicus.org/articles/13/6407/2020/\nhttps://acp.copernicus.org/articles/25/14551/2025/acp-25-14551-2025-assets.html",
+        "en": "Absorbing aerosol index AERAI is an indicator of the presence in the atmosphere of aerosols that absorb ultraviolet radiation. Such aerosols are typical of wildfire smoke, dust storms, and volcanic ash. The indicator is used to detect and track aerosol events and plume movement.\n\nThe dataset COPERNICUS S5P OFFL L3 AER AI contains satellite measurements from Sentinel-5P, the TROPOMI instrument, presented as regular Level-3 maps. The product belongs to the OFFL type and is published with a delay relative to acquisition time, usually on the order of several days compared to the observation date.\n\nThe physical quantity of the layer absorbing aerosol index is a dimensionless index calculated from the ultraviolet spectral signal. Elevated positive values indicate a more pronounced presence of absorbing aerosols in the atmosphere over the area. The indicator is not a mass concentration and is used as an indicator of smoke, dust, and their transport by air masses.\n\nThe spatial resolution of TROPOMI measurements for most products, including AERAI, at nadir is 7 by 7 kilometers. The final Level-3 maps are formed by mapping orbital measurements to a regular grid and show the result of this mapping without increasing the physical detail of the original pixel.\n\nNodata pixels. Pixels without data occur when there is no valid observation over the area or when it is excluded by quality screening. Half of the Earth is in darkness at the time of overpass and is not observed by the optical method. Gaps also occur due to acquisition conditions and due to exclusion of pixels by the quality indicator qa value. In addition, some orbits may contain artifacts along the flight direction that may be masked during filtering and lead to areas without data.\n\nSource\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-ultraviolet-aerosol-index\nhttps://amt.copernicus.org/articles/13/6407/2020/\nhttps://acp.copernicus.org/articles/25/14551/2025/acp-25-14551-2025-assets.html",
+        "ru": "Индекс поглощающих аэрозолей AERAI показатель присутствия в атмосфере аэрозолей поглощающих ультрафиолет такие аэрозоли характерны для дыма от пожаров пылевых бурь и вулканического пепла показатель используют для обнаружения и отслеживания аэрозольных событий и перемещения шлейфов\n\nНабор данных COPERNICUS S5P OFFL L3 AER AI содержит спутниковые измерения Sentinel 5P прибор TROPOMI в виде регулярных карт уровня L3 продукт относится к типу OFFL и публикуется с задержкой относительно времени съемки обычно на уровне нескольких дней по сравнению с датой наблюдения\n\nФизическая величина слоя absorbing aerosol index это безразмерный индекс рассчитанный по ультрафиолетовому спектральному сигналу повышенные положительные значения означают более выраженное присутствие поглощающих аэрозолей в атмосфере над территорией показатель не является массовой концентрацией и применяется как индикатор дыма пыли и их переноса воздушными массами\n\nПространственное разрешение измерений TROPOMI для большинства продуктов включая AERAI в надире составляет 7 на 7 километра итоговые карты уровня L3 формируются путем приведения орбитальных измерений к регулярной сетке и отображают результаты этой привязки без увеличения физической детализации исходного пикселя\n\nNodata пиксели без данных возникают когда над территорией нет валидного наблюдения либо оно исключено отбором качества половина Земли в момент пролета находится в темноте и не наблюдается оптическим методом также пропуски появляются из за условий съемки и из за исключения пикселей по показателю качества qa value кроме того в отдельных орбитах возможны артефакты вдоль направления полета которые могут быть замаскированы при фильтрации и приводить к областям без данных\n\nИсточник\nhttps://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-ultraviolet-aerosol-index\nhttps://amt.copernicus.org/articles/13/6407/2020/\nhttps://acp.copernicus.org/articles/25/14551/2025/acp-25-14551-2025-assets.html"
+      }
+    }
+  },
+  "regions": {
+    "1703": {
+      "uz-Cyrl": "Андижон вилояти",
+      "uz-Latn": "Andijon viloyati",
+      "ru": "Андижанская область",
+      "en": "Andijan region"
+    },
+    "1706": {
+      "uz-Cyrl": "Бухоро вилояти",
+      "uz-Latn": "Buxoro viloyati",
+      "ru": "Бухарская область",
+      "en": "Bukhara region"
+    },
+    "1708": {
+      "uz-Cyrl": "Жиззах вилояти",
+      "uz-Latn": "Jizzax viloyati",
+      "ru": "Джизакская область",
+      "en": "Jizzakh region"
+    },
+    "1710": {
+      "uz-Cyrl": "Қашқадарё вилояти",
+      "uz-Latn": "Qashqadaryo viloyati",
+      "ru": "Кашкадарьинская область",
+      "en": "Qashqadaryo region"
+    },
+    "1712": {
+      "uz-Cyrl": "Навоий вилояти",
+      "uz-Latn": "Navoiy viloyati",
+      "ru": "Навоийская область",
+      "en": "Navoiy region"
+    },
+    "1714": {
+      "uz-Cyrl": "Наманган вилояти",
+      "uz-Latn": "Namangan viloyati",
+      "ru": "Наманганская область",
+      "en": "Namangan region"
+    },
+    "1718": {
+      "uz-Cyrl": "Самарқанд вилояти",
+      "uz-Latn": "Samarqand viloyati",
+      "ru": "Самаркандская область",
+      "en": "Samarkand region"
+    },
+    "1722": {
+      "uz-Cyrl": "Сурхондарё вилояти",
+      "uz-Latn": "Surxondaryo viloyati",
+      "ru": "Сурхандарьинская область",
+      "en": "Surxondaryo region"
+    },
+    "1724": {
+      "uz-Cyrl": "Сирдарё вилояти",
+      "uz-Latn": "Sirdaryo viloyati",
+      "ru": "Сырдарьинская область",
+      "en": "Sirdaryo region"
+    },
+    "1726": {
+      "uz-Cyrl": "Тошкент шаҳар",
+      "uz-Latn": "Toshkent shahar",
+      "ru": "Город Ташкент",
+      "en": "Tashkent city"
+    },
+    "1727": {
+      "uz-Cyrl": "Тошкент вилояти",
+      "uz-Latn": "Toshkent viloyati",
+      "ru": "Ташкентская область",
+      "en": "Tashkent region"
+    },
+    "1730": {
+      "uz-Cyrl": "Фарғона вилояти",
+      "uz-Latn": "Farg'ona viloyati",
+      "ru": "Ферганская область",
+      "en": "Fergana region"
+    },
+    "1733": {
+      "uz-Cyrl": "Хоразм вилояти",
+      "uz-Latn": "Xorazm viloyati",
+      "ru": "Хорезмская область",
+      "en": "Khorezm region"
+    },
+    "1735": {
+      "uz-Cyrl": "Қорақалпоғистон Республикаси",
+      "uz-Latn": "Qoraqalpogiston Respublikasi",
+      "ru": "Республика Каракалпакстан",
+      "en": "Republic of Karakalpakstan"
+    }
+  },
+  "periods": {
+    "Ежемесячный": {
+      "uz-Cyrl": "Ойлик",
+      "uz-Latn": "Oylik",
+      "ru": "Ежемесячный",
+      "en": "Monthly"
+    },
+    "Ежедневный": {
+      "uz-Cyrl": "Кунлик",
+      "uz-Latn": "Kunlik",
+      "ru": "Ежедневный",
+      "en": "Daily"
+    },
+    "Ежегодный": {
+      "uz-Cyrl": "Йиллик",
+      "uz-Latn": "Yillik",
+      "ru": "Ежегодный",
+      "en": "Yearly"
+    }
+  },
+  "chartTitle": {
+    "uz-Cyrl": "Статистика",
+    "uz-Latn": "Statistika",
+    "ru": "Статистика по",
+    "en": "Statistics for"
+  },
+  "chart": {
+    "elevatedValue": {
+      "uz-Cyrl": "Юқори қиймат",
+      "uz-Latn": "Yuqori qiymat",
+      "ru": "Повышенное значение",
+      "en": "Elevated value"
+    },
+    "selectRegionTitle": {
+      "uz-Cyrl": "Вилоятни танланг",
+      "uz-Latn": "Viloyatni tanlang",
+      "ru": "Выберите регион",
+      "en": "Select a region"
+    },
+    "selectRegionMessage": {
+      "uz-Cyrl": "Графикни кўриш учун харитадан ёки рўйхатдан ҳудудни танланг",
+      "uz-Latn": "Grafikni ko'rish uchun xaritadan yoki ro'yxatdan hududni tanlang",
+      "ru": "Выберите регион на карте или в списке, чтобы отобразить график",
+      "en": "Select a region on the map or from the list to display the chart"
+    },
+    "loading": {
+      "uz-Cyrl": "График юкланмоқда...",
+      "uz-Latn": "Grafik yuklanmoqda...",
+      "ru": "Загрузка графика...",
+      "en": "Loading chart..."
+    },
+    "apply": {
+      "uz-Cyrl": "Қўллаш",
+      "uz-Latn": "Qo'llash",
+      "ru": "Применить",
+      "en": "Apply"
+    },
+    "wholeYear": {
+      "uz-Cyrl": "Бутун йил",
+      "uz-Latn": "Butun yil",
+      "ru": "Весь год",
+      "en": "Whole year"
+    },
+    "back": {
+      "uz-Cyrl": "Орқага",
+      "uz-Latn": "Orqaga",
+      "ru": "Назад",
+      "en": "Back"
+    },
+    "selectAndApply": {
+      "uz-Cyrl": "Йил ва ойни танлаб, «Қўллаш»ни босинг",
+      "uz-Latn": "Yil va oyni tanlab, «Qo'llash»ni bosing",
+      "ru": "Выберите год, месяц и нажмите «Применить»",
+      "en": "Select a year and month, then click Apply"
+    },
+    "clickBarDrillDown": {
+      "uz-Cyrl": "Ой бўйича тафсилот учун графикдаги ойни босинг",
+      "uz-Latn": "Oy bo'yicha tafsilot uchun grafikdagi oyni bosing",
+      "ru": "Нажмите на месяц на графике для детализации по дням",
+      "en": "Click a month on the chart to see daily detail"
+    }
+  },
+  "noData": {
+    "uz-Cyrl": "Маълумотлар мавжуд эмас",
+    "uz-Latn": "Ma'lumotlar mavjud emas",
+    "ru": "Нет данных для отображения",
+    "en": "No data available"
+  },
+  "map": {
+    "regionalStatsError": {
+      "uz-Cyrl": "Ҳудуд статистикасини юклаб бўлмади",
+      "uz-Latn": "Hudud statistikasini yuklab bo‘lmadi",
+      "ru": "Не удалось загрузить статистику региона",
+      "en": "Could not load regional statistics"
+    },
+    "loadingRaster": {
+      "uz-Cyrl": "Растр маълумотлари юкланмоқда…",
+      "uz-Latn": "Rastr ma'lumotlari yuklanmoqda…",
+      "ru": "Загружаем растровые данные…",
+      "en": "Loading raster data…"
+    },
+    "loadingEntrance": {
+      "uz-Cyrl": "Харита очилмоқда…",
+      "uz-Latn": "Xarita ochilmoqda…",
+      "ru": "Открываем карту…",
+      "en": "Opening the map…"
+    },
+    "noDataSelectedDate": {
+      "uz-Cyrl": "Танланган сана учун маълумот йўқ",
+      "uz-Latn": "Tanlangan sana uchun ma'lumot yo'q",
+      "ru": "Нет данных за выбранный день",
+      "en": "No data for the selected date"
+    }
+  },
+  "unit": {
+    "uz-Cyrl": "моль / м²",
+    "uz-Latn": "mol / m²",
+    "ru": "моль / м²",
+    "en": "mol / m²"
+  },
+  "ppmDescription": {
+    "uz-Cyrl": "ppm (parts per million - миллиондан бир қисм) бу маълум бир газнинг ҳаводаги ёки бошқа газ аралашмасидаги миқдорини ифодаловчи ўлчов бирлиги бўлиб, бу газнинг умумий ҳажмидан қанча қисмини ташкил қилишини (ҳажмий консентрация) кўрсатади, яъни ҳар бир миллион қисм ҳажмда ушбу газдан нечта қисм борлигини билдиради.",
+    "uz-Latn": "ppm (parts per million - milliondan bir qism) bu ma'lum bir gazning havodagi yoki boshqa gaz aralashmasidagi miqdorini ifodalovchi o'lchov birligi bo'lib, bu gazning umumiy hajmidan qancha qismini tashkil qilishini (hajmiy konsentratsiya) ko'rsatadi, ya'ni har bir million qism hajmda ushbu gazdan nechta qism borligini bildiradi.",
+    "ru": "ppm (parts per million) — это показатель, который показывает, сколько частей (молекул) данного газа приходится на один миллион частей (молекул) воздуха.",
+    "en": "ppm (parts per million) is a unit that shows how many parts of a given gas are present per one million parts of air (or another gas mixture), i.e., the gas concentration by volume."
+  },
+  "months": {
+    "Январь": {
+      "uz-Cyrl": "Январ",
+      "uz-Latn": "Yanvar",
+      "ru": "Январь",
+      "en": "January"
+    },
+    "Февраль": {
+      "uz-Cyrl": "Феврал",
+      "uz-Latn": "Fevral",
+      "ru": "Февраль",
+      "en": "February"
+    },
+    "Март": {
+      "uz-Cyrl": "Март",
+      "uz-Latn": "Mart",
+      "ru": "Март",
+      "en": "March"
+    },
+    "Апрель": {
+      "uz-Cyrl": "Апрел",
+      "uz-Latn": "Aprel",
+      "ru": "Апрель",
+      "en": "April"
+    },
+    "Май": {
+      "uz-Cyrl": "Май",
+      "uz-Latn": "May",
+      "ru": "Май",
+      "en": "May"
+    },
+    "Июнь": {
+      "uz-Cyrl": "Июн",
+      "uz-Latn": "Iyun",
+      "ru": "Июнь",
+      "en": "June"
+    },
+    "Июль": {
+      "uz-Cyrl": "Июл",
+      "uz-Latn": "Iyul",
+      "ru": "Июль",
+      "en": "July"
+    },
+    "Август": {
+      "uz-Cyrl": "Август",
+      "uz-Latn": "Avgust",
+      "ru": "Август",
+      "en": "August"
+    },
+    "Сентябрь": {
+      "uz-Cyrl": "Сентябр",
+      "uz-Latn": "Sentabr",
+      "ru": "Сентябрь",
+      "en": "September"
+    },
+    "Октябрь": {
+      "uz-Cyrl": "Октябр",
+      "uz-Latn": "Oktabr",
+      "ru": "Октябрь",
+      "en": "October"
+    },
+    "Ноябрь": {
+      "uz-Cyrl": "Ноябр",
+      "uz-Latn": "Noyabr",
+      "ru": "Ноябрь",
+      "en": "November"
+    },
+    "Декабрь": {
+      "uz-Cyrl": "Декабр",
+      "uz-Latn": "Dekabr",
+      "ru": "Декабрь",
+      "en": "December"
+    }
+  },
+  "account": {
+    "uz-Cyrl": "Ҳисоб",
+    "uz-Latn": "Hisob",
+    "ru": "Аккаунт",
+    "en": "Account"
+  },
+  "logout": {
+    "uz-Cyrl": "Ҳисобдан чиқиш",
+    "uz-Latn": "Hisobdan chiqish",
+    "ru": "Выход из аккаунта",
+    "en": "Log out"
+  },
+  "selectPlaceholder": {
+    "uz-Cyrl": "Танланг...",
+    "uz-Latn": "Tanlang...",
+    "ru": "Выберите...",
+    "en": "Select..."
+  },
+  "allRegions": {
+    "uz-Cyrl": "Барча вилоятлар",
+    "uz-Latn": "Barcha viloyatlar",
+    "ru": "Все области",
+    "en": "All regions"
+  },
+  "allMonths": {
+    "uz-Cyrl": "Барча ойлар",
+    "uz-Latn": "Barcha oylar",
+    "ru": "Все месяцы",
+    "en": "All months"
+  },
+  "selectRegion": {
+    "uz-Cyrl": "Вилоятни танланг",
+    "uz-Latn": "Viloyatni tanlang",
+    "ru": "Выберите регион",
+    "en": "Select region"
+  },
+  "datePicker": {
+    "selectDate": {
+      "uz-Cyrl": "Санани танланг",
+      "uz-Latn": "Sanani tanlang",
+      "ru": "Выберите дату",
+      "en": "Select date"
+    },
+    "prevMonth": {
+      "uz-Cyrl": "Олдинги ой",
+      "uz-Latn": "Oldingi oy",
+      "ru": "Предыдущий месяц",
+      "en": "Previous month"
+    },
+    "nextMonth": {
+      "uz-Cyrl": "Кейинги ой",
+      "uz-Latn": "Keyingi oy",
+      "ru": "Следующий месяц",
+      "en": "Next month"
+    },
+    "weekdays": {
+      "mon": {
+        "uz-Cyrl": "Ду",
+        "uz-Latn": "Du",
+        "ru": "Пн",
+        "en": "Mon"
+      },
+      "tue": {
+        "uz-Cyrl": "Се",
+        "uz-Latn": "Se",
+        "ru": "Вт",
+        "en": "Tue"
+      },
+      "wed": {
+        "uz-Cyrl": "Чо",
+        "uz-Latn": "Cho",
+        "ru": "Ср",
+        "en": "Wed"
+      },
+      "thu": {
+        "uz-Cyrl": "Па",
+        "uz-Latn": "Pa",
+        "ru": "Чт",
+        "en": "Thu"
+      },
+      "fri": {
+        "uz-Cyrl": "Жу",
+        "uz-Latn": "Ju",
+        "ru": "Пт",
+        "en": "Fri"
+      },
+      "sat": {
+        "uz-Cyrl": "Ша",
+        "uz-Latn": "Sha",
+        "ru": "Сб",
+        "en": "Sat"
+      },
+      "sun": {
+        "uz-Cyrl": "Як",
+        "uz-Latn": "Yak",
+        "ru": "Вс",
+        "en": "Sun"
+      }
+    }
+  },
+  "emissions": {
+    "title": {
+      "uz-Cyrl": "Эмиссияларни таққослаш",
+      "uz-Latn": "Emissiyalarni taqqoslash",
+      "ru": "Сравнение выбросов",
+      "en": "Emissions comparison"
+    },
+    "close": {
+      "uz-Cyrl": "Ёпиш",
+      "uz-Latn": "Yopish",
+      "ru": "Закрыть",
+      "en": "Close"
+    },
+    "loading": {
+      "uz-Cyrl": "Юкланмоқда…",
+      "uz-Latn": "Yuklanmoqda…",
+      "ru": "Загрузка…",
+      "en": "Loading…"
+    },
+    "error": {
+      "uz-Cyrl": "Маълумотларни юклаб бўлмади",
+      "uz-Latn": "Ma'lumotlarni yuklab bo'lmadi",
+      "ru": "Не удалось загрузить данные",
+      "en": "Failed to load data"
+    },
+    "retry": {
+      "uz-Cyrl": "Қайта уриниш",
+      "uz-Latn": "Qayta urinish",
+      "ru": "Повторить",
+      "en": "Retry"
+    },
+    "note": {
+      "uz-Cyrl": "Изоҳ",
+      "uz-Latn": "Izoh",
+      "ru": "Примечание",
+      "en": "Note"
+    }
+  },
+  "overlays": {
+    "all": {
+      "uz-Cyrl": "Барча қатламлар",
+      "uz-Latn": "Barcha qatlamlar",
+      "ru": "Все слои",
+      "en": "All layers"
+    },
+    "select": {
+      "uz-Cyrl": "Қатламни танланг",
+      "uz-Latn": "Qatlamni tanlang",
+      "ru": "Выберите слой",
+      "en": "Select layer"
+    },
+    "title": {
+      "uz-Cyrl": "Қатламлар",
+      "uz-Latn": "Qatlamlar",
+      "ru": "Слои",
+      "en": "Layers"
+    },
+    "open": {
+      "uz-Cyrl": "Маълумот қатламларини очиш",
+      "uz-Latn": "Ma'lumot qatlamlarini ochish",
+      "ru": "Открыть справочные слои",
+      "en": "Open reference layers"
+    },
+    "close": {
+      "uz-Cyrl": "Қатламлар панелини ёпиш",
+      "uz-Latn": "Qatlamlar panelini yopish",
+      "ru": "Закрыть панель слоёв",
+      "en": "Close layers panel"
+    },
+    "yongin": {
+      "uz-Cyrl": "Дала ёнғин",
+      "uz-Latn": "Dala yong'in",
+      "ru": "Полевые пожары",
+      "en": "Field fires"
+    },
+    "gisht": {
+      "uz-Cyrl": "Ғишт заводлар",
+      "uz-Latn": "G'isht zavodlar",
+      "ru": "Кирпичные заводы",
+      "en": "Brick factories"
+    },
+    "teplitsa": {
+      "uz-Cyrl": "Иссиқхоналар",
+      "uz-Latn": "Issiqxonalar",
+      "ru": "Теплицы",
+      "en": "Greenhouses"
+    },
+    "texnogen": {
+      "uz-Cyrl": "Техноген хавфи юқори бўлган ҳудудлар",
+      "uz-Latn": "Texnogen xavfi yuqori bo'lgan hududlar",
+      "ru": "Территории с высокой техногенной опасностью",
+      "en": "Areas with high technogenic hazard"
+    },
+    "sanoat": {
+      "uz-Cyrl": "Саноат чиқиндилари ҳудуди",
+      "uz-Latn": "Sanoat chiqindilari hududi",
+      "ru": "Территория промышленных отходов",
+      "en": "Industrial waste area"
+    },
+    "geology": {
+      "uz-Cyrl": "Геологик қазилмалар",
+      "uz-Latn": "Geologik qazilmalar",
+      "ru": "Геологические ископаемые",
+      "en": "Geological deposits"
+    },
+    "ies": {
+      "uz-Cyrl": "ИЭС",
+      "uz-Latn": "IES",
+      "ru": "ТЭС",
+      "en": "IES"
+    },
+    "eko": {
+      "uz-Cyrl": "Чиқинди сақлаш жойлари",
+      "uz-Latn": "Chiqindi saqlash joylari",
+      "ru": "Места хранения отходов",
+      "en": "Waste storage sites"
+    },
+    "loading": {
+      "uz-Cyrl": "Юкланмоқда…",
+      "uz-Latn": "Yuklanmoqda…",
+      "ru": "Загрузка…",
+      "en": "Loading…"
+    },
+    "error": {
+      "uz-Cyrl": "Қатламни юклаб бўлмади",
+      "uz-Latn": "Qatlamni yuklab bo'lmadi",
+      "ru": "Не удалось загрузить слой",
+      "en": "Failed to load layer"
+    },
+    "tableButton": {
+      "uz-Cyrl": "Қатлам жадвали",
+      "uz-Latn": "Qatlam jadvali",
+      "ru": "Таблица слоя",
+      "en": "Layer table"
+    },
+    "countBadge": {
+      "uz-Cyrl": "{n} ёзув · {layer}",
+      "uz-Latn": "{n} yozuv · {layer}",
+      "ru": "{n} записей · {layer}",
+      "en": "{n} records · {layer}"
+    },
+    "countShort": {
+      "uz-Cyrl": "{n} ёзув",
+      "uz-Latn": "{n} yozuv",
+      "ru": "{n} записей",
+      "en": "{n} records"
+    },
+    "areaSumShort": {
+      "uz-Cyrl": "{area} km²",
+      "uz-Latn": "{area} km²",
+      "ru": "{area} km²",
+      "en": "{area} km²"
+    },
+    "tableHint": {
+      "uz-Cyrl": "Қаторни босинг — харита объектга ўтади",
+      "uz-Latn": "Qatorni bosing — xarita obyektga o'tadi",
+      "ru": "Нажмите строку — карта переместится к объекту",
+      "en": "Click a row — map will navigate to the feature"
+    },
+    "pickLayer": {
+      "uz-Cyrl": "Қатлам",
+      "uz-Latn": "Qatlam",
+      "ru": "Слой",
+      "en": "Layer"
+    },
+    "tabsScrollHint": {
+      "uz-Cyrl": "← қатламларни варагланг →",
+      "uz-Latn": "← qatlamlarni varaglang →",
+      "ru": "← листайте слои →",
+      "en": "← scroll layers →"
+    },
+    "tableScrollHint": {
+      "uz-Cyrl": "↓ пастга варагланг",
+      "uz-Latn": "↓ pastga varaglang",
+      "ru": "↓ прокрутите вниз",
+      "en": "↓ scroll down"
+    },
+    "viewportHint": {
+      "uz-Cyrl": "Экрандаги объектлар (зум/пан — яниланади)",
+      "uz-Latn": "Ekrandagi obyektlar (zum/pan — yangilanadi)",
+      "ru": "Объекты на экране (зум/пан обновляет список)",
+      "en": "On-screen features (zoom/pan refreshes the list)"
+    },
+    "allFeaturesHint": {
+      "uz-Cyrl": "Барча объектлар харитада (портал каби)",
+      "uz-Latn": "Barcha obyektlar xaritada (portal kabi)",
+      "ru": "Все объекты на карте (как в портале)",
+      "en": "All features on the map (like portal)"
+    },
+    "tableLoading": {
+      "uz-Cyrl": "Маълумотлар юкланмоқда…",
+      "uz-Latn": "Ma'lumotlar yuklanmoqda…",
+      "ru": "Загрузка данных…",
+      "en": "Loading data…"
+    },
+    "tableNoData": {
+      "uz-Cyrl": "Маълумот йўқ",
+      "uz-Latn": "Ma'lumot yo'q",
+      "ru": "Нет данных",
+      "en": "No data"
+    },
+    "selectCategory": {
+      "uz-Cyrl": "Қатламни танланг",
+      "uz-Latn": "Qatlamni tanlang",
+      "ru": "Выберите категорию",
+      "en": "Select a category"
+    },
+    "selectCategoryHint": {
+      "uz-Cyrl": "Чапдаги Qatlamlar панелidan қатламни ёқинг",
+      "uz-Latn": "Chapdagi Qatlamlar panelidan qatlamni yoqing",
+      "ru": "Включите слой в панели Qatlamlar слева",
+      "en": "Turn on a layer in the Qatlamlar panel on the left"
+    },
+    "colDate": {
+      "uz-Cyrl": "Сана",
+      "uz-Latn": "Sana",
+      "ru": "Дата",
+      "en": "Date"
+    },
+    "colYear": {
+      "uz-Cyrl": "Йил",
+      "uz-Latn": "Yil",
+      "ru": "Год",
+      "en": "Year"
+    },
+    "colViloyat": {
+      "uz-Cyrl": "Вилоят",
+      "uz-Latn": "Viloyat",
+      "ru": "Вилоят",
+      "en": "Region"
+    },
+    "colOblast": {
+      "uz-Cyrl": "Область",
+      "uz-Latn": "Oblast",
+      "ru": "Область",
+      "en": "Province"
+    },
+    "colRayon": {
+      "uz-Cyrl": "Туман",
+      "uz-Latn": "Tuman",
+      "ru": "Район",
+      "en": "District"
+    },
+    "colTur": {
+      "uz-Cyrl": "Тур",
+      "uz-Latn": "Tur",
+      "ru": "Тип",
+      "en": "Type"
+    },
+    "colNomi": {
+      "uz-Cyrl": "Номи",
+      "uz-Latn": "Nomi",
+      "ru": "Название",
+      "en": "Name"
+    },
+    "colVazifasi": {
+      "uz-Cyrl": "Вазифаси",
+      "uz-Latn": "Vazifasi",
+      "ru": "Назначение",
+      "en": "Purpose"
+    },
+    "colArea": {
+      "uz-Cyrl": "Майдон",
+      "uz-Latn": "Maydon",
+      "ru": "Площадь",
+      "en": "Area"
+    },
+    "colLat": {
+      "uz-Cyrl": "Кенглик",
+      "uz-Latn": "Kenglik",
+      "ru": "Широта",
+      "en": "Latitude"
+    },
+    "colLon": {
+      "uz-Cyrl": "Узунлик",
+      "uz-Latn": "Uzunlik",
+      "ru": "Долгота",
+      "en": "Longitude"
+    }
+  },
+  "wind": {
+    "toggleOn": {
+      "uz-Cyrl": "Шамол анимациясини ўчириш",
+      "uz-Latn": "Shamol animatsiyasini o'chirish",
+      "ru": "Выключить анимацию ветра",
+      "en": "Turn off wind animation"
+    },
+    "toggleOff": {
+      "uz-Cyrl": "Шамол анимациясини ёқиш",
+      "uz-Latn": "Shamol animatsiyasini yoqish",
+      "ru": "Включить анимацию ветра",
+      "en": "Turn on wind animation"
+    },
+    "themeLight": {
+      "uz-Cyrl": "Қоронғи мавзуга ўтиш",
+      "uz-Latn": "Qorong'i mavzuga o'tish",
+      "ru": "Переключить на темную тему",
+      "en": "Switch to dark theme"
+    },
+    "themeDark": {
+      "uz-Cyrl": "Ёруғ мавзуга ўтиш",
+      "uz-Latn": "Yorug' mavzuga o'tish",
+      "ru": "Переключить на светлую тему",
+      "en": "Switch to light theme"
+    },
+    "heightTitle": {
+      "uz-Cyrl": "Шамол баландлиги",
+      "uz-Latn": "Shamol balandligi",
+      "ru": "Высота ветра",
+      "en": "Wind height"
+    },
+    "height10": {
+      "uz-Cyrl": "10 м",
+      "uz-Latn": "10 m",
+      "ru": "10 м",
+      "en": "10 m"
+    },
+    "height100": {
+      "uz-Cyrl": "100 м",
+      "uz-Latn": "100 m",
+      "ru": "100 м",
+      "en": "100 m"
+    },
+    "height10Title": {
+      "uz-Cyrl": "10 м баландликдаги шамол",
+      "uz-Latn": "10 m balandlikdagi shamol",
+      "ru": "Ветер на высоте 10 м",
+      "en": "Wind at 10 m"
+    },
+    "height100Title": {
+      "uz-Cyrl": "100 м баландликдаги шамол",
+      "uz-Latn": "100 m balandlikdagi shamol",
+      "ru": "Ветер на высоте 100 м",
+      "en": "Wind at 100 m"
+    },
+    "speed": {
+      "uz-Cyrl": "Тезлик",
+      "uz-Latn": "Tezlik",
+      "ru": "Скорость",
+      "en": "Speed"
+    },
+    "speedUnit": {
+      "uz-Cyrl": "м/с",
+      "uz-Latn": "m/s",
+      "ru": "м/с",
+      "en": "m/s"
+    },
+    "particles": {
+      "uz-Cyrl": "Зарралар",
+      "uz-Latn": "Zarralar",
+      "ru": "Частицы",
+      "en": "Particles"
+    },
+    "length": {
+      "uz-Cyrl": "Узунлик",
+      "uz-Latn": "Uzunlik",
+      "ru": "Длина",
+      "en": "Length"
+    },
+    "loading": {
+      "uz-Cyrl": "Юкланмоқда...",
+      "uz-Latn": "Yuklanmoqda...",
+      "ru": "Загрузка...",
+      "en": "Loading..."
+    },
+    "dataSource": {
+      "uz-Cyrl": "Маълумот манбаси",
+      "uz-Latn": "Ma'lumot manbai",
+      "ru": "Источник данных",
+      "en": "Data source"
+    },
+    "dataSourceLocal": {
+      "uz-Cyrl": "Махаллий ImageServer",
+      "uz-Latn": "Mahalliy ImageServer",
+      "ru": "Локальный ImageServer",
+      "en": "Local ImageServer"
+    },
+    "noData": {
+      "uz-Cyrl": "Шамол маълумотлари мавжуд эмас",
+      "uz-Latn": "Shamol ma'lumotlari mavjud emas",
+      "ru": "Нет данных ветра для выбранного времени",
+      "en": "No wind data for the selected time"
+    },
+    "resetSpeed": {
+      "uz-Cyrl": "Реал тезликка қайтариш",
+      "uz-Latn": "Real tezlikka qaytarish",
+      "ru": "Вернуть на реальную скорость",
+      "en": "Reset to real speed"
+    },
+    "dataUpdating": {
+      "uz-Cyrl": "Шамол маълумотлари янгиланишда...",
+      "uz-Latn": "Shamol ma'lumotlari yangilanishda...",
+      "ru": "Обновление данных ветра...",
+      "en": "Updating wind data..."
+    },
+    "pause": {
+      "uz-Cyrl": "Тўхтатиш",
+      "uz-Latn": "To'xtatish",
+      "ru": "Пауза",
+      "en": "Pause"
+    },
+    "play": {
+      "uz-Cyrl": "Ижро этиш",
+      "uz-Latn": "Ijro etish",
+      "ru": "Воспроизведение",
+      "en": "Play"
+    }
+  },
+  "satellite": {
+    "updateNote": {
+      "uz-Cyrl": "Жорий кун учун сунъий йўлдош маълумотлари одатда Тошкент вақти билан (UTC+5) соат 19:00 дан кейин янгиланади. Айрим ҳолларда эълон қилиш соат 22:00 гача ёки ундан кечроққа кечикиши мумкин.",
+      "uz-Latn": "Joriy kun uchun sun'iy yo'ldosh ma'lumotlari odatda Toshkent vaqti bilan (UTC+5) soat 19:00 dan keyin yangilanadi. Ayrim hollarda e'lon qilish soat 22:00 gacha yoki undan kechroqqa kechikishi mumkin.",
+      "ru": "Спутниковые данные за текущий день обычно обновляются после 19:00 по ташкентскому времени (UTC+5). В отдельных случаях публикация может задерживаться до 22:00 или позднее.",
+      "en": "Satellite data for the current day is usually updated after 19:00 Tashkent time (UTC+5). In some cases, publication may be delayed until 22:00 or later."
+    },
+    "switchToType2": {
+      "uz-Cyrl": "ADS (CAMS) - Атмосфера газлари бўйича модель маълумотларига ўтиш",
+      "uz-Latn": "ADS (CAMS) - Atmosfera gazlari bo'yicha model ma'lumotlariga o'tish",
+      "ru": "ADS (CAMS) — Переход к моделированных данных об атмосферных газах.",
+      "en": "ADS (CAMS) — Switch to modeled atmospheric gas data"
+    },
+    "switchToAll": {
+      "uz-Cyrl": "Sentinel-5 - Атмосфера газлари бўйича сунъий ёлдош маълумотларига ўтиш",
+      "uz-Latn": "Sentinel-5 - Atmosfera gazlari bo'yicha sun'iy yo'ldosh ma'lumotlari",
+      "ru": "Sentinel-5 — Переход к спутниковых данных об атмосферных газах",
+      "en": "Sentinel-5 — Switch to satellite atmospheric gas data"
+    },
+    "interpolationNote": {
+      "uz-Cyrl": "Маълумотларни визуал кўринишини ошириш мақсадида, фазовий аниқлиги ҳар бир пикселга 40 км бўлган бошланғич растр материаллар кубик интерполяция усулида тасвирланади, бу эса кўрсаткичларнинг фазовий тақсимотини янада силлиқ ва кўргазмали тарзда намоён этишни таъминлайди.",
+      "uz-Latn": "Maʼlumotlarni vizual koʼrinishini oshirish maqsadida, fazoviy aniqligi har bir pikselga 40 km boʼlgan boshlangʼich rastr materiallar kubik interpolyatsiya usulida tasvirlanadi, bu esa koʼrsatkichlarning fazoviy taqsimotini yanada silliq va koʼrgazmali tarzda namoyon etishni taʼminlaydi.",
+      "ru": "Для повышения визуальной читаемости данные отображаются с применением кубической интерполяции что обеспечивает более плавное и наглядное представление пространственного распределения показателей при этом исходное пространственное разрешение остается неизменным для спутниковых слоев Sentinel 5P оно составляет около 7 километров на пиксель для модельных слоев ADS CAMS около 40 километров на пиксель",
+      "en": "For improved visual readability, the data are displayed using cubic interpolation, which provides a smoother and more illustrative representation of the spatial distribution of the indicators; however, the original spatial resolution remains unchanged: for Sentinel-5P satellite layers it is about 7 kilometers per pixel, and for ADS CAMS model layers it is about 40 kilometers per pixel."
+    }
+  },
+  "buttons": {
+    "oneToOne": {
+      "uz-Cyrl": "1:1 масштаб",
+      "uz-Latn": "1:1 masshtab",
+      "ru": "Масштаб 1:1",
+      "en": "1:1 scale"
+    },
+    "zoomIn": {
+      "uz-Cyrl": "Янгилаш",
+      "uz-Latn": "Yangilash",
+      "ru": "Увеличить",
+      "en": "Zoom in"
+    },
+    "zoomOut": {
+      "uz-Cyrl": "Кичрайтириш",
+      "uz-Latn": "Kichraytirish",
+      "ru": "Уменьшить",
+      "en": "Zoom out"
+    },
+    "fullscreenEnter": {
+      "uz-Cyrl": "Тўлиқ экранга",
+      "uz-Latn": "To'liq ekranga",
+      "ru": "На весь экран",
+      "en": "Full screen"
+    },
+    "fullscreenExit": {
+      "uz-Cyrl": "Тўлиқ экрандан чиқиш",
+      "uz-Latn": "To'liq ekrandan chiqish",
+      "ru": "Выйти из полного экрана",
+      "en": "Exit full screen"
+    },
+    "close": {
+      "uz-Cyrl": "Ёпиш",
+      "uz-Latn": "Yopish",
+      "ru": "Закрыть",
+      "en": "Close"
+    },
+    "closeChart": {
+      "uz-Cyrl": "Графикни ёпиш",
+      "uz-Latn": "Grafikni yopish",
+      "ru": "Закрыть график",
+      "en": "Close chart"
+    },
+    "info": {
+      "uz-Cyrl": "Маълумот",
+      "uz-Latn": "Ma'lumot",
+      "ru": "Информация",
+      "en": "Info"
+    },
+    "uzcosmosLogo": {
+      "uz-Cyrl": "Uzcosmos логотипи",
+      "uz-Latn": "Uzcosmos logotipi",
+      "ru": "Логотип Uzcosmos",
+      "en": "Uzcosmos logo"
+    },
+    "selected": {
+      "uz-Cyrl": "Танланган",
+      "uz-Latn": "Tanlangan",
+      "ru": "Выбрано",
+      "en": "Selected"
+    },
+    "languageSelector": {
+      "uz-Cyrl": "Тилни танлаш",
+      "uz-Latn": "Tilni tanlash",
+      "ru": "Выбор языка",
+      "en": "Language"
+    },
+    "profileSelector": {
+      "uz-Cyrl": "Профил",
+      "uz-Latn": "Profil",
+      "ru": "Профиль",
+      "en": "Profile"
+    },
+    "noDataIndicator": {
+      "uz-Cyrl": "Маълумот йўқ",
+      "uz-Latn": "Ma'lumot yo'q",
+      "ru": "Нет данных",
+      "en": "No data"
+    },
+    "cancel": {
+      "uz-Cyrl": "Бекор қилиш",
+      "uz-Latn": "Bekor qilish",
+      "ru": "Отменить",
+      "en": "Cancel"
+    },
+    "submit": {
+      "uz-Cyrl": "Юбориш",
+      "uz-Latn": "Yuborish",
+      "ru": "Отправить",
+      "en": "Submit"
+    }
+  },
+  "download": {
+    "title": {
+      "uz-Cyrl": "Хужжатни юклаб олиш",
+      "uz-Latn": "Hujjatni yuklab olish",
+      "ru": "Скачать документ",
+      "en": "Download document"
+    },
+    "description": {
+      "uz-Cyrl": "Маълумотларни юклаб олиш учун параметрларни танланг",
+      "uz-Latn": "Ma'lumotlarni yuklab olish uchun parametrlarni tanlang",
+      "ru": "Выберите параметры для скачивания данных",
+      "en": "Select parameters to download data"
+    },
+    "selectGases": {
+      "uz-Cyrl": "Газларни танлаш",
+      "uz-Latn": "Gazlarni tanlash",
+      "ru": "Выбор газов",
+      "en": "Select gases"
+    },
+    "selectDate": {
+      "uz-Cyrl": "Санани танлаш",
+      "uz-Latn": "Sanani tanlash",
+      "ru": "Выбор даты",
+      "en": "Select date"
+    },
+    "selectPeriod": {
+      "uz-Cyrl": "Даврни танлаш",
+      "uz-Latn": "Davrni tanlash",
+      "ru": "Выбор периода",
+      "en": "Select period"
+    },
+    "selectRegion": {
+      "uz-Cyrl": "Вилоятни танлаш",
+      "uz-Latn": "Viloyatni tanlash",
+      "ru": "Выбор региона",
+      "en": "Select region"
+    },
+    "period7Days": {
+      "uz-Cyrl": "7 кун",
+      "uz-Latn": "7 kun",
+      "ru": "7 дней",
+      "en": "7 days"
+    },
+    "period15Days": {
+      "uz-Cyrl": "15 кун",
+      "uz-Latn": "15 kun",
+      "ru": "15 дней",
+      "en": "15 days"
+    },
+    "period30Days": {
+      "uz-Cyrl": "30 кун",
+      "uz-Latn": "30 kun",
+      "ru": "30 дней",
+      "en": "30 days"
+    },
+    "allRegions": {
+      "uz-Cyrl": "Барча вилоятлар",
+      "uz-Latn": "Barcha viloyatlar",
+      "ru": "Все регионы",
+      "en": "All regions"
+    },
+    "downloading": {
+      "uz-Cyrl": "Маълумотлар юкланмоқда...",
+      "uz-Latn": "Ma'lumotlar yuklanmoqda...",
+      "ru": "Скачиваются данные...",
+      "en": "Downloading data..."
+    },
+    "success": {
+      "uz-Cyrl": "Хужжат муваффақиятли юкланди!",
+      "uz-Latn": "Hujjat muvaffaqiyatli yuklandi!",
+      "ru": "Документ успешно скачан!",
+      "en": "Document downloaded successfully!"
+    },
+    "toastSaved": {
+      "uz-Cyrl": "Танланган параметрлар бўйича ҳужжат юкланди",
+      "uz-Latn": "Tanlangan parametrlar bo'yicha hujjat yuklandi",
+      "ru": "Документ по выбранным параметрам скачан",
+      "en": "Document saved with your selected parameters"
+    },
+    "toastFilename": {
+      "uz-Cyrl": "Файл:",
+      "uz-Latn": "Fayl:",
+      "ru": "Файл:",
+      "en": "File:"
+    },
+    "toastError": {
+      "uz-Cyrl": "Ҳужжатни тайёрлашда хато",
+      "uz-Latn": "Hujjatni tayyorlashda xato",
+      "ru": "Не удалось подготовить документ",
+      "en": "Could not prepare the document"
+    },
+    "error": {
+      "uz-Cyrl": "Юклашда хато",
+      "uz-Latn": "Yuklashda xato",
+      "ru": "Ошибка при скачивании",
+      "en": "Download error"
+    },
+    "selectCountry": {
+      "uz-Cyrl": "Давлатни танланг",
+      "uz-Latn": "Davlatni tanlang",
+      "ru": "Выберите страну",
+      "en": "Select Country"
+    }
+  },
+  "methane": {
+    "toggleOn": {
+      "uz-Cyrl": "Metan manbalari: yoqish",
+      "uz-Latn": "Metan manbalari: yoqish",
+      "ru": "Включить: Потенциальные источники метана",
+      "en": "Enable: Potential methane sources"
+    },
+    "toggleOff": {
+      "uz-Cyrl": "Метан манбалари: ўчириш",
+      "uz-Latn": "Metan manbalari: o'chirish",
+      "ru": "Выключить: Потенциальные источники метана",
+      "en": "Disable: Potential methane sources"
+    },
+    "tableButton": {
+      "uz-Cyrl": "CH₄ манбалари жадвали",
+      "uz-Latn": "CH₄ manbalari jadvali",
+      "ru": "Таблица источников CH₄",
+      "en": "CH₄ sources table"
+    },
+    "modeHint": {
+      "uz-Cyrl": "Газ режимiga qaytish uchun gazni bosing",
+      "uz-Latn": "Gaz rejimiga qaytish uchun gazni bosing",
+      "ru": "Нажмите на газ чтобы выйти из режима источников",
+      "en": "Click a gas to exit sources mode"
+    },
+    "countBadge": {
+      "uz-Cyrl": "{n} ёзув · NASA/JPL EMIT",
+      "uz-Latn": "{n} yozuv · NASA/JPL EMIT",
+      "ru": "{n} записей · NASA/JPL EMIT",
+      "en": "{n} records · NASA/JPL EMIT"
+    },
+    "hint": {
+      "uz-Cyrl": "Қаторни босинг — харита CH₄ манбаига ўтади",
+      "uz-Latn": "Qatorni bosing — xarita CH₄ manbaiga o'tadi",
+      "ru": "Нажмите строку — карта переместится к источнику CH₄",
+      "en": "Click a row — map will navigate to the CH₄ source"
+    },
+    "loading": {
+      "uz-Cyrl": "Маълумотлар юкланмоқда…",
+      "uz-Latn": "Ma'lumotlar yuklanmoqda…",
+      "ru": "Загрузка данных…",
+      "en": "Loading data…"
+    },
+    "noData": {
+      "uz-Cyrl": "Маълумот йўқ",
+      "uz-Latn": "Ma'lumot yo'q",
+      "ru": "Нет данных",
+      "en": "No data"
+    },
+    "colId": {
+      "uz-Cyrl": "#",
+      "uz-Latn": "#",
+      "ru": "#",
+      "en": "#"
+    },
+    "colDate": {
+      "uz-Cyrl": "Sana",
+      "uz-Latn": "Sana",
+      "ru": "Дата",
+      "en": "Date"
+    },
+    "colUtc": {
+      "uz-Cyrl": "UTC",
+      "uz-Latn": "UTC",
+      "ru": "UTC",
+      "en": "UTC"
+    },
+    "colLon": {
+      "uz-Cyrl": "Uzunlik",
+      "uz-Latn": "Uzunlik",
+      "ru": "Долгота",
+      "en": "Lon"
+    },
+    "colLat": {
+      "uz-Cyrl": "Kenglik",
+      "uz-Latn": "Kenglik",
+      "ru": "Широта",
+      "en": "Lat"
+    },
+    "colFile": {
+      "uz-Cyrl": "EMIT fayl",
+      "uz-Latn": "EMIT fayl",
+      "ru": "EMIT файл",
+      "en": "EMIT file"
+    },
+    "colYear": {
+      "uz-Cyrl": "Йил",
+      "uz-Latn": "Yil",
+      "ru": "Год",
+      "en": "Year"
+    },
+    "colEnhTif": {
+      "uz-Cyrl": "Юқори аниқланган қиймат (PPM×M)",
+      "uz-Latn": "Hududdagi maksimum gaz konsentratsiyasi (PPM×M)",
+      "ru": "Максимальная концентрация газа (PPM×M)",
+      "en": "Max gas concentration (PPM×M)"
+    },
+    "colEnhTifTitle": {
+      "uz-Cyrl": "Ҳududdagi максимум газ концентрацияси (PPM × метр)",
+      "uz-Latn": "Hududdagi maksimum gaz konsentratsiyasi (PPM × metr)",
+      "ru": "Максимальная концентрация газа на территории (PPM × метр)",
+      "en": "Maximum gas concentration in the area (PPM × meter)"
+    },
+    "colMeanCh": {
+      "uz-Cyrl": "Ўртача газ концентрацияси (PPM×M)",
+      "uz-Latn": "Hududdagi o'rtacha gaz konsentratsiyasi (PPM×M)",
+      "ru": "Средняя концентрация газа (PPM×M)",
+      "en": "Mean gas concentration (PPM×M)"
+    },
+    "colMeanChTitle": {
+      "uz-Cyrl": "Бутун аниқланган ҳududdagi ўртача газ концентрацияси (PPM × метр)",
+      "uz-Latn": "Butun aniqlangan hududdagi o'rtacha gaz konsentratsiyasi (PPM × metr)",
+      "ru": "Средняя концентрация газа по всей обнаруженной территории (PPM × метр)",
+      "en": "Mean gas concentration across the entire detected area (PPM × meter)"
+    },
+    "colTime": {
+      "uz-Cyrl": "Сана",
+      "uz-Latn": "Sana",
+      "ru": "Дата",
+      "en": "Date"
+    },
+    "colHour": {
+      "uz-Cyrl": "Сурат вакти",
+      "uz-Latn": "Surat vaqti",
+      "ru": "Время снимка",
+      "en": "Capture time"
+    },
+    "colAreaM2": {
+      "uz-Cyrl": "Майдон (км²)",
+      "uz-Latn": "Maydon (km²)",
+      "ru": "Площадь (км²)",
+      "en": "Area (km²)"
+    },
+    "colAreaM2Title": {
+      "uz-Cyrl": "Поligon maydoni kvadrat kilometrlarda",
+      "uz-Latn": "Poligon maydoni kvadrat kilometrlarda",
+      "ru": "Площадь полигона в квадратных километрах",
+      "en": "Polygon area in square kilometers"
+    },
+    "colViloyat": {
+      "uz-Cyrl": "Вилоят",
+      "uz-Latn": "Viloyat",
+      "ru": "Область",
+      "en": "Region"
+    },
+    "colTuman": {
+      "uz-Cyrl": "Туман",
+      "uz-Latn": "Tuman",
+      "ru": "Район",
+      "en": "District"
+    },
+    "colUzCyrl": {
+      "uz-Cyrl": "Ном (кирилл)",
+      "uz-Latn": "Nom (kirill)",
+      "ru": "Назв. (кирилл.)",
+      "en": "Name (Cyrillic)"
+    },
+    "colRu": {
+      "uz-Cyrl": "Ном (рус.)",
+      "uz-Latn": "Nom (rus.)",
+      "ru": "Назв. (рус.)",
+      "en": "Name (RU)"
+    },
+    "colEn": {
+      "uz-Cyrl": "Ном (инг.)",
+      "uz-Latn": "Nom (ing.)",
+      "ru": "Назв. (англ.)",
+      "en": "Name (EN)"
+    },
+    "toggleLabel": {
+      "uz-Cyrl": "Метан манбалари",
+      "uz-Latn": "Metan manbalari",
+      "ru": "Потенц. источники CH₄",
+      "en": "Potential CH₄ sources"
+    },
+    "popupTitle": {
+      "uz-Cyrl": "CH₄ манбаси",
+      "uz-Latn": "CH₄ manbasi",
+      "ru": "Источник CH₄",
+      "en": "CH₄ Source"
+    },
+    "popupMaxConc": {
+      "uz-Cyrl": "Maks. konsentrasiya",
+      "uz-Latn": "Maks. konsentratsiya",
+      "ru": "Макс. концентрация",
+      "en": "Max concentration"
+    },
+    "popupMeanConc": {
+      "uz-Cyrl": "O'rtacha konsentratsiya",
+      "uz-Latn": "O'rtacha konsentratsiya",
+      "ru": "Средн. концентрация",
+      "en": "Mean concentration"
+    },
+    "popupArea": {
+      "uz-Cyrl": "Maydon",
+      "uz-Latn": "Maydon",
+      "ru": "Площадь",
+      "en": "Area"
+    },
+    "popupDate": {
+      "uz-Cyrl": "Sana",
+      "uz-Latn": "Sana",
+      "ru": "Дата",
+      "en": "Date"
+    },
+    "popupRegion": {
+      "uz-Cyrl": "Hudud",
+      "uz-Latn": "Hudud",
+      "ru": "Регион",
+      "en": "Region"
+    },
+    "emitTitle": {
+      "uz-Cyrl": "Метан эмиссияси",
+      "uz-Latn": "Metan emissiyasi",
+      "ru": "Эмиссия метана",
+      "en": "Methane Emission"
+    },
+    "emitSource": {
+      "uz-Cyrl": "EMIT",
+      "uz-Latn": "EMIT",
+      "ru": "EMIT",
+      "en": "EMIT"
+    }
+  },
+  "info": {
+    "noGasSelectedDescription": {
+      "uz-Cyrl": "Маълумотни кўриш учун чап томондаги рўйхатдан газни танланг",
+      "uz-Latn": "Ma'lumotni ko'rish uchun chap tomondagi ro'yxatdan gazni tanlang",
+      "ru": "Выберите газ из списка слева для просмотра информации",
+      "en": "Select a gas from the list on the left to view information"
+    },
+    "sources": {
+      "uz-Cyrl": "Манбалар",
+      "uz-Latn": "Manbalar",
+      "ru": "Источники",
+      "en": "Sources"
+    }
+  }
+}

@@ -1,0 +1,395 @@
+/* Карточка сравнения выбросов — под кнопкой PPM (map-info-container) */
+.emissions-card {
+  --emissions-bg: #302541;
+  --emissions-border: rgba(255, 255, 255, 0.2);
+  --emissions-muted: rgba(240, 230, 255, 0.6);
+  --emissions-text: #f5f0ff;
+  --emissions-active: #8fb59a;
+  --emissions-active-bg: rgba(95, 122, 102, 0.22);
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: max-content;
+  min-width: 300px;
+  max-width: min(420px, calc(100vw - 32px));
+  /* низ карточки — выше правой колонки кнопок (флаг / A / зум по центру экрана) */
+  max-height: max(160px, calc(50vh - 265px));
+  box-sizing: border-box;
+  padding: 9px 12px 7px;
+  background: var(--emissions-bg);
+  border: 1px solid var(--emissions-border);
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  color: var(--emissions-text);
+  font-family: 'Geologica', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  transform-origin: top right;
+  pointer-events: auto;
+}
+
+.emissions-card.is-open {
+  animation: emissions-card-in 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.emissions-card.is-leaving {
+  animation: emissions-card-out 220ms ease-in both;
+  pointer-events: none;
+}
+
+@keyframes emissions-card-in {
+  from { opacity: 0; transform: translateY(-8px) scale(0.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes emissions-card-out {
+  from { opacity: 1; transform: translateY(0) scale(1); }
+  to { opacity: 0; transform: translateY(-6px) scale(0.98); }
+}
+
+/* позиция под блоком 1:1 / PPM — не растягивает его кнопки */
+.emissions-card-anchor {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 2;
+}
+
+/* Подсказка о времени обновления спутниковых данных — под 1:1 / PPM, на месте карточки */
+.satellite-update-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  width: 248px;
+  max-width: calc(100vw - 32px);
+  box-sizing: border-box;
+  padding: 7px 10px;
+  background: rgba(48, 37, 65, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(10px);
+  color: rgba(240, 230, 255, 0.72);
+  font-family: 'Geologica', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.45;
+  text-align: left;
+  overflow-wrap: break-word;
+  /* появляется с задержкой, чтобы не наложиться на уходящую карточку выбросов */
+  animation: satellite-update-note-in 240ms ease 200ms both;
+}
+
+.satellite-update-note-icon {
+  flex-shrink: 0;
+  margin-top: 1px;
+  color: #a98bff;
+}
+
+@keyframes satellite-update-note-in {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Шапка ── */
+.emissions-card-head {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-bottom: 7px;
+  margin-bottom: 3px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.emissions-card-title {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.emissions-card-unit {
+  flex-shrink: 0;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--emissions-muted);
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.emissions-card-close {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  color: #d8c4f5;
+  font-size: 13px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.emissions-card-close:hover {
+  background: rgba(138, 43, 226, 0.28);
+  color: #fff;
+}
+
+/* ── Загрузка / ошибка ── */
+.emissions-card-state {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 2px;
+  color: var(--emissions-muted);
+  font-size: 11.5px;
+}
+
+.emissions-card-state.is-error {
+  justify-content: space-between;
+  color: #f3b6b6;
+}
+
+.emissions-card-spinner {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  border-top-color: rgba(255, 255, 255, 0.75);
+  animation: emissions-spin 0.8s linear infinite;
+}
+
+@keyframes emissions-spin {
+  to { transform: rotate(360deg); }
+}
+
+.emissions-card-retry {
+  padding: 3px 9px;
+  border: 1px solid var(--emissions-border);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--emissions-text);
+  font: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.emissions-card-retry:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* ── Область прокрутки: системная полоса скрыта, вместо неё .emissions-scroll-thumb ── */
+.emissions-card-body {
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-width: none;
+  animation: emissions-fade 200ms ease-out both;
+}
+
+.emissions-card-body::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes emissions-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.emissions-scroll-thumb {
+  position: absolute;
+  right: 2px;
+  width: 3px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.4);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.35s ease;
+}
+
+.emissions-scroll-thumb.is-visible {
+  opacity: 1;
+  transition-duration: 0.12s;
+}
+
+/* ── Таблица ── */
+.emissions-grid {
+  display: grid;
+  column-gap: 0;
+  align-items: center;
+}
+
+/* строки и группы растворяются в сетке — колонки выравниваются по всей таблице */
+.emissions-grid-row,
+.emissions-gas-group {
+  display: contents;
+}
+
+.emissions-grid-header > span {
+  padding: 2px 7px 3px;
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--emissions-muted);
+  text-align: right;
+  white-space: nowrap;
+}
+
+.emissions-col-head.is-active {
+  color: var(--emissions-active);
+}
+
+.emissions-row-label {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  min-width: 0;
+  padding: 2px 8px 2px 0;
+}
+
+/* разделитель между газами */
+.emissions-gas-group + .emissions-gas-group > .emissions-grid-row:first-child > * {
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  margin-top: 3px;
+  padding-top: 5px;
+}
+
+.emissions-gas {
+  flex: 0 0 26px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.emissions-gas.is-hidden {
+  visibility: hidden;
+}
+
+.emissions-kind {
+  min-width: 0;
+  font-size: 10.5px;
+  color: var(--emissions-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.emissions-value {
+  padding: 2px 7px;
+  border-radius: 4px;
+  text-align: right;
+  font-size: 12px;
+  line-height: 1.35;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  color: rgba(245, 240, 255, 0.82);
+  transition: background 0.2s, color 0.2s;
+}
+
+.emissions-value.is-satellite {
+  font-weight: 600;
+  color: var(--emissions-text);
+}
+
+.emissions-value.is-active {
+  background: var(--emissions-active-bg);
+}
+
+/* ── Примечание (раскрывается плавно) ── */
+.emissions-note {
+  margin-top: 5px;
+  padding-top: 4px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.emissions-note-toggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  padding: 1px 0;
+  border: none;
+  background: transparent;
+  color: var(--emissions-muted);
+  font: inherit;
+  font-size: 10.5px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.emissions-note-toggle:hover {
+  color: var(--emissions-text);
+}
+
+.emissions-note-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1px solid currentColor;
+  font-size: 8.5px;
+  font-weight: 700;
+  font-style: italic;
+  line-height: 1;
+}
+
+.emissions-note-chevron {
+  margin-left: auto;
+  margin-right: 2px;
+  width: 5px;
+  height: 5px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg) translateY(-2px);
+  transition: transform 0.25s ease;
+}
+
+.emissions-note.is-open .emissions-note-chevron {
+  transform: rotate(-135deg) translateY(-1px);
+}
+
+.emissions-note-body {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.28s ease;
+}
+
+.emissions-note.is-open .emissions-note-body {
+  grid-template-rows: 1fr;
+}
+
+.emissions-note-body > p {
+  overflow: hidden;
+  min-height: 0;
+  margin: 0;
+  /* текст примечания не растягивает карточку по ширине таблицы */
+  width: 0;
+  min-width: 100%;
+  font-size: 10.5px;
+  line-height: 1.45;
+  color: var(--emissions-muted);
+}
+
+.emissions-note.is-open .emissions-note-body > p {
+  padding-top: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .emissions-card.is-open,
+  .emissions-card.is-leaving,
+  .emissions-card-body {
+    animation: none;
+  }
+  .emissions-note-body,
+  .emissions-note-chevron,
+  .emissions-scroll-thumb {
+    transition: none;
+  }
+}

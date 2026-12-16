@@ -1,0 +1,109 @@
+/* =========================================================
+   Высота ветра 10 м / 100 м — компактная «таблетка»
+   в стиле переключателя OFF | MX
+========================================================= */
+
+.wind-height-switch {
+  --wind-height-option-w: 38px;
+
+  position: absolute;
+  top: 50%;
+  z-index: 1030;
+  display: flex;
+  align-items: center;
+  height: 28px;
+  padding: 3px;
+  box-sizing: border-box;
+  border-radius: 10px;
+  background: rgba(48, 37, 65, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+  white-space: nowrap;
+  pointer-events: auto;
+  cursor: default;
+}
+
+.wind-height-switch--right {
+  left: calc(100% + 8px);
+  transform: translateY(-50%);
+  animation: windHeightInRight 0.22s ease;
+}
+
+.wind-height-switch--left {
+  right: calc(100% + 8px);
+  transform: translateY(-50%);
+  animation: windHeightInLeft 0.22s ease;
+}
+
+/* скользящая подложка активной опции */
+.wind-height-switch::before {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: var(--wind-height-option-w);
+  height: calc(100% - 6px);
+  background: #4b4ba9;
+  border-radius: 7px;
+  transition: transform 0.25s ease;
+  z-index: 0;
+}
+
+.wind-height-switch.is-second::before {
+  transform: translateX(var(--wind-height-option-w));
+}
+
+.wind-height-switch .wind-height-option {
+  position: relative;
+  z-index: 1;
+  width: var(--wind-height-option-w);
+  min-width: 0;
+  height: 100%;
+  padding: 0;
+  margin: 0;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  box-shadow: none;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.2px;
+  cursor: pointer;
+  outline: none;
+  transition: color 0.2s ease;
+}
+
+.wind-height-switch .wind-height-option:hover:not(.active) {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.wind-height-switch .wind-height-option.active {
+  color: #ffffff;
+  font-weight: 600;
+  cursor: default;
+}
+
+.wind-height-switch .wind-height-option:focus-visible {
+  box-shadow: 0 0 0 2px rgba(138, 43, 226, 0.6);
+}
+
+/* якорь кнопки ветра в левой колонке (fullscreen) */
+.fullscreen-controls-left .wind-toggle-anchor {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@keyframes windHeightInRight {
+  from { opacity: 0; transform: translate(-6px, -50%); }
+  to { opacity: 1; transform: translate(0, -50%); }
+}
+
+@keyframes windHeightInLeft {
+  from { opacity: 0; transform: translate(6px, -50%); }
+  to { opacity: 1; transform: translate(0, -50%); }
+}

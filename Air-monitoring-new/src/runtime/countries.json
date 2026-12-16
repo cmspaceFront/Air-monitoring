@@ -1,0 +1,23 @@
+[
+    {
+      "code": "uz",
+      "uz-Cyrl": "Ўзбекистон",
+      "uz-Latn": "O'zbekiston",
+      "ru": "Узбекистан",
+      "en": "Uzbekistan"
+    },
+    {
+      "code": "ae",
+      "uz-Cyrl": "Бирлашган Араб Амирликлари",
+      "uz-Latn": "Birlashgan Arab Amirliklari",
+      "ru": "ОАЭ",
+      "en": "UAE"
+    },
+    {
+      "code": "om",
+      "uz-Cyrl": "Умон",
+      "uz-Latn": "Umon",
+      "ru": "Оман",
+      "en": "Oman"
+    }
+  ]

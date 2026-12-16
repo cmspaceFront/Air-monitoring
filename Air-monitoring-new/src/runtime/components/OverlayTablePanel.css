@@ -1,0 +1,204 @@
+/* Слои в одну строку — скроллбар только во время прокрутки */
+.overlay-table-tabs-wrap {
+  position: relative;
+  flex-shrink: 0;
+  margin: 0;
+  padding: 0 0 6px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  min-width: 0;
+  overflow: hidden;
+}
+
+.overlay-table-tabs {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px 4px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.overlay-table-tabs::-webkit-scrollbar {
+  height: 5px;
+  background: transparent;
+}
+
+.overlay-table-tabs::-webkit-scrollbar-thumb {
+  background: transparent;
+  border-radius: 4px;
+}
+
+.overlay-table-tabs.is-scrolling {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.55) transparent;
+}
+
+.overlay-table-tabs.is-scrolling::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.55);
+}
+
+.overlay-table-tab {
+  appearance: none;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+  color: rgba(255, 255, 255, 0.7);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 500;
+  border-radius: 999px;
+  margin: 0;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: color 0.15s, border-color 0.15s, background 0.15s;
+}
+
+.overlay-table-tab:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.overlay-table-tab.is-active {
+  color: #fff;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.1);
+  border-color: var(--overlay-tab-accent, #6E7C87);
+  box-shadow: 0 0 0 1px var(--overlay-tab-accent, #6E7C87);
+}
+
+.overlay-table-tab-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  opacity: 0.95;
+}
+
+.overlay-table-tab-label {
+  line-height: 1.15;
+}
+
+/* Сводка активного слоя — всегда видна, даже при 1 чипе */
+.overlay-table-tabs-summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin: 2px 12px 0;
+  max-width: calc(100% - 24px);
+  height: 26px;
+  padding: 0 11px;
+  box-sizing: border-box;
+  border-radius: 999px;
+  border: 1px solid var(--overlay-tab-accent, rgba(255, 255, 255, 0.22));
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 0 0 1px var(--overlay-tab-accent, rgba(110, 124, 135, 0.45));
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.overlay-table-tabs-summary-count {
+  flex-shrink: 0;
+}
+
+.overlay-table-tabs-summary-sep {
+  opacity: 0.35;
+  font-weight: 400;
+  flex-shrink: 0;
+}
+
+.overlay-table-tabs-summary-area {
+  font-weight: 500;
+  opacity: 0.88;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Таблица: скроллбар только во время прокрутки */
+.overlay-table-scroll-wrap {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.overlay-table-scroll-wrap .methane-table-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  scrollbar-width: none;
+}
+
+.overlay-table-scroll-wrap .methane-table-scroll::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+  background: transparent;
+}
+
+.overlay-table-scroll-wrap .methane-table-scroll::-webkit-scrollbar-thumb {
+  background: transparent;
+  border-radius: 4px;
+}
+
+.overlay-table-scroll-wrap .methane-table-scroll.is-scrolling {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 165, 80, 0.65) transparent;
+}
+
+.overlay-table-scroll-wrap .methane-table-scroll.is-scrolling::-webkit-scrollbar-thumb {
+  background: rgba(255, 165, 80, 0.65);
+}
+
+.overlay-table-panel .methane-table {
+  min-width: max-content;
+  width: 100%;
+}
+
+.overlay-table-panel .methane-table th,
+.overlay-table-panel .methane-table td {
+  padding: 6px 12px;
+}
+
+.methane-table tbody tr {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 34px;
+}
+
+.overlay-table-pick-layer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 160px;
+  padding: 28px 20px;
+  text-align: center;
+}
+
+.overlay-table-pick-layer-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.overlay-table-pick-layer-hint {
+  font-size: 12px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.45);
+  max-width: 280px;
+  line-height: 1.4;
+}

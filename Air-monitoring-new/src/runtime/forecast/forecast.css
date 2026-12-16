@@ -1,0 +1,42 @@
+/* Scoped to the forecast workspace; old selectors are untouched. */
+.air-forecast-entry-inline {position:absolute!important;top:12px;left:12px;z-index:30;}
+.air-forecast-active > :not(.air-forecast-workspace), .air-forecast-active > :not(.air-forecast-workspace) * {visibility:hidden!important;pointer-events:none!important;}
+.air-forecast-workspace {position:absolute;inset:0;z-index:10000;overflow:hidden;isolation:isolate;background:#14202b;color:#fff;font:inherit;outline:none;}
+.air-forecast-workspace * {box-sizing:border-box;}
+.air-forecast-workspace .af-map-shell,.air-forecast-workspace .af-map {position:absolute;inset:0;width:100%;height:100%;}
+.air-forecast-workspace .af-wind {position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;}
+.air-forecast-workspace .af-panel {background:rgba(38,27,58,.94);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:9px 11px;box-shadow:0 3px 12px #0003;backdrop-filter:blur(8px);}
+.air-forecast-workspace .af-top {position:absolute;top:14px;left:12px;display:flex;align-items:center;gap:12px;max-width:calc(100% - 300px);z-index:3;}
+.air-forecast-workspace .af-top img {width:96px;max-height:42px;object-fit:contain;}
+.air-forecast-workspace .af-test {font-size:11px;color:#f9d491;border:1px solid #d9a84a88;border-radius:6px;padding:4px 7px;white-space:nowrap;}
+.air-forecast-workspace .af-source {font-size:11px;opacity:.75;white-space:nowrap;}
+.air-forecast-workspace .af-left {position:absolute;top:91px;left:12px;z-index:3;display:flex;flex-direction:column;align-items:flex-start;gap:9px;max-width:188px;max-height:calc(100% - 230px);overflow-y:auto;scrollbar-width:thin;}
+.air-forecast-workspace .af-right {position:absolute;right:12px;top:43%;display:flex;flex-direction:column;gap:8px;z-index:3;}
+.air-forecast-workspace .af-round {width:40px;height:40px;padding:0;display:flex;justify-content:center;align-items:center;border-radius:50%;font-size:18px;flex-shrink:0;background:#302541;}
+.air-forecast-workspace button,.air-forecast-workspace select {color:#fff;background:#3b2d50;border:1px solid #ffffff30;border-radius:7px;cursor:pointer;font:inherit;}
+.air-forecast-workspace button {padding:5px 9px;}
+.air-forecast-workspace button:hover,.air-forecast-workspace .af-active {background:#5753a0;border-color:#a6a0f5;}
+.air-forecast-workspace button:disabled,.air-forecast-workspace select:disabled {opacity:.5;cursor:default;}
+.air-forecast-workspace select {padding:6px;max-width:100%;width:100%;}
+.air-forecast-workspace option {background:#302541;color:white;}
+.air-forecast-workspace label {display:flex;flex-direction:column;gap:4px;font-size:11px;}
+.air-forecast-workspace .af-field {display:flex;flex-direction:column;gap:7px;width:164px;}
+.air-forecast-workspace input[type=range] {width:100%;accent-color:#b9adff;cursor:pointer;margin:0;}
+.air-forecast-workspace .af-top-right {position:absolute;top:14px;right:12px;max-width:250px;z-index:3;font-size:12px;display:flex;flex-direction:column;gap:5px;}
+.air-forecast-workspace small {font-size:10px;color:#ded4ef;line-height:1.4;}
+.air-forecast-workspace .af-center {position:absolute;z-index:5;top:44%;left:50%;transform:translate(-50%,-50%);max-width:min(440px,75%);display:flex;flex-direction:column;gap:8px;text-align:center;overflow-wrap:anywhere;}
+.air-forecast-workspace .af-legend {position:absolute;right:12px;bottom:121px;z-index:3;width:220px;display:flex;flex-direction:column;gap:6px;font-size:12px;}
+.air-forecast-workspace .af-gradient {height:11px;border-radius:4px;}
+.air-forecast-workspace .af-ticks {display:flex;justify-content:space-between;gap:4px;font-size:10px;}
+.air-forecast-workspace .af-pointer {position:absolute;bottom:121px;left:12px;z-index:3;font-size:11px;display:flex;flex-direction:column;gap:4px;pointer-events:none;}
+.air-forecast-workspace .af-bottom {position:absolute;bottom:23px;left:12px;right:12px;display:flex;align-items:flex-end;gap:10px;z-index:4;}
+.air-forecast-workspace .af-timeline {min-width:0;flex:1;display:flex;flex-direction:column;gap:5px;}
+.air-forecast-workspace .af-time-head {display:flex;align-items:center;gap:8px;font-size:12px;}
+.air-forecast-workspace .af-time-head strong {flex:1;text-align:center;font-variant-numeric:tabular-nums;}
+.air-forecast-workspace .af-time-head select {width:auto;font-size:11px;}
+.air-forecast-workspace .af-play {border-radius:50%;width:28px;height:28px;padding:0;flex-shrink:0;}
+.air-forecast-workspace .af-days {display:flex;justify-content:space-between;gap:2px;}
+.air-forecast-workspace .af-days button {background:transparent;border:none;font-size:10px;padding:2px 4px;}
+.air-forecast-workspace .af-days .af-day-active {font-weight:700;background:#5753a0;}
+.air-forecast-workspace .af-opacity {width:158px;flex-shrink:0;}
+@media(max-width:800px){.air-forecast-workspace .af-top {max-width:calc(100% - 24px);gap:6px;}.air-forecast-workspace .af-top img{width:65px;}.air-forecast-workspace .af-source{display:none;}.air-forecast-workspace .af-top-right{top:76px;max-width:135px;font-size:10px;}.air-forecast-workspace .af-top-right small{display:none;}.air-forecast-workspace .af-field{width:126px;}.air-forecast-workspace .af-left{top:76px;}.air-forecast-workspace .af-bottom{flex-wrap:wrap;}.air-forecast-workspace .af-timeline{flex-basis:100%;}.air-forecast-workspace .af-opacity{width:125px;}.air-forecast-workspace .af-pointer,.air-forecast-workspace .af-legend{bottom:165px;}.air-forecast-workspace .af-legend{width:160px;}.air-forecast-workspace .af-time-head{gap:4px;font-size:10px;}.air-forecast-workspace .af-time-head span{display:none;}}
